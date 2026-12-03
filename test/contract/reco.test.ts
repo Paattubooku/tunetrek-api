@@ -160,3 +160,44 @@ describe("engine", () => {
     for (const s of out) expect(queued).not.toContain(s.id);
   });
 });
+
+describe("radio routes", () => {
+  for (const [method, path] of [
+    ["GET", "/v1/me/radio"],
+    ["POST", "/v1/me/radio/stations"],
+    ["POST", "/v1/me/radio/next"],
+  ] as const) {
+    it(`${method} ${path} requires a bearer token`, async () => {
+      const res = await app.request(path, {
+        method,
+        headers: { "content-type": "application/json" },
+        body: method === "POST" ? "{}" : undefined,
+      });
+      expect(res.status).toBe(401);
+    });
+  }
+
+  it("GET /v1/radio/browse returns shelves for the given languages with the language cookie", async () => {
+    const res = await app.request("/v1/radio/browse?lang=tamil,hindi");
+    expect(res.status).toBe(200);
+    const body = await res.json();
+    expect(body.shelves.map((s: { key: string }) => s.key)).toEqual(["moods", "decades", "artists", "devotional", "kids"]);
+    const calls = seen.filter((s) => s.call === "webradio.getFeaturedStations");
+    expect(calls.map((c) => c.params.get("language")).sort()).toEqual(["hindi", "tamil"]);
+    expect(res.headers.get("cache-control")).toContain("s-maxage");
+  });
+
+  it("starts My Radio from the listener's taste and filters later batches", async () => {
+    const { startPersonal, nextSongs } = await import("../../src/reco/radio.js");
+    const { sb } = fakeDb({ song_stats: stats });
+    const r = await startPersonal(sb, "mine");
+    expect(r?.stationId.startsWith("st-1")).toBe(true);
+    expect(r?.songs.length).toBeGreaterThan(0);
+    const create = seen.find((s) => s.call === "webradio.createEntityStation");
+    expect(JSON.parse(create?.params.get("entity_id") ?? "[]").length).toBeGreaterThan(0);
+    // Discovery never plays a song the listener has played.
+    const disc = await nextSongs(sb, "st-1", { mode: "discovery", exclude: [], sessionSkips: [], limit: 10 });
+    const played = new Set(stats.map((s) => s.song_id));
+    expect(disc.every((s) => !played.has(s.id))).toBe(true);
+  });
+});

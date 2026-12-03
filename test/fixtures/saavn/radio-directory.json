@@ -1,0 +1,146 @@
+[
+ {
+  "id": "K for Kaadhal",
+  "title": "K for Kaadhal",
+  "subtitle": "Tamil Radio",
+  "type": "radio_station",
+  "image": "https://c.saavncdn.com/editorial/KforKaadhal_saavn_radio_20201012144137_150x150.jpg",
+  "perma_url": "https://www.saavn.com/s/radio/tamil-featured-station/K-for-Kaadhal",
+  "more_info": {
+   "color": "#b91d28",
+   "query": "",
+   "language": "tamil",
+   "description": "",
+   "station_display_text": "K for Kaadhal",
+   "featured_station_type": "featured"
+  },
+  "explicit_content": "0",
+  "mini_obj": true
+ },
+ {
+  "id": "Kollywood 2000s",
+  "title": "Kollywood 2000s",
+  "subtitle": "Tamil Radio",
+  "type": "radio_station",
+  "image": "https://c.saavncdn.com/editorial/Kollywood2000s_saavn_radio_20210531091828_150x150.jpg",
+  "perma_url": "https://www.saavn.com/s/radio/tamil-featured-station/Kollywood-2000s",
+  "more_info": {
+   "color": "#048f94",
+   "query": "",
+   "language": "tamil",
+   "description": "",
+   "station_display_text": "Kollywood 2000s",
+   "featured_station_type": "featured"
+  },
+  "explicit_content": "0",
+  "mini_obj": true
+ },
+ {
+  "id": "Engal Sai Baba",
+  "title": "Engal Sai Baba",
+  "subtitle": "Tamil Radio",
+  "type": "radio_station",
+  "image": "https://c.saavncdn.com/editorial/EngalSaiBaba_saavn_radio_20220314130130_150x150.jpg",
+  "perma_url": "https://www.saavn.com/s/radio/tamil-featured-station/Engal-Sai-Baba",
+  "more_info": {
+   "color": "#e33b81",
+   "query": "",
+   "language": "tamil",
+   "description": "",
+   "station_display_text": "Engal Sai Baba",
+   "featured_station_type": "featured"
+  },
+  "explicit_content": "0",
+  "mini_obj": true
+ },
+ {
+  "id": "Tamizh Nursery Rhymes",
+  "title": "Tamizh Nursery Rhymes",
+  "subtitle": "Tamil Radio",
+  "type": "radio_station",
+  "image": "https://c.saavncdn.com/editorial/Nursery_saavn_radio_20210308125510_150x150.jpg",
+  "perma_url": "https://www.saavn.com/s/radio/tamil-featured-station/Tamizh-Nursery-Rhymes",
+  "more_info": {
+   "color": "#9c7805",
+   "query": "",
+   "language": "tamil",
+   "description": "",
+   "station_display_text": "Tamizh Nursery Rhymes",
+   "featured_station_type": "featured"
+  },
+  "explicit_content": "0",
+  "mini_obj": true
+ },
+ {
+  "id": "Dappankuthu Gethu",
+  "title": "Dappankuthu Gethu",
+  "subtitle": "Tamil Radio",
+  "type": "radio_station",
+  "image": "https://c.saavncdn.com/editorial/Dappankuthu_saavn_radio_20201012143544_150x150.jpg",
+  "perma_url": "https://www.saavn.com/s/radio/tamil-featured-station/Dappankuthu-Gethu",
+  "more_info": {
+   "color": "not-a-colour",
+   "query": "",
+   "language": "tamil",
+   "description": "You&#039;re invited to this Epic Dance Party!",
+   "station_display_text": "Dappankuthu Gethu",
+   "featured_station_type": "featured"
+  },
+  "explicit_content": "0",
+  "mini_obj": true
+ },
+ {
+  "id": "Muruganukku Haro Hara",
+  "title": "Muruganukku Haro Hara",
+  "subtitle": "Tamil Radio",
+  "type": "radio_station",
+  "image": "https://c.saavncdn.com/editorial/Murugan_saavn_radio_20201012141237_150x150.jpg",
+  "perma_url": "https://www.saavn.com/s/radio/tamil-featured-station/Muruganukku-Haro-Hara",
+  "more_info": {
+   "color": "#f5b418",
+   "query": "",
+   "language": "tamil",
+   "description": "",
+   "station_display_text": "Muruganukku Haro Hara",
+   "featured_station_type": "featured"
+  },
+  "explicit_content": "0",
+  "mini_obj": true
+ },
+ {
+  "id": "Sid Sriram",
+  "title": "Sid Sriram",
+  "subtitle": "Tamil Radio",
+  "type": "radio_station",
+  "image": "https://c.saavncdn.com/artists/Sid_Sriram_004_20200321102120_150x150.jpg",
+  "perma_url": "https://www.saavn.com/s/radio/tamil-featured-station/Sid-Sriram",
+  "more_info": {
+   "color": "",
+   "query": "Sid Sriram",
+   "language": "tamil",
+   "description": "",
+   "station_display_text": "Sid Sriram",
+   "featured_station_type": "artist"
+  },
+  "explicit_content": "0",
+  "mini_obj": true
+ },
+ {
+  "id": "Chill Karo",
+  "title": "Chill Karo",
+  "subtitle": "Hindi Radio",
+  "type": "radio_station",
+  "image": "https://c.saavncdn.com/editorial/Chill_saavn_radio_20211129080934_150x150.jpg",
+  "perma_url": "https://www.saavn.com/s/radio/hindi-featured-station/Chill-Karo",
+  "more_info": {
+   "color": "#7f9651",
+   "query": "",
+   "language": "hindi",
+   "description": "Your Destination to Relax and Unwind. Just Chill.",
+   "station_display_text": "Chill Karo",
+   "featured_station_type": "featured"
+  },
+  "explicit_content": "0",
+  "mini_obj": true
+ }
+]

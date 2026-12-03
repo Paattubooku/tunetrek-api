@@ -1,5 +1,6 @@
 import { OpenAPIHono, z } from "@hono/zod-openapi";
-import { continueFrom, forYou, summary } from "../reco/engine.js";
+import { continueFrom, forYou, loadTaste, summary } from "../reco/engine.js";
+import { myRadio, nextSongs, startPersonal } from "../reco/radio.js";
 import { Image, Section, Song } from "../schemas/index.js";
 import { HttpError } from "../services/errors.js";
 import { requireUser, type UserVars } from "../user/auth.js";
@@ -189,5 +190,87 @@ recoRoutes.openapi(
     const { error } = await c.get("sb").from("not_interested").delete().eq("item_type", p.type).eq("item_id", p.id);
     fail(error, "not interested");
     return c.json({ ok: true as const }, 200);
+  },
+);
+
+// ---------------- radio ----------------
+
+const StationIdSchema = z.string().regex(/^[A-Za-z0-9_,~^.-]{1,240}$/);
+const PersonalStation = z
+  .object({ id: z.enum(["mine", "discovery"]), title: z.string(), subtitle: z.string(), covers: z.array(Image) })
+  .openapi("PersonalStation");
+const MyRadio = z
+  .object({
+    coldStart: z.boolean(),
+    stations: z.array(PersonalStation),
+    artists: z.array(z.object({ id: z.string(), name: z.string(), image: Image })),
+    languages: z.array(z.string()),
+  })
+  .openapi("MyRadio");
+const StationSongs = z.object({ stationId: z.string(), songs: z.array(Song) });
+
+recoRoutes.openapi(
+  jsonRoute({
+    method: "get",
+    path: "/v1/me/radio",
+    tags: ["Radio"],
+    summary: "Personal stations: My Radio, Discovery Radio and the listener's top artists",
+    schema: MyRadio,
+  }),
+  async (c) => {
+    const taste = await loadTaste(c.get("sb"));
+    c.header("cache-control", "private, no-store");
+    return c.json(myRadio(taste), 200);
+  },
+);
+
+recoRoutes.openapi(
+  jsonRoute({
+    method: "post",
+    path: "/v1/me/radio/stations",
+    tags: ["Radio"],
+    summary: "Start My Radio or Discovery Radio",
+    request: {
+      body: { content: { "application/json": { schema: z.object({ mode: z.enum(["mine", "discovery"]) }) } }, required: true },
+    },
+    schema: StationSongs,
+  }),
+  async (c) => {
+    const r = await startPersonal(c.get("sb"), c.req.valid("json").mode);
+    if (!r?.songs.length) throw new HttpError(502, "Could not start this station", "Bad Gateway");
+    c.header("cache-control", "no-store");
+    return c.json(r, 200);
+  },
+);
+
+recoRoutes.openapi(
+  jsonRoute({
+    method: "post",
+    path: "/v1/me/radio/next",
+    tags: ["Radio"],
+    summary: "Next songs of any station, filtered by the listener's taste and this session's skips",
+    request: {
+      body: {
+        content: {
+          "application/json": {
+            schema: z.object({
+              stationId: StationIdSchema,
+              mode: z.enum(["mine", "discovery", "station"]).default("station"),
+              exclude: z.array(SongId).max(300).default([]),
+              skipped: z.array(SongId).max(100).default([]),
+              limit: z.number().int().min(1).max(30).default(15),
+            }),
+          },
+        },
+        required: true,
+      },
+    },
+    schema: StationSongs,
+  }),
+  async (c) => {
+    const b = c.req.valid("json");
+    const songs = await nextSongs(c.get("sb"), b.stationId, { mode: b.mode, exclude: b.exclude, sessionSkips: b.skipped, limit: b.limit });
+    c.header("cache-control", "no-store");
+    return c.json({ stationId: b.stationId, songs }, 200);
   },
 );

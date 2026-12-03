@@ -3,10 +3,11 @@ import { cached } from "../cache/index.js";
 import { saavnFetch } from "../saavn/client.js";
 import { CALLS, SECTION_SOURCES } from "../saavn/endpoints.js";
 import { normalizeCard } from "../saavn/normalize/card.js";
-import { Section, Song } from "../schemas/index.js";
+import { Image, Section, Song } from "../schemas/index.js";
 import { HttpError } from "../services/errors.js";
 import { getHome, HOME_TTL } from "../services/home.js";
 import { getStationSongs, startStation } from "../services/radio.js";
+import { stationDirectory } from "../services/stations.js";
 import { type AppEnv, GeoQuery, geoFor, IdSchema, jsonRoute, send } from "./util.js";
 
 export const radioRoutes = new OpenAPIHono<AppEnv>();
@@ -25,6 +26,36 @@ radioRoutes.openapi(
     const { geo, langs, cdn } = geoFor(c, c.req.valid("query"));
     const r = await getHome(geo, langs);
     return send(c, { ...r, value: r.value.sections.find((s) => s.key === "radio") ?? null }, HOME_TTL, cdn);
+  },
+);
+
+const StationSchema = z
+  .object({
+    id: z.string(),
+    kind: z.enum(["featured", "artist"]),
+    name: z.string(),
+    lang: z.string(),
+    description: z.string(),
+    color: z.string(),
+    image: Image,
+    category: z.enum(["moods", "decades", "artists", "devotional", "kids"]),
+  })
+  .openapi("Station");
+const Shelf = z.object({ key: z.string(), title: z.string(), stations: z.array(StationSchema) }).openapi("StationShelf");
+
+radioRoutes.openapi(
+  jsonRoute({
+    method: "get",
+    path: "/v1/radio/browse",
+    tags: ["Radio"],
+    summary: "Radio directory for the given languages: moods, decades, artists, devotional and kids stations",
+    request: { query: z.object({ lang: z.string().max(60).optional() }) },
+    schema: z.object({ shelves: z.array(Shelf) }),
+  }),
+  async (c) => {
+    const langs = (c.req.valid("query").lang ?? "").split(",");
+    const shelves = await stationDirectory(langs);
+    return send(c, { value: { shelves }, status: "miss" as const }, 6 * 3600);
   },
 );
 
