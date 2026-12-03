@@ -63,6 +63,9 @@ describe("station directory", () => {
     expect(categorize("Muruganukku Haro Hara", "featured")).toBe("devotional");
     expect(categorize("Jai Shri Ram", "featured")).toBe("devotional");
     expect(categorize("Kutcheri Sabha", "featured")).toBe("devotional");
+    expect(categorize("90s Isai Mazhai", "featured")).toBe("decades");
+    expect(categorize("Shirdi Wale Saibaba", "featured")).toBe("devotional");
+    expect(categorize("Om Sai Ram", "featured")).toBe("devotional");
     expect(categorize("Tamizh Nursery Rhymes", "featured")).toBe("kids");
     expect(categorize("Kiddie Pop", "featured")).toBe("kids");
     expect(categorize("Party Karlo", "featured")).toBe("moods");
