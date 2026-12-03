@@ -159,8 +159,11 @@ export const getTrending = (langs: string[]): Promise<Cached<TCard[]>> =>
     return (Array.isArray(r) ? r : []).filter((x) => x?.id).map(normalizeCard);
   });
 
-export const getTopSearches = (): Promise<Cached<TSection>> =>
-  cached(k("top-searches"), 30 * MIN, async () => normalizeTopSearches(await call(CALLS.topSearches, {})));
+/** Top searches follow the language cookie (L=tamil gives Tamil top searches), so cache per language. */
+export const getTopSearches = (langs: string[] = []): Promise<Cached<TSection>> =>
+  cached(k("top-searches", langs.join(",")), 30 * MIN, async () =>
+    normalizeTopSearches(await call(CALLS.topSearches, {}, langs.length ? langs : undefined)),
+  );
 
 export const resolve = (token: string, type: "song" | "album" | "playlist" | "artist"): Promise<Cached<TCard>> =>
   cached(k("resolve", type, token), 6 * HOUR, async () => {

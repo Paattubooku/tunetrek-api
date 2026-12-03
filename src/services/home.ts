@@ -1,7 +1,7 @@
 import { type Cached, cached } from "../cache/index.js";
 import { cityKey, type GeoContext, langKey } from "../geo/context.js";
 import { saavnFetch } from "../saavn/client.js";
-import { buildCookie } from "../saavn/cookies.js";
+import { buildCookie, langCookie } from "../saavn/cookies.js";
 import { getEgressIp } from "../saavn/egress.js";
 import { CALLS } from "../saavn/endpoints.js";
 import { cityMatches, normalizeLaunch, normalizeTopSearches } from "../saavn/normalize/home.js";
@@ -40,13 +40,14 @@ export async function fetchLaunch(geo: GeoContext, langs: string[]): Promise<Lau
   return { launch: data, matched };
 }
 
-async function topSearches(): Promise<TSection> {
-  const r = await saavnFetch<unknown>(CALLS.topSearches, {});
+async function topSearches(langs: string[]): Promise<TSection> {
+  // Same language cookie as the launch data; without it JioSaavn returns the pan-India (mostly Hindi) list.
+  const r = await saavnFetch<unknown>(CALLS.topSearches, {}, langs.length ? { cookie: langCookie(langs.join(",")) } : {});
   return normalizeTopSearches(r.data);
 }
 
 async function buildHome(geo: GeoContext, langs: string[]): Promise<THome> {
-  const [{ launch, matched }, top] = await Promise.all([fetchLaunch(geo, langs), topSearches().catch(() => null)]);
+  const [{ launch, matched }, top] = await Promise.all([fetchLaunch(geo, langs), topSearches(langs).catch(() => null)]);
   const n = normalizeLaunch(launch, top);
   return {
     location: { city: geo.city, state: geo.state, matched, source: geo.source },

@@ -53,6 +53,15 @@ describe("home + geo (G1)", () => {
     expect(cookie).not.toContain("49.206.118.191");
   });
 
+  it("asks for top searches in the chosen language (home and /v1/top-searches)", async () => {
+    await get("/v1/home?city=Chennai&lang=tamil");
+    await get("/v1/top-searches?lang=tamil,english");
+    const top = seen.filter((s) => s.call === "content.getTopSearches").map((s) => decodeURIComponent(s.cookie ?? ""));
+    expect(top).toHaveLength(2);
+    expect(top[0]).toContain("L=tamil");
+    expect(top[1]).toContain("L=tamil,english");
+  });
+
   it("on mismatch forces a fresh egress IP and retries exactly once", async () => {
     trustIp("198.51.100.99"); // JioSaavn does not trust the cached egress IP → mismatch
     const { body } = await json("/v1/home?city=Mumbai&state=MH");

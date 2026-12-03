@@ -74,8 +74,18 @@ homeRoutes.openapi(
 );
 
 homeRoutes.openapi(
-  jsonRoute({ method: "get", path: "/v1/top-searches", tags: ["Home"], summary: "Top searches", schema: Section }),
-  async (c) => send(c, await getTopSearches(), 30 * 60, true),
+  jsonRoute({
+    method: "get",
+    path: "/v1/top-searches",
+    tags: ["Home"],
+    summary: "Top searches (in the given languages)",
+    request: { query: z.object({ lang: GeoQuery.lang, city: GeoQuery.city, state: GeoQuery.state }) },
+    schema: Section,
+  }),
+  async (c) => {
+    const { langs } = geoFor(c, c.req.valid("query"));
+    return send(c, await getTopSearches(langs), 30 * 60, true);
+  },
 );
 
 homeRoutes.openapi(
