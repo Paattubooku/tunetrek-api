@@ -8,6 +8,7 @@ import { catalogRoutes } from "./routes/catalog.js";
 import { homeRoutes } from "./routes/home.js";
 import { radioRoutes } from "./routes/radio.js";
 import { searchRoutes } from "./routes/search.js";
+import { publicUserRoutes, userRoutes } from "./routes/user.js";
 import type { AppEnv } from "./routes/util.js";
 
 export function createApp() {
@@ -27,6 +28,8 @@ export function createApp() {
   app.route("/", searchRoutes);
   app.route("/", catalogRoutes);
   app.route("/", radioRoutes);
+  app.route("/", publicUserRoutes);
+  app.route("/", userRoutes as never);
   app.doc("/openapi.json", {
     openapi: "3.0.3",
     info: {
