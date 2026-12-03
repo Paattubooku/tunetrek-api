@@ -6,7 +6,7 @@ import { HttpError } from "../services/errors.js";
 import { queueRadio } from "../services/radio.js";
 import { type Cluster, type ClusterArtist, clusterArtists } from "./clusters.js";
 import { Pool, rank } from "./rank.js";
-import { buildTaste, primaryArtists, songKey, type Taste, topSongs } from "./taste.js";
+import { buildTaste, primaryArtists, SongIndex, type Taste, topSongs } from "./taste.js";
 
 /**
  * The recommendation engine: loads the user's signals, pulls candidates from JioSaavn
@@ -94,7 +94,7 @@ const covers = (songs: TSong[]) => {
 
 // ---------------- Daily Mixes ----------------
 
-async function buildDaily(taste: Taste, now: number): Promise<Mix[]> {
+async function buildDaily(taste: Taste, now: number, avoid: TSong[] = []): Promise<Mix[]> {
   const top = taste.artists.slice(0, 12);
   const infos = await Promise.all(top.map((a) => artistInfo(a.id)));
   const langOf = (id: string, info: TArtist | null) => {
@@ -121,11 +121,47 @@ async function buildDaily(taste: Taste, now: number): Promise<Mix[]> {
   const clusters = clusterArtists(cArtists, co, maxMixes);
   const infoById = new Map(top.map((a, i) => [a.id, infos[i] ?? null]));
 
-  const built = await Promise.all(clusters.map((c, i) => buildDailyMix(c, i, taste, infoById, now)));
-  return built.filter((m): m is Mix => !!m && m.songs.length >= 8);
+  // Pools are fetched in parallel; ranking runs in order so a song lands in one mix only.
+  const pools = await Promise.all(clusters.map((c) => dailyPool(c, taste, infoById)));
+  // Discover Weekly's songs stay there: the daily mixes don't repeat them.
+  const used = new SongIndex();
+  for (const s of avoid) used.add(s);
+  const mixes: Mix[] = [];
+  for (const [i, c] of clusters.entries()) {
+    const focus = new Set(c.artists.map((a) => a.id));
+    const songs = rank((pools[i] as Pool).all(), taste, { mode: "daily", size: 30, perArtist: 3, focus, exclude: used });
+    if (songs.length < 8) continue;
+    for (const s of songs) used.add(s);
+    const n = mixes.length + 1;
+    const lead = mixArtists(songs, focus);
+    mixes.push({
+      id: `daily-${n}`,
+      kind: "daily",
+      title: `Daily Mix ${n}`,
+      subtitle: names(lead),
+      description: `${names(lead, 4)}. Songs you love and new ones like them. Updated every day.`,
+      image: c.artists[0]?.image ?? (songs[0] as TSong).image,
+      covers: covers(songs),
+      songs,
+      updatedAt: new Date(now).toISOString(),
+    });
+  }
+  return mixes;
 }
 
-async function buildDailyMix(c: Cluster, i: number, taste: Taste, infos: Map<string, TArtist | null>, now: number): Promise<Mix | null> {
+/** The artists a mix is really made of: the most frequent main artists, its own cluster first. */
+export function mixArtists(songs: TSong[], focus: Set<string>): { id: string; name: string }[] {
+  const count = new Map<string, { id: string; name: string; n: number }>();
+  for (const s of songs)
+    for (const a of primaryArtists(s)) {
+      const c = count.get(a.id) ?? { id: a.id, name: a.name, n: 0 };
+      c.n += focus.has(a.id) ? 1.5 : 1;
+      count.set(a.id, c);
+    }
+  return [...count.values()].sort((a, b) => b.n - a.n);
+}
+
+async function dailyPool(c: Cluster, taste: Taste, infos: Map<string, TArtist | null>): Promise<Pool> {
   const ids = new Set(c.artists.map((a) => a.id));
   const seeds = topSongs(taste, 10, "blend", (t) => primaryArtists(t.song).some((a) => ids.has(a.id)));
   const langs = c.language ? [c.language] : taste.languages;
@@ -149,20 +185,7 @@ async function buildDailyMix(c: Cluster, i: number, taste: Taste, infos: Map<str
   pool.add(radioSongs, "radio");
   for (const a of lead) pool.add(infos.get(a.id)?.topSongs?.slice(0, 10) ?? [], `artist:${a.id}`, 0.6);
   for (const s of similarInfos) if (s) pool.add(s.topSongs?.slice(0, 5) ?? [], `similar:${s.id}`, 0.5);
-  const songs = rank(pool.all(), taste, { mode: "daily", size: 30, perArtist: c.artists.length > 2 ? 4 : 6 });
-  if (!songs.length) return null;
-  const head = c.artists[0];
-  return {
-    id: `daily-${i + 1}`,
-    kind: "daily",
-    title: `Daily Mix ${i + 1}`,
-    subtitle: names(c.artists),
-    description: `${names(c.artists, 4)}. Songs you love and new ones like them. Updated every day.`,
-    image: head?.image ?? (songs[0] as TSong).image,
-    covers: covers(songs),
-    songs,
-    updatedAt: new Date(now).toISOString(),
-  };
+  return pool;
 }
 
 // ---------------- Discover Weekly ----------------
@@ -242,7 +265,7 @@ async function buildBecause(taste: Taste, now: number): Promise<TSection[]> {
         mode: "because",
         size: 15,
         perArtist: 3,
-        exclude: new Set([seed.id, songKey(seed)]),
+        exclude: new SongIndex().add(seed),
       });
       return items.length >= 5
         ? ({ key: `because-${seed.id}`, title: `Because you listened to ${seed.title}`, position: 0, items } as TSection)
@@ -293,11 +316,10 @@ export async function forYou(sb: SupabaseClient, userId: string, now = Date.now(
   const p = periods(now);
   const { data } = await sb.from("reco_mixes").select("mix_id,period,payload");
   const rows = new Map((data ?? []).map((r) => [r.mix_id as string, { period: r.period as string, payload: r.payload as unknown }]));
-  const [daily, discover, because] = await Promise.all([
-    stored(sb, userId, rows, "daily", p.day, () => buildDaily(taste, now)).catch(() => [] as Mix[]),
-    stored(sb, userId, rows, "discover", p.week, () => buildDiscover(taste, now)).catch(() => null),
-    stored(sb, userId, rows, "because", p.slot, () => buildBecause(taste, now)).catch(() => [] as TSection[]),
-  ]);
+  const becauseP = stored(sb, userId, rows, "because", p.slot, () => buildBecause(taste, now)).catch(() => [] as TSection[]);
+  const discover = await stored(sb, userId, rows, "discover", p.week, () => buildDiscover(taste, now)).catch(() => null);
+  const daily = await stored(sb, userId, rows, "daily", p.day, () => buildDaily(taste, now, discover?.songs)).catch(() => [] as Mix[]);
+  const because = await becauseP;
   const show = visible(taste);
   const repeat = buildOnRepeat(taste, now);
   const mixes = [...daily, ...(discover ? [discover] : []), ...(repeat ? [repeat] : [])]
@@ -322,5 +344,11 @@ export async function continueFrom(sb: SupabaseClient, seedIds: string[], exclud
     const more = topSongs(taste, 8, "short").map((t) => t.song.id);
     pool.add(await radio(more, taste.languages, 30), "radio-taste");
   }
-  return rank(pool.all(), taste, { mode: "continue", size: 20, perArtist: 2, exclude: new Set(exclude) });
+  // Queued songs the user has history for are also matched across other uploads.
+  const queued = new SongIndex();
+  for (const id of exclude) {
+    const t = taste.songs.get(id);
+    if (t) queued.add(t.song);
+  }
+  return rank(pool.all(), taste, { mode: "continue", size: 20, perArtist: 2, excludeIds: new Set(exclude), exclude: queued });
 }

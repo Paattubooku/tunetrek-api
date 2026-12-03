@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { type ClusterArtist, clusterArtists } from "../../src/reco/clusters.js";
-import { buildOnRepeat, periods } from "../../src/reco/engine.js";
-import { Pool, rank, spread } from "../../src/reco/rank.js";
-import { buildTaste, decay, type StatRow, songKey, type TasteInput, topSongs } from "../../src/reco/taste.js";
+import { buildOnRepeat, mixArtists, periods } from "../../src/reco/engine.js";
+import { interleave, Pool, rank, spread } from "../../src/reco/rank.js";
+import { buildTaste, decay, SongIndex, type StatRow, songKey, type TasteInput, topSongs } from "../../src/reco/taste.js";
 import type { TSong } from "../../src/schemas/index.js";
 
 const NOW = Date.parse("2026-12-04T12:00:00Z");
@@ -105,14 +105,14 @@ describe("taste model", () => {
   it("repeatedly skipped songs are marked, liked ones are not", () => {
     const sk = song();
     const t = buildTaste(input({ stats: [stat(sk, { plays: 0, completes: 0, skips: 3, short_score: -1.8, long_score: -1.8 })] }));
-    expect(t.skippedKeys.has(sk.id)).toBe(true);
+    expect(t.skipped.hasId(sk.id)).toBe(true);
     const t2 = buildTaste(
       input({
         stats: [stat(sk, { plays: 0, completes: 0, skips: 3, short_score: -1.8, long_score: -1.8 })],
         likedSongs: [{ id: sk.id, item: sk }],
       }),
     );
-    expect(t2.skippedKeys.has(sk.id)).toBe(false);
+    expect(t2.skipped.hasId(sk.id)).toBe(false);
   });
 
   it("ignores malformed snapshots", () => {
@@ -278,5 +278,85 @@ describe("ranking fill pass", () => {
     const taste = buildTaste(input({}));
     expect(rank(new Pool().add(one, "r").all(), taste, { mode: "continue", size: 12, perArtist: 2 })).toHaveLength(6);
     expect(rank(new Pool().add(one, "r").all(), taste, { mode: "discover", size: 12, perArtist: 2 })).toHaveLength(2);
+  });
+});
+
+describe("same song across uploads", () => {
+  const withArtists = (title: string, ids: string[]) =>
+    song({ title, artists: ids.map((id) => ({ id, name: id, role: "primary_artists", permaUrl: "" })) });
+
+  it("matches when the title matches and any artist is shared, in any order", () => {
+    const idx = new SongIndex().add(withArtists("Thuli Thuli", ["tanvi", "yuvan"]));
+    expect(idx.has(withArtists("Thuli Thuli (From &quot;Paiya&quot;)", ["yuvan", "haricharan"]))).toBe(true);
+    expect(idx.has(withArtists("Thuli Thuli", ["someone-else"]))).toBe(false);
+    expect(idx.has(withArtists("Other Song", ["yuvan"]))).toBe(false);
+  });
+
+  it("Pool merges those uploads and counts both sources", () => {
+    const a = withArtists("Idhazhin Oram (The Innocence of Love)", ["ani", "ajesh"]);
+    const b = withArtists("Idhazhin Oram (From &quot;3 [Tamil]&quot;)", ["ajesh", "ani"]);
+    const pool = new Pool().add([a], "r1").add([b], "r2");
+    expect(pool.size).toBe(1);
+    expect(pool.all()[0]?.hits).toBe(2);
+  });
+});
+
+describe("mix shaping", () => {
+  const withArtists = (ids: string[]) => song({ artists: ids.map((id) => ({ id, name: id, role: "primary_artists", permaUrl: "" })) });
+
+  it("interleave alternates familiar and new", () => {
+    const k = [song(), song()];
+    const nw = [song(), song(), song()];
+    expect(interleave(k, nw).map((s) => s.id)).toEqual([k[0]?.id, nw[0]?.id, k[1]?.id, nw[1]?.id, nw[2]?.id]);
+  });
+
+  it("daily mixes start with a familiar song and alternate", () => {
+    const known = Array.from({ length: 5 }, (_, i) => song({ artistId: `k${i}` }));
+    const taste = buildTaste(input({ stats: known.map((s) => stat(s)) }));
+    const fresh = Array.from({ length: 5 }, (_, i) => song({ artistId: `n${i}` }));
+    const out = rank(new Pool().add(known, "seed").add(fresh, "radio").all(), taste, { mode: "daily", size: 10, perArtist: 3 });
+    const isKnown = out.map((s) => known.some((k) => k.id === s.id));
+    expect(isKnown.slice(0, 4)).toEqual([true, false, true, false]);
+  });
+
+  it("every main artist counts towards the cap, focus artists get twice as much", () => {
+    const taste = buildTaste(input({}));
+    const feat = Array.from({ length: 8 }, (_, i) => withArtists([`lead${i}`, "ani"]));
+    const out = rank(new Pool().add(feat, "r").all(), taste, { mode: "discover", size: 8, perArtist: 2 });
+    expect(out).toHaveLength(2);
+    const focused = rank(new Pool().add(feat, "r").all(), taste, { mode: "discover", size: 8, perArtist: 2, focus: new Set(["ani"]) });
+    expect(focused).toHaveLength(4);
+  });
+
+  it("songs used by an earlier mix are excluded", () => {
+    const taste = buildTaste(input({}));
+    const xs = Array.from({ length: 6 }, (_, i) => song({ artistId: `z${i}` }));
+    const used = new SongIndex().add(xs[0] as TSong).add(xs[1] as TSong);
+    const out = rank(new Pool().add(xs, "r").all(), taste, { mode: "continue", size: 6, perArtist: 2, exclude: used });
+    expect(out.map((s) => s.id)).not.toContain(xs[0]?.id);
+    expect(out).toHaveLength(4);
+  });
+
+  it("mix subtitles name the artists the mix is really made of", () => {
+    const xs = [withArtists(["a"]), withArtists(["a"]), withArtists(["b"]), withArtists(["c"])];
+    expect(mixArtists(xs, new Set(["c"])).map((a) => a.id)).toEqual(["a", "c", "b"]);
+  });
+});
+
+describe("daily mix identity", () => {
+  it("replays only familiar songs from the mix's own artists", () => {
+    const mine = song({ artistId: "focus" });
+    const other = song({ artistId: "elsewhere" });
+    const taste = buildTaste(input({ stats: [stat(mine), stat(other)] }));
+    const fresh = Array.from({ length: 6 }, (_, i) => song({ artistId: `f${i}` }));
+    const out = rank(new Pool().add([mine, other, ...fresh], "r").all(), taste, {
+      mode: "daily",
+      size: 10,
+      perArtist: 3,
+      focus: new Set(["focus"]),
+    });
+    const ids = out.map((s) => s.id);
+    expect(ids).toContain(mine.id);
+    expect(ids).not.toContain(other.id);
   });
 });

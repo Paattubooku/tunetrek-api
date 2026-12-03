@@ -25,6 +25,7 @@ function fakeDb(tables: Record<string, unknown[]>) {
       upserts.push({ table, row });
       return Promise.resolve({ error: null });
     };
+    // biome-ignore lint/suspicious/noThenProperty: a fake supabase-js query must be awaitable like the real one
     q.then = (res: (v: unknown) => unknown, rej: (e: unknown) => unknown) => Promise.resolve(result).then(res, rej);
     return q;
   };

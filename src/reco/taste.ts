@@ -47,9 +47,9 @@ export type Taste = {
   artists: ArtistTaste[];
   artistScore: Map<string, number>;
   languages: string[];
-  knownKeys: Set<string>;
-  recentKeys: Set<string>;
-  skippedKeys: Set<string>;
+  known: SongIndex;
+  recent: SongIndex;
+  skipped: SongIndex;
   blockedSongs: Set<string>;
   blockedArtists: Set<string>;
   positiveSongs: number;
@@ -76,15 +76,50 @@ export function asSong(v: unknown): TSong | null {
   } as TSong;
 }
 
-/** Same song, different upload ("Rowdy Baby" vs "Rowdy Baby (From "Maari 2")"). */
-export function songKey(s: Pick<TSong, "title" | "artists">): string {
-  const t = s.title
+/** Title without "(From …)", "(The … of Love)", "[Tamil]", "feat." and punctuation. */
+export function titleKey(title: string): string {
+  return title
     .toLowerCase()
     .replace(/&quot;/g, '"')
     .replace(/\(.*?\)|\[.*?\]/g, " ")
     .replace(/\b(from|feat|ft)\b.*$/, " ")
     .replace(/[^\p{L}\p{N}]+/gu, "");
-  return `${t}|${primaryArtists(s)[0]?.id ?? ""}`;
+}
+
+/** Same song, different upload ("Rowdy Baby" vs "Rowdy Baby (From "Maari 2")"). */
+export function songKey(s: Pick<TSong, "title" | "artists">): string {
+  return `${titleKey(s.title)}|${primaryArtists(s)[0]?.id ?? ""}`;
+}
+
+/**
+ * Recognises a song across uploads: same id, or the same title with at least one artist
+ * in common (uploads list artists in different orders, so a single "lead" is not enough).
+ */
+export class SongIndex {
+  private ids = new Set<string>();
+  private byTitle = new Map<string, Set<string>[]>();
+  add(s: Pick<TSong, "id" | "title" | "artists">) {
+    this.ids.add(s.id);
+    const t = titleKey(s.title);
+    if (!t) return this;
+    const list = this.byTitle.get(t) ?? [];
+    list.push(new Set(s.artists.map((a) => a.id).filter(Boolean)));
+    this.byTitle.set(t, list);
+    return this;
+  }
+  has(s: Pick<TSong, "id" | "title" | "artists">): boolean {
+    if (this.ids.has(s.id)) return true;
+    const list = this.byTitle.get(titleKey(s.title));
+    if (!list) return false;
+    const mine = s.artists.map((a) => a.id);
+    return list.some((set) => !set.size || !mine.length || mine.some((id) => set.has(id)));
+  }
+  hasId(id: string) {
+    return this.ids.has(id);
+  }
+  get size() {
+    return this.ids.size;
+  }
 }
 
 export function primaryArtists(s: Pick<TSong, "artists">): TArtistRef[] {
@@ -180,15 +215,14 @@ export function buildTaste(input: TasteInput): Taste {
     languages = languages.slice(0, 3);
   }
 
-  const knownKeys = new Set<string>();
-  const recentKeys = new Set<string>();
-  const skippedKeys = new Set<string>();
+  const known = new SongIndex();
+  const recent = new SongIndex();
+  const skipped = new SongIndex();
   let positiveSongs = 0;
   for (const t of songs.values()) {
-    const key = songKey(t.song);
-    knownKeys.add(key).add(t.song.id);
-    if (now - t.lastAt < 2 * DAY) recentKeys.add(key).add(t.song.id);
-    if (t.skips >= 2 && t.skips > t.plays - t.skips && !t.liked) skippedKeys.add(key).add(t.song.id);
+    known.add(t.song);
+    if (now - t.lastAt < 2 * DAY) recent.add(t.song);
+    if (t.skips >= 2 && t.skips > t.plays - t.skips && !t.liked) skipped.add(t.song);
     if (t.affinity > 0.4) positiveSongs++;
   }
   return {
@@ -196,9 +230,9 @@ export function buildTaste(input: TasteInput): Taste {
     artists: ranked,
     artistScore,
     languages,
-    knownKeys,
-    recentKeys,
-    skippedKeys,
+    known,
+    recent,
+    skipped,
     blockedSongs,
     blockedArtists,
     positiveSongs,
