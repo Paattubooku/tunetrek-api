@@ -5,7 +5,7 @@ import { CALLS } from "../saavn/endpoints.js";
 import { normalizeCard } from "../saavn/normalize/card.js";
 import { image } from "../saavn/normalize/common.js";
 import type { TArtistRef, TCard, TSection } from "../schemas/index.js";
-import { getAlbum, getPlaylist, getSongs } from "./catalog.js";
+import { getAlbum, getPlaylist, getSongs, getSuggestions } from "./catalog.js";
 import { notFound } from "./errors.js";
 
 /**
@@ -95,7 +95,13 @@ export const songRelated = (id: string): Promise<Cached<TSection[]>> =>
     const s = (await getSongs([id])).value[0];
     if (!s) throw notFound("Song");
     const primary = s.artists.filter((a) => !a.role || a.role.includes("primary")).map((a) => a.id);
-    const mods: Mod[] = [{ key: "reco", title: "You Might Like", call: CALLS.reco, params: { pid: s.id, language: s.language } }];
+    // "You Might Like" uses the suggestions service (reco, falling back to a song radio station).
+    const reco = await getSuggestions(s.id, MAX_ITEMS).then(
+      (r) => r.value,
+      () => [],
+    );
+    const lead: TSection[] = reco.length ? [{ key: "reco", title: "You Might Like", position: 0, items: reco }] : [];
+    const mods: Mod[] = [];
     if (primary.length)
       mods.push({
         key: "sameArtists",
@@ -110,5 +116,6 @@ export const songRelated = (id: string): Promise<Cached<TSection[]>> =>
         call: CALLS.trending,
         params: { entity_type: "song", entity_language: s.language },
       });
-    return build(mods, artistsSection(s.artists));
+    const rows = await build(mods, artistsSection(s.artists));
+    return [...lead, ...rows].map((x, n) => ({ ...x, position: n + 1 }));
   });

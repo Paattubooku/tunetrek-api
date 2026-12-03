@@ -46,13 +46,15 @@ describe("GET /v1/{albums,playlists,songs}/{id}/related", () => {
     expect(b.headers.get("cache-control")).toBe("private, no-store");
   });
 
-  it("song: a failing/empty module is dropped, the rest still render", async () => {
-    // reco.getreco is mocked empty → no "reco" row, other rows present.
+  it("song: reco falls back to a radio station when reco.getreco is empty", async () => {
+    // reco.getreco is mocked empty → suggestions come from the station; other rows still present.
     const res = await get("/v1/songs/qbQ0IFxj/related");
     expect(res.status).toBe(200);
-    const keys = Related.parse(await res.json()).sections.map((s) => s.key);
-    expect(keys).not.toContain("reco");
+    const body = Related.parse(await res.json());
+    const keys = body.sections.map((s) => s.key);
+    expect(keys[0]).toBe("reco");
     expect(keys).toEqual(expect.arrayContaining(["sameArtists", "artists"]));
+    expect(body.sections.map((s) => s.position)).toEqual(body.sections.map((_, i) => i + 1));
   });
 
   it("rejects ids that are not ids", async () => {
