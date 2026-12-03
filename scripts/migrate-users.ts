@@ -39,11 +39,15 @@ const strip = (v: unknown): unknown =>
   Array.isArray(v)
     ? v.map(strip)
     : v && typeof v === "object"
-      ? Object.fromEntries(Object.entries(v).filter(([k]) => !media.test(k)).map(([k, x]) => [k, strip(x)]))
+      ? Object.fromEntries(
+          Object.entries(v)
+            .filter(([k]) => !media.test(k))
+            .map(([k, x]) => [k, strip(x)]),
+        )
       : v;
 
 const report = { users: old.users.length, withBcrypt: 0, needReset: 0, favorites: 0, recent: 0, playlists: 0, errors: [] as string[] };
-for (const u of old.users) (isBcrypt(u.password_hash) ? report.withBcrypt++ : report.needReset++);
+for (const u of old.users) isBcrypt(u.password_hash) ? report.withBcrypt++ : report.needReset++;
 
 if (!apply) {
   console.log("DRY RUN (no writes):", JSON.stringify(report, null, 2));
@@ -63,29 +67,42 @@ for (const u of old.users) {
     email_confirm: true,
     ...(isBcrypt(u.password_hash) ? { password_hash: u.password_hash as string } : {}),
   } as Parameters<typeof sb.auth.admin.createUser>[0]);
-  if (error || !data.user) { report.errors.push(`user ${u.username}: ${error?.message}`); continue; }
+  if (error || !data.user) {
+    report.errors.push(`user ${u.username}: ${error?.message}`);
+    continue;
+  }
   idMap.set(u.id, data.user.id);
   const p = await sb.from("profiles").insert({ user_id: data.user.id, username: u.username });
   if (p.error) report.errors.push(`profile ${u.username}: ${p.error.message}`);
 }
 
 for (const f of old.favorites) {
-  const uid = idMap.get(f.user_id); if (!uid) continue;
+  const uid = idMap.get(f.user_id);
+  if (!uid) continue;
   const { error } = await sb.from("favorites").upsert({ user_id: uid, item_id: f.item_id, item_type: f.item_type, item: strip(f.item) });
   error ? report.errors.push(`fav ${f.item_id}: ${error.message}`) : report.favorites++;
 }
 for (const r of old.recently_played) {
-  const uid = idMap.get(r.user_id); if (!uid) continue;
-  const { error } = await sb.from("recently_played").upsert({ user_id: uid, song_id: r.song_id, item: strip(r.item), ...(r.played_at ? { played_at: r.played_at } : {}) });
+  const uid = idMap.get(r.user_id);
+  if (!uid) continue;
+  const { error } = await sb
+    .from("recently_played")
+    .upsert({ user_id: uid, song_id: r.song_id, item: strip(r.item), ...(r.played_at ? { played_at: r.played_at } : {}) });
   error ? report.errors.push(`recent ${r.song_id}: ${error.message}`) : report.recent++;
 }
 for (const pl of old.playlists) {
-  const uid = idMap.get(pl.user_id); if (!uid) continue;
+  const uid = idMap.get(pl.user_id);
+  if (!uid) continue;
   const { data, error } = await sb.from("user_playlists").insert({ user_id: uid, name: pl.name }).select("id").single();
-  if (error || !data) { report.errors.push(`playlist ${pl.name}: ${error?.message}`); continue; }
+  if (error || !data) {
+    report.errors.push(`playlist ${pl.name}: ${error?.message}`);
+    continue;
+  }
   report.playlists++;
   if (pl.items.length) {
-    const ins = await sb.from("user_playlist_items").insert(pl.items.map((i) => ({ playlist_id: data.id, song_id: i.song_id, item: strip(i.item), position: i.position })));
+    const ins = await sb
+      .from("user_playlist_items")
+      .insert(pl.items.map((i) => ({ playlist_id: data.id, song_id: i.song_id, item: strip(i.item), position: i.position })));
     if (ins.error) report.errors.push(`items ${pl.name}: ${ins.error.message}`);
   }
 }
