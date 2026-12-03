@@ -4,8 +4,14 @@ import { decode } from "./common.js";
 
 type Raw = Record<string, any>;
 
-const DROP = (key: string) =>
-  key === "history" || key === "global_config" || key === "browse_discover" || key.startsWith("promo:vx:") || key === "modules";
+const DROP = (key: string) => key === "history" || key === "global_config" || key === "browse_discover" || key === "modules";
+
+/**
+ * Card types the app can open or play. Landing modules are kept as JioSaavn orders them (including the
+ * editorial "promo:vx:*" rows such as Fresh Hits or Best Of 90s), but items of other types (podcast
+ * shows, channels) are left out, and a module left empty by that is skipped.
+ */
+const PLAYABLE = new Set(["song", "album", "playlist", "artist", "radio_station"]);
 
 const strip = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
 
@@ -40,7 +46,9 @@ export function normalizeLaunch(launch: Raw, topSearches?: TSection | null): Nor
     if (DROP(key) || key === "city_mod") continue;
     const items = launch[key];
     if (!Array.isArray(items) || items.length === 0) continue;
-    sections.push(toSection(key, modules[key], items));
+    const section = toSection(key, modules[key], items);
+    section.items = section.items.filter((c) => PLAYABLE.has(c.type));
+    if (section.items.length) sections.push(section);
   }
   sections.sort((a, b) => a.position - b.position);
 

@@ -51,11 +51,14 @@ describe("cards and home", () => {
     expect(Card.parse(c)).toBeTruthy();
     expect(c.type).toBe("brand_new_thing");
   });
-  it("home drops history/global_config/browse_discover/promo and keeps city separate", () => {
+  it("home drops history/global_config/browse_discover, keeps editorial promo rows, and keeps city separate", () => {
     const n = normalizeLaunch(fx("launch-chennai"));
     const keys = n.sections.map((s) => s.key);
     for (const bad of ["history", "global_config", "browse_discover", "city_mod"]) expect(keys).not.toContain(bad);
-    expect(keys.some((k) => k.startsWith("promo:vx:"))).toBe(false);
+    const titles = n.sections.map((s) => s.title);
+    for (const t of ["Fresh Hits", "Top Genres & Moods", "Best Of 90s", "Top K-Pop"]) expect(titles).toContain(t);
+    expect(titles).not.toContain("Trending Podcasts"); // only podcast shows: nothing the app can open
+    for (const s of n.sections) for (const c of s.items) expect(["song", "album", "playlist", "artist", "radio_station"]).toContain(c.type);
     expect(n.city?.title).toMatch(/Chennai/);
     expect(JSON.stringify(n)).not.toMatch(FORBIDDEN);
     const positions = n.sections.map((s) => s.position);
