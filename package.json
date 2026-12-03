@@ -1,0 +1,39 @@
+{
+  "name": "tunetrek-api",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "tsx watch src/dev.ts",
+    "build": "echo 'no build step'",
+    "test": "vitest run",
+    "test:smoke": "vitest run --dir test/smoke",
+    "fixtures:record": "tsx scripts/record-fixtures.ts",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hono/zod-openapi": "^1.6.3",
+    "@scalar/hono-api-reference": "^0.12.28",
+    "@supabase/supabase-js": "^2.120.0",
+    "@upstash/redis": "^1.41.1",
+    "@vercel/functions": "^3.12.1",
+    "hono": "^4.13.23",
+    "lru-cache": "^11.5.4",
+    "p-limit": "^7.3.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "@hono/node-server": "^2.1.11",
+    "@types/node": "^26.6.11",
+    "msw": "^3.0.8",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
