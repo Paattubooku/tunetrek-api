@@ -28,7 +28,7 @@ const DECADES =
   /\d0s\b|retro|oldies|classics?\b|old is gold|golden|millennium|nostalgia|animutyalu|suvarna|june te sone|pattupetti|endendigu/i;
 const KIDS = /nursery|rhymes?\b|kiddie|baal geet|kids|chella kannane/i;
 const DEVOTIONAL =
-  /sai\s?(baba|ram)?\b|ganesh|ganpati|hanuman|bajrang|yesu|yeshu|jesus|masih|allah|allavin|bhakti|bhajan|kirtan|murugan|amman|maakali|lakshmi|\bshiv|shankar|shambo|bhole|krishna|\brama?\b|narayan|deivam|devare|aalayam|\bmata\b|ambe|jinendra|ayyappa|stuti|shakti|\bguru|rabb|roohani|swami|vitthal|datta|devi|durge|raghavendra|namah|aradhana|guruvayoor|keshava|kutcheri|kacheri|sabha|vachana|balak nath|tatvika|sufiyana|qalaam|gurbani/i;
+  /\bsai(baba)?\b|ganesh|ganpati|hanuman|bajrang|yesu|yeshu|jesus|masih|allah|allavin|bhakti|bhajan|kirtan|murugan|amman|maakali|lakshmi|\bshiv|shankar|shambo|bhole|krishna|\brama?\b|narayan|deivam|devare|aalayam|\bmata\b|ambe|jinendra|ayyappa|stuti|shakti|\bguru|rabb|roohani|swami|vitthal|datta|devi|durge|raghavendra|namah|aradhana|guruvayoor|keshava|kutcheri|kacheri|sabha|vachana|balak nath|tatvika|sufiyana|qalaam|gurbani/i;
 
 export function categorize(name: string, kind: Station["kind"]): StationCategory {
   if (kind === "artist") return "artists";
@@ -114,7 +114,7 @@ export function shelves(byLang: Station[][]): StationShelf[] {
 const DIRECTORY_TTL = 6 * 3600;
 
 async function directoryFor(lang: string): Promise<Station[]> {
-  const r = await cached(`v1:radio-directory:${lang}`, DIRECTORY_TTL, async () => {
+  const r = await cached(`v2:radio-directory:${lang}`, DIRECTORY_TTL, async () => {
     const res = await saavnFetch<unknown>(CALLS.radioDirectory, { language: lang }, { cookie: langCookie(lang) });
     // The directory comes back in a random order each call; sort so a cached copy reads the same.
     return normalizeStations(res.data, lang).sort((a, b) => a.name.localeCompare(b.name));
