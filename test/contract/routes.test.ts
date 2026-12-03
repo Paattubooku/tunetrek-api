@@ -273,6 +273,22 @@ describe("safety", () => {
     delete process.env.CORS_ORIGINS;
   });
 
+  it("CORS preflight allows every method the API uses (PUT saves languages, passwords, playlist order)", async () => {
+    process.env.CORS_ORIGINS = "https://tunetrek-frontend.vercel.app";
+    const spec = await (await get("/openapi.json")).json();
+    const used = new Set<string>();
+    for (const ops of Object.values(spec.paths) as Record<string, unknown>[]) for (const m of Object.keys(ops)) used.add(m.toUpperCase());
+    expect(used.has("PUT")).toBe(true);
+    const r = await app.request("/v1/me/preferences", {
+      method: "OPTIONS",
+      headers: { origin: "https://tunetrek-frontend.vercel.app", "access-control-request-method": "PUT" },
+    });
+    expect(r.status).toBe(204);
+    const allowed = (r.headers.get("access-control-allow-methods") ?? "").split(",");
+    for (const m of used) expect(allowed).toContain(m);
+    delete process.env.CORS_ORIGINS;
+  });
+
   it("rate limits per client IP with 429 problem+json", async () => {
     process.env.RATE_LIMIT_PER_MIN = "3";
     const hs = { "x-real-ip": "10.9.9.9" };
