@@ -1,4 +1,5 @@
 import { OpenAPIHono, z } from "@hono/zod-openapi";
+import { waitUntil } from "@vercel/functions";
 import { Album, Artist, Card, Page, Playlist, Section, Song } from "../schemas/index.js";
 import {
   getAlbum,
@@ -11,11 +12,26 @@ import {
   resolve,
 } from "../services/catalog.js";
 import { HttpError } from "../services/errors.js";
-import { type AppEnv, IdSchema, jsonRoute, PageQuery, send } from "./util.js";
+import { albumRelated, playlistRelated, songRelated } from "../services/related.js";
+import { type AppEnv, GeoQuery, geoFor, IdSchema, jsonRoute, PageQuery, send } from "./util.js";
 
 export const catalogRoutes = new OpenAPIHono<AppEnv>();
 const sort = z.enum(["popularity", "latest", "alphabetical"]).default("popularity");
 const idParam = z.object({ id: IdSchema });
+
+/** Warm the "related" rows while the client renders the detail page (its next request). */
+const prefetch = (p: () => Promise<unknown>) => {
+  try {
+    waitUntil(
+      p().then(
+        () => undefined,
+        () => undefined,
+      ),
+    );
+  } catch {
+    /* outside a request context (tests): skip */
+  }
+};
 
 catalogRoutes.openapi(
   jsonRoute({
@@ -30,6 +46,7 @@ catalogRoutes.openapi(
     const ids = c.req.valid("param").id.split(",").filter(Boolean);
     if (ids.length > 20) throw new HttpError(400, "At most 20 ids", "Bad Request");
     const wantRelated = c.req.valid("query").related === "true";
+    if (ids.length === 1 && !wantRelated) prefetch(() => songRelated(ids[0] as string));
     const [songs, sugg] = await Promise.all([getSongs(ids), wantRelated ? getSuggestions(ids[0] as string, 20) : Promise.resolve(null)]);
     const related = sugg?.value.length ? [{ key: "reco", title: "You Might Like", position: 1, items: sugg.value }] : undefined;
     return send(c, { ...songs, value: { songs: songs.value, ...(related ? { related } : {}) } }, 6 * 3600);
@@ -57,7 +74,12 @@ catalogRoutes.openapi(
     request: { params: idParam },
     schema: Album,
   }),
-  async (c) => send(c, await getAlbum(c.req.valid("param").id), 6 * 3600),
+  async (c) => {
+    const id = c.req.valid("param").id;
+    const r = await getAlbum(id);
+    prefetch(() => albumRelated(id));
+    return send(c, r, 6 * 3600);
+  },
 );
 
 catalogRoutes.openapi(
@@ -71,7 +93,10 @@ catalogRoutes.openapi(
   }),
   async (c) => {
     const { page, limit } = c.req.valid("query");
-    const r = await getPlaylist(c.req.valid("param").id, page, limit);
+    const id = c.req.valid("param").id;
+    const r = await getPlaylist(id, page, limit);
+    const listId = r.value.items[0]?.id;
+    if (page === 1 && listId) prefetch(() => playlistRelated(id, geoFor(c, {}).langs[0] ?? "hindi", listId));
     const { items, ...rest } = r.value;
     return send(c, { ...r, value: { playlist: items[0] as z.infer<typeof Playlist>, ...rest } }, 3600);
   },
@@ -125,4 +150,55 @@ catalogRoutes.openapi(
     schema: Card,
   }),
   async (c) => send(c, await resolve(c.req.valid("query").token, c.req.valid("query").type), 6 * 3600),
+);
+
+// ---- related ("more like this") rows: one call, resolved in parallel server-side ----
+const Related = z.object({ sections: z.array(Section) });
+
+catalogRoutes.openapi(
+  jsonRoute({
+    method: "get",
+    path: "/v1/albums/{id}/related",
+    tags: ["Albums"],
+    summary: "Rows for an album page: you might like, trending, same year, artists",
+    request: { params: idParam },
+    schema: Related,
+  }),
+  async (c) => {
+    const r = await albumRelated(c.req.valid("param").id);
+    return send(c, { ...r, value: { sections: r.value } }, 6 * 3600);
+  },
+);
+
+catalogRoutes.openapi(
+  jsonRoute({
+    method: "get",
+    path: "/v1/playlists/{id}/related",
+    tags: ["Playlists"],
+    summary: "Rows for a playlist page: related and trending playlists",
+    request: { params: idParam, query: z.object({ lang: GeoQuery.lang }) },
+    schema: Related,
+  }),
+  async (c) => {
+    const q = c.req.valid("query");
+    const { langs } = geoFor(c, q);
+    const r = await playlistRelated(c.req.valid("param").id, langs[0] ?? "hindi");
+    // Trending depends on language: CDN-cache only when the language is in the URL.
+    return send(c, { ...r, value: { sections: r.value } }, 6 * 3600, !!q.lang);
+  },
+);
+
+catalogRoutes.openapi(
+  jsonRoute({
+    method: "get",
+    path: "/v1/songs/{id}/related",
+    tags: ["Songs"],
+    summary: "Rows for a song: you might like, same artists, trending, artists",
+    request: { params: idParam },
+    schema: Related,
+  }),
+  async (c) => {
+    const r = await songRelated(c.req.valid("param").id);
+    return send(c, { ...r, value: { sections: r.value } }, 6 * 3600);
+  },
 );

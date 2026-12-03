@@ -21,6 +21,10 @@ export const CALLS = {
   radioCreateFeatured: "webradio.createFeaturedStation",
   radioSongs: "webradio.getSong",
   reco: "reco.getreco",
+  recoAlbum: "reco.getAlbumReco",
+  recoPlaylist: "reco.getPlaylistReco",
+  topAlbumsOfYear: "search.topAlbumsoftheYear",
+  artistOtherTopSongs: "search.artistOtherTopSongs",
 } as const;
 
 export type CallKey = keyof typeof CALLS;

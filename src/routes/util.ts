@@ -56,7 +56,12 @@ export function jsonRoute<S extends z.ZodType, R extends ReqCfg = Record<string,
 export function send<T>(c: Context<AppEnv>, r: Cached<T>, ttlSec: number, cdn = true) {
   const t = c.get("timing");
   t.cache = r.status;
-  c.header("cache-control", cdn ? `public, s-maxage=${ttlSec}, stale-while-revalidate=${ttlSec}` : "private, no-store");
+  // Long SWR/SIE windows: after the first request the CDN answers instantly with the last copy and
+  // refreshes it in the background; if JioSaavn is down, users still get the last good copy.
+  c.header(
+    "cache-control",
+    cdn ? `public, s-maxage=${ttlSec}, stale-while-revalidate=${Math.max(ttlSec, 86400)}, stale-if-error=86400` : "private, no-store",
+  );
   const body =
     r.warning && r.value && typeof r.value === "object" && !Array.isArray(r.value) ? { ...r.value, warning: r.warning } : r.value;
   if (r.warning) c.header("warning", `110 - "${r.warning}"`);

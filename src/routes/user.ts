@@ -1,5 +1,6 @@
 import { OpenAPIHono, z } from "@hono/zod-openapi";
 import { env } from "../env.js";
+import { allowed as originAllowed } from "../middleware/core.js";
 import { HttpError } from "../services/errors.js";
 import { requireUser, type UserVars } from "../user/auth.js";
 import { stripMedia, userClient } from "../user/supabase.js";
@@ -51,6 +52,158 @@ publicUserRoutes.openapi(
     if (res.status === 401) throw new HttpError(401, "Invalid credentials", "Unauthorized");
     if (!res.ok) throw new HttpError(502, "Login service failed", "Bad Gateway");
     return c.json((await res.json()) as { session: Record<string, unknown> }, 200);
+  },
+);
+
+// ---------- public: sign-up, password reset, token refresh ----------
+const Username = z.string().regex(/^[A-Za-z0-9_.]{3,30}$/, "3-30 letters, numbers, _ or .");
+const Email = z.string().email().max(254);
+const Password = z.string().min(8).max(200);
+const Session = z.object({ session: z.record(z.string(), z.unknown()) });
+
+/** Only redirect to our own frontends (CORS allowlist); Supabase also checks its own allowlist. */
+const safeRedirect = (url: string | undefined): string | undefined => {
+  if (!url) return undefined;
+  try {
+    return originAllowed(new URL(url).origin) ? url : undefined;
+  } catch {
+    return undefined;
+  }
+};
+
+publicUserRoutes.openapi(
+  jsonRoute({
+    method: "get",
+    path: "/v1/auth/username-available",
+    tags: ["Auth"],
+    summary: "Is this username free? (for the sign-up form)",
+    request: { query: z.object({ username: z.string().max(30) }) },
+    schema: z.object({ username: z.string(), available: z.boolean() }),
+  }),
+  async (c) => {
+    const { username } = c.req.valid("query");
+    const sb = await userClient();
+    const { data, error } = await sb.rpc("username_available", { p_username: username });
+    fail(error, "username check");
+    c.header("cache-control", "no-store");
+    return c.json({ username, available: data === true }, 200);
+  },
+);
+
+publicUserRoutes.openapi(
+  jsonRoute({
+    method: "post",
+    path: "/v1/auth/register",
+    tags: ["Auth"],
+    summary: "Create an account (username + email + password). Sends a confirmation e-mail",
+    request: {
+      body: {
+        content: {
+          "application/json": {
+            schema: z.object({ username: Username, email: Email, password: Password, redirectTo: z.string().url().optional() }),
+          },
+        },
+        required: true,
+      },
+    },
+    schema: z.object({
+      userId: z.string().nullable(),
+      needsConfirmation: z.boolean(),
+      session: z.record(z.string(), z.unknown()).nullable(),
+    }),
+  }),
+  async (c) => {
+    const b = c.req.valid("json");
+    const sb = await userClient();
+    c.header("cache-control", "no-store");
+    const avail = await sb.rpc("username_available", { p_username: b.username });
+    if (avail.data === false) throw new HttpError(409, "Username is taken", "Conflict");
+    const redirect = safeRedirect(b.redirectTo);
+    const { data, error } = await sb.auth.signUp({
+      email: b.email,
+      password: b.password,
+      options: { data: { username: b.username }, ...(redirect ? { emailRedirectTo: redirect } : {}) },
+    });
+    if (error) {
+      // The profile trigger rejects a username taken in a race; Supabase reports it as a DB error.
+      if (/database error/i.test(error.message)) throw new HttpError(409, "Username is taken", "Conflict");
+      throw new HttpError(error.status === 429 ? 429 : 400, error.message, error.status === 429 ? "Too Many Requests" : "Bad Request");
+    }
+    return c.json(
+      {
+        userId: data.user?.id ?? null,
+        needsConfirmation: !data.session,
+        session: (data.session as unknown as Record<string, unknown>) ?? null,
+      },
+      200,
+    );
+  },
+);
+
+publicUserRoutes.openapi(
+  jsonRoute({
+    method: "post",
+    path: "/v1/auth/forgot-password",
+    tags: ["Auth"],
+    summary: "E-mail a password-reset link. Always answers ok (no account enumeration)",
+    request: {
+      body: {
+        content: { "application/json": { schema: z.object({ email: Email, redirectTo: z.string().url().optional() }) } },
+        required: true,
+      },
+    },
+    schema: Ok,
+  }),
+  async (c) => {
+    const b = c.req.valid("json");
+    const sb = await userClient();
+    const redirect = safeRedirect(b.redirectTo);
+    await sb.auth.resetPasswordForEmail(b.email, redirect ? { redirectTo: redirect } : undefined);
+    c.header("cache-control", "no-store");
+    return c.json({ ok: true as const }, 200);
+  },
+);
+
+publicUserRoutes.openapi(
+  jsonRoute({
+    method: "post",
+    path: "/v1/auth/refresh",
+    tags: ["Auth"],
+    summary: "Exchange a refresh token for a new session",
+    request: {
+      body: { content: { "application/json": { schema: z.object({ refreshToken: z.string().min(10).max(2000) }) } }, required: true },
+    },
+    schema: Session,
+  }),
+  async (c) => {
+    const sb = await userClient();
+    const { data, error } = await sb.auth.refreshSession({ refresh_token: c.req.valid("json").refreshToken });
+    c.header("cache-control", "no-store");
+    if (error || !data.session) throw new HttpError(401, "Invalid or expired refresh token", "Unauthorized");
+    return c.json({ session: data.session as unknown as Record<string, unknown> }, 200);
+  },
+);
+
+publicUserRoutes.openapi(
+  jsonRoute({
+    method: "post",
+    path: "/v1/auth/logout",
+    tags: ["Auth"],
+    summary: "Revoke the bearer token's session (refresh tokens stop working)",
+    schema: Ok,
+  }),
+  async (c) => {
+    const e = env();
+    const token = c.req.header("authorization")?.replace(/^Bearer\s+/i, "");
+    c.header("cache-control", "no-store");
+    if (token && e.SUPABASE_URL && e.SUPABASE_ANON_KEY) {
+      await fetch(`${e.SUPABASE_URL}/auth/v1/logout`, {
+        method: "POST",
+        headers: { apikey: e.SUPABASE_ANON_KEY, authorization: `Bearer ${token}` },
+        signal: AbortSignal.timeout(5000),
+      }).catch(() => undefined);
+    }
+    return c.json({ ok: true as const }, 200);
   },
 );
 
@@ -111,6 +264,32 @@ userRoutes.openapi(
       .upsert({ user_id: c.get("userId"), username }, { onConflict: "user_id" });
     fail(error, "username");
     return c.json({ userId: c.get("userId"), username }, 200);
+  },
+);
+
+userRoutes.openapi(
+  jsonRoute({
+    method: "put",
+    path: "/v1/me/password",
+    tags: ["Me"],
+    summary: "Set a new password (signed in, or with the session from a reset link)",
+    request: { body: { content: { "application/json": { schema: z.object({ password: Password }) } }, required: true } },
+    schema: Ok,
+  }),
+  async (c) => {
+    const e = env();
+    const token = c.req.header("authorization")?.replace(/^Bearer\s+/i, "") ?? "";
+    const res = await fetch(`${e.SUPABASE_URL}/auth/v1/user`, {
+      method: "PUT",
+      headers: { apikey: e.SUPABASE_ANON_KEY ?? "", authorization: `Bearer ${token}`, "content-type": "application/json" },
+      body: JSON.stringify({ password: c.req.valid("json").password }),
+      signal: AbortSignal.timeout(8000),
+    });
+    if (!res.ok) {
+      const msg = ((await res.json().catch(() => ({}))) as { msg?: string; message?: string }).msg ?? "Could not update password";
+      throw new HttpError(res.status === 422 ? 422 : 400, msg, res.status === 422 ? "Unprocessable Entity" : "Bad Request");
+    }
+    return c.json({ ok: true as const }, 200);
   },
 );
 
