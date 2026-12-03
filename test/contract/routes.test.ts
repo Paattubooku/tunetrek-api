@@ -62,6 +62,17 @@ describe("home + geo (G1)", () => {
     expect(top[1]).toContain("L=tamil,english");
   });
 
+  it("falls back to the state's main city when the user's city has no city section", async () => {
+    trustIp(EGRESS);
+    const { body } = await json("/v1/home?city=Tambaram&state=TN");
+    expect(body.city?.title).toContain("Chennai");
+    expect(body.location).toMatchObject({ city: "Tambaram", matched: false });
+    const cities = seen
+      .filter((s) => s.call === "webapi.getLaunchData" && s.cookie?.includes("geo="))
+      .map((s) => decodeURIComponent(s.cookie ?? "").match(/geo=[^,]+,IN,[^,]*,([^,]+)/)?.[1]);
+    expect(cities).toEqual(["Tambaram", "Tambaram", "Chennai"]);
+  });
+
   it("on mismatch forces a fresh egress IP and retries exactly once", async () => {
     trustIp("198.51.100.99"); // JioSaavn does not trust the cached egress IP → mismatch
     const { body } = await json("/v1/home?city=Mumbai&state=MH");

@@ -1,5 +1,6 @@
 import { type Cached, cached } from "../cache/index.js";
 import { cityKey, type GeoContext, langKey } from "../geo/context.js";
+import { pinFor, stateHub } from "../geo/regions-in.js";
 import { saavnFetch } from "../saavn/client.js";
 import { buildCookie, langCookie } from "../saavn/cookies.js";
 import { getEgressIp } from "../saavn/egress.js";
@@ -20,9 +21,9 @@ function log(o: Record<string, unknown>) {
 /** Fetch launch data with a per-user geo cookie, verify the city, retry once on mismatch (§7.4). */
 export async function fetchLaunch(geo: GeoContext, langs: string[]): Promise<LaunchResult> {
   const lang = langs.join(",");
-  const go = async (force: boolean) => {
+  const go = async (force: boolean, g: GeoContext = geo) => {
     const ip = await getEgressIp({ force });
-    const cookie = buildCookie(ip, geo, lang);
+    const cookie = buildCookie(ip, g, lang);
     const r = await saavnFetch<Raw>(CALLS.launch, {}, { cookie });
     return r.data;
   };
@@ -37,6 +38,17 @@ export async function fetchLaunch(geo: GeoContext, langs: string[]): Promise<Lau
     matched = cityMatches(title, geo.city);
   }
   log({ counter: matched ? "geo_match" : "geo_mismatch", requested: geo.city, got: title });
+  // No city section at all for this place (suburbs such as Tambaram): use the state's main city,
+  // so Home still shows e.g. "What's Hot In Chennai" instead of nothing.
+  const hub = stateHub(geo.stateCode);
+  if (!title && hub && hub.toLowerCase() !== geo.city.toLowerCase()) {
+    const alt = await go(false, { ...geo, city: hub, pin: pinFor(hub) }).catch(() => null);
+    const altTitle: string | null = alt?.modules?.city_mod?.title ?? null;
+    if (alt && cityMatches(altTitle, hub)) {
+      log({ counter: "geo_hub_fallback", requested: geo.city, got: altTitle });
+      return { launch: alt, matched: false };
+    }
+  }
   return { launch: data, matched };
 }
 

@@ -96,3 +96,17 @@ const CITY_PIN: Record<string, string> = {
 /** JioSaavn ignores the PIN's value but drops the city section when it is empty, so always send one. */
 export const pinFor = (city: string, given?: string): string =>
   given?.trim() ? given.trim() : (CITY_PIN[city.trim().toLowerCase()] ?? "000000");
+
+/**
+ * The city JioSaavn publishes a "What's Hot In …" section for, per state. Used when the user's own
+ * city (often a suburb, e.g. Tambaram) has none. Only cities verified to return their own section.
+ */
+const STATE_HUB: Record<string, string> = {
+  TN: "Chennai",
+  MH: "Mumbai",
+  TG: "Hyderabad",
+  WB: "Kolkata",
+  KL: "Kochi",
+  GJ: "Ahmedabad",
+};
+export const stateHub = (stateCode: string | undefined): string | undefined => (stateCode ? STATE_HUB[stateCode.toUpperCase()] : undefined);

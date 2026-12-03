@@ -19,6 +19,12 @@ function launch(cookie: string | null) {
     });
   }
   const [ip, , , city] = decodeURIComponent(m[1] as string).split(",");
+  // A suburb JioSaavn has no city section for.
+  if (city === "Tambaram") {
+    const { city_mod: _c, modules, ...rest } = fx("launch-chennai");
+    const { city_mod: _m, ...mods } = modules;
+    return HttpResponse.json({ ...rest, modules: mods });
+  }
   const file = ip === (globalThis as any).__trustedIp ? CITY_FX[city as string] : "launch-chennai";
   return HttpResponse.json(fx(file ?? "launch-chennai"));
 }
