@@ -59,3 +59,31 @@ describe("user routes (no live DB)", () => {
     expect(JSON.stringify(out)).toBe('{"id":"1","nested":{"keep":1,"list":[{"ok":true}]}}');
   });
 });
+
+describe("auth routes (no live DB)", () => {
+  const post = (path: string, body: unknown) =>
+    app.request(path, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
+
+  it("register validates username, email and password before calling Supabase", async () => {
+    expect((await post("/v1/auth/register", { username: "a", email: "x@example.com", password: "longenough1" })).status).toBe(400);
+    expect((await post("/v1/auth/register", { username: "valid_name", email: "nope", password: "longenough1" })).status).toBe(400);
+    expect((await post("/v1/auth/register", { username: "valid_name", email: "x@example.com", password: "short" })).status).toBe(400);
+  });
+
+  it("register / forgot / refresh / availability answer 503 when Supabase is not configured", async () => {
+    expect((await post("/v1/auth/register", { username: "valid_name", email: "x@example.com", password: "longenough1" })).status).toBe(503);
+    expect((await post("/v1/auth/forgot-password", { email: "x@example.com" })).status).toBe(503);
+    expect((await post("/v1/auth/refresh", { refreshToken: "0123456789abc" })).status).toBe(503);
+    expect((await app.request("/v1/auth/username-available?username=valid_name")).status).toBe(503);
+  });
+
+  it("logout always answers ok and PUT /v1/me/password needs a token", async () => {
+    expect((await post("/v1/auth/logout", {})).status).toBe(200);
+    const res = await app.request("/v1/me/password", {
+      method: "PUT",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ password: "longenough1" }),
+    });
+    expect(res.status).toBe(401);
+  });
+});

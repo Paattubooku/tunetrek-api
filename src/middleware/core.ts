@@ -29,7 +29,7 @@ export const requestId: MiddlewareHandler = async (c, next) => {
   );
 };
 
-function allowed(origin: string): boolean {
+export function allowed(origin: string): boolean {
   const list = (env().CORS_ORIGINS ?? "http://localhost:5173")
     .split(",")
     .map((s) => s.trim())

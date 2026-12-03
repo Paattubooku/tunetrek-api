@@ -37,6 +37,10 @@ const FIXTURE_BY_CALL: Record<string, string> = {
   "artist.getArtistPageDetails": "artist-page",
   "artist.getArtistMoreSong": "artist-more-songs",
   "artist.getArtistMoreAlbum": "artist-more-albums",
+  "reco.getAlbumReco": "reco-album",
+  "reco.getPlaylistReco": "reco-playlist",
+  "search.topAlbumsoftheYear": "top-albums-year",
+  "search.artistOtherTopSongs": "artist-other-songs",
 };
 
 export const server = setupServer(
@@ -51,6 +55,7 @@ export const server = setupServer(
       return HttpResponse.json(fx(t === "album" ? "album-webapi" : t === "artist" ? "artist-webapi" : "song-webapi"));
     }
     if (call === "reco.getreco") return HttpResponse.json([]);
+    if (call === "content.getTrending" && u.searchParams.get("entity_type") === "album") return HttpResponse.json(fx("trending-album"));
     if (call.startsWith("webradio.create")) return HttpResponse.json({ stationid: "st-1" });
     if (call === "webradio.getSong") {
       const [a, b, c] = fx("search-songs").results;
