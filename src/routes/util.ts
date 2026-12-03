@@ -29,7 +29,7 @@ const problemContent = { "application/problem+json": { schema: Problem } };
 
 type ReqCfg = NonNullable<RouteConfig["request"]>;
 export function jsonRoute<S extends z.ZodType, R extends ReqCfg = Record<string, never>, P extends string = string>(def: {
-  method: "get" | "post";
+  method: "get" | "post" | "put" | "patch" | "delete";
   path: P;
   tags: string[];
   summary: string;
