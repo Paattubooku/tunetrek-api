@@ -7,6 +7,7 @@ import { onError, onNotFound, problem } from "./middleware/errors.js";
 import { catalogRoutes } from "./routes/catalog.js";
 import { homeRoutes } from "./routes/home.js";
 import { radioRoutes } from "./routes/radio.js";
+import { recoRoutes } from "./routes/reco.js";
 import { searchRoutes } from "./routes/search.js";
 import { publicUserRoutes, userRoutes } from "./routes/user.js";
 import type { AppEnv } from "./routes/util.js";
@@ -30,6 +31,7 @@ export function createApp() {
   app.route("/", radioRoutes);
   app.route("/", publicUserRoutes);
   app.route("/", userRoutes as never);
+  app.route("/", recoRoutes as never);
   app.doc("/openapi.json", {
     openapi: "3.0.3",
     info: {

@@ -649,6 +649,8 @@ userRoutes.openapi(
       ).error,
       "preferences",
     );
+    // Languages shape every mix: drop the stored ones so they rebuild in the new languages.
+    await c.get("sb").from("reco_mixes").delete().eq("user_id", c.get("userId"));
     return c.json({ ok: true as const }, 200);
   },
 );
