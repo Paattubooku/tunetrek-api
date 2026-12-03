@@ -85,3 +85,19 @@ export async function startStation(req: StationRequest, limit = 20): Promise<{ s
 export const getStationSongs = (stationId: string, limit: number, next: 0 | 1): Promise<TSong[]> => stationSongs(stationId, limit, next);
 
 export type { Cached };
+
+/**
+ * JioSaavn's own "queue" radio seeded with several songs at once: its crowd-based
+ * "people who play these also play" engine. The best candidate source for recommendations.
+ */
+export async function queueRadio(songIds: string[], langs: string[], limit = 40): Promise<TSong[]> {
+  const ids = [...new Set(songIds)].slice(0, 15);
+  if (!ids.length) return [];
+  const opts = radioOpts(parseLangs(langs.join(",")));
+  const r = await saavnFetch<Raw>(CALLS.radioCreateEntity, { entity_id: JSON.stringify(ids), entity_type: "queue" }, opts);
+  const id = r.data?.stationid;
+  if (!id) return [];
+  const s = await saavnFetch<Raw>(CALLS.radioSongs, { stationid: String(id), k: limit, next: 1 }, opts);
+  rememberStreams(s.data);
+  return normalizeRadioSongs(s.data);
+}
