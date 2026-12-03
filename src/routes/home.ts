@@ -34,9 +34,11 @@ homeRoutes.openapi(
     schema: z.object({ location: Home.shape.location, city: Section.nullable() }),
   }),
   async (c) => {
-    const { geo, langs, cdn } = geoFor(c, c.req.valid("query"));
+    const query = c.req.valid("query");
+    const { geo, langs, cdn } = geoFor(c, query);
     const r = await getHome(geo, langs);
-    return send(c, { ...r, value: { location: r.value.location, city: r.value.city } }, HOME_TTL, cdn);
+    const city = r.value.city && query.limit ? { ...r.value.city, items: r.value.city.items.slice(0, query.limit) } : r.value.city;
+    return send(c, { ...r, value: { location: r.value.location, city } }, HOME_TTL, cdn);
   },
 );
 
