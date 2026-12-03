@@ -28,7 +28,7 @@ const DECADES =
   /\d0s\b|retro|oldies|classics?\b|old is gold|golden|millennium|nostalgia|animutyalu|suvarna|june te sone|pattupetti|endendigu/i;
 const KIDS = /nursery|rhymes?\b|kiddie|baal geet|kids|chella kannane/i;
 const DEVOTIONAL =
-  /\bsai(baba)?\b|ganesh|ganpati|hanuman|bajrang|yesu|yeshu|jesus|masih|allah|allavin|bhakti|bhajan|kirtan|murugan|amman|maakali|lakshmi|\bshiv|shankar|shambo|bhole|krishna|\brama?\b|narayan|deivam|devare|aalayam|\bmata\b|ambe|jinendra|ayyappa|stuti|shakti|\bguru|rabb|roohani|swami|vitthal|datta|devi|durge|raghavendra|namah|aradhana|guruvayoor|keshava|kutcheri|kacheri|sabha|vachana|balak nath|tatvika|sufiyana|qalaam|gurbani/i;
+  /\bsai(baba)?\b|ezhumalai|venkate|balaji|perumal|tirupati|govinda|ganesh|ganpati|hanuman|bajrang|yesu|yeshu|jesus|masih|allah|allavin|bhakti|bhajan|kirtan|murugan|amman|maakali|lakshmi|\bshiv|shankar|shambo|bhole|krishna|\brama?\b|narayan|deivam|devare|aalayam|\bmata\b|ambe|jinendra|ayyappa|stuti|shakti|\bguru|rabb|roohani|swami|vitthal|datta|devi|durge|raghavendra|namah|aradhana|guruvayoor|keshava|kutcheri|kacheri|sabha|vachana|balak nath|tatvika|sufiyana|qalaam|gurbani/i;
 
 export function categorize(name: string, kind: Station["kind"]): StationCategory {
   if (kind === "artist") return "artists";
