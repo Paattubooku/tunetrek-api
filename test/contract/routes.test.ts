@@ -167,6 +167,37 @@ describe("radio + suggestions", () => {
     expect(text).not.toMatch(FORBIDDEN);
   });
 
+  it("artist radio plays in the listener's languages: L cookie on create and on every batch", async () => {
+    const res = await app.request("/v1/radio/stations", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ type: "artist", name: "A.R. Rahman", artistId: "456269", lang: "tamil,english" }),
+    });
+    const body = await res.json();
+    expect(res.status).toBe(200);
+    expect(body.stationId).toBe("st-1~L~tamil.english");
+    const create = seen.find((s) => s.call === "webradio.createArtistStation");
+    expect(create?.params.get("language")).toBe("tamil");
+    expect(decodeURIComponent(create?.cookie ?? "")).toContain("L=tamil,english");
+    // Later batches use the tagged id: raw id upstream, same language cookie.
+    seen.length = 0;
+    const more = await app.request(`/v1/radio/${encodeURIComponent(body.stationId)}/songs?limit=5&next=1`);
+    expect(more.status).toBe(200);
+    const get = seen.find((s) => s.call === "webradio.getSong");
+    expect(get?.params.get("stationid")).toBe("st-1");
+    expect(decodeURIComponent(get?.cookie ?? "")).toContain("L=tamil,english");
+  });
+
+  it("song radio keeps an untagged id and sends no language cookie", async () => {
+    const res = await app.request("/v1/radio/stations", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ type: "song", songId: "qbQ0IFxj" }),
+    });
+    expect((await res.json()).stationId).toBe("st-1");
+    expect(seen.find((s) => s.call === "webradio.getSong")?.cookie ?? "").not.toContain("L=");
+  });
+
   it("POST /v1/radio/stations returns stationId + songs with the seed first", async () => {
     const seed = "qbQ0IFxj";
     const res = await app.request("/v1/radio/stations", {

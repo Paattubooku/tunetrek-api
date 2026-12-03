@@ -28,7 +28,7 @@ radioRoutes.openapi(
   },
 );
 
-const stationId = z.string().regex(/^[A-Za-z0-9_,~^.-]{1,160}$/);
+const stationId = z.string().regex(/^[A-Za-z0-9_,~^.-]{1,240}$/);
 
 radioRoutes.openapi(
   jsonRoute({
