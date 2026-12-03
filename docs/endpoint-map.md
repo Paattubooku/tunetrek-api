@@ -26,4 +26,4 @@ Every route of `tunetrek-backend` (and the `mserver-pi` routes the frontend call
 | `GET /favorites/:user_id`, `POST /favorites/add`, `POST /favorites/remove` | `GET/POST /v1/me/favorites`, `DELETE /v1/me/favorites/{type}/{id}` | User from the token (old trusted `user_id` from the client) + RLS |
 | `/recently-played/:user_id`, `/add`, `/clear` | `GET/POST/DELETE /v1/me/recent` | Same |
 | `POST /playlist`, `GET /playlists` | `/v1/me/playlists` CRUD, items, order | Same |
-| `GET /mediaURL/:id/:urlid` | **Not ported** | Decrypts JioSaavn's protected stream URLs; excluded by the PRD (§3). Owner decision |
+| `GET /mediaURL/:id/:urlid` (+ `/details` first) | `GET /v1/me/stream?ids=a,b,c` (signed-in only) | One call for the whole queue instead of two per track; usually served from memory. Owner decision, see `decisions/0006-playback.md` |

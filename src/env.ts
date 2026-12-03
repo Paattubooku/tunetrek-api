@@ -13,6 +13,8 @@ const schema = z.object({
   UPSTASH_REDIS_REST_TOKEN: z.string().optional(),
   SUPABASE_URL: z.string().optional(),
   SUPABASE_ANON_KEY: z.string().optional(),
+  /** Comma list of Supabase user ids allowed to use /v1/me/stream. Unset = any signed-in user. */
+  STREAM_ALLOWED_USER_IDS: z.string().optional(),
   SUPABASE_SERVICE_ROLE_KEY: z.string().optional(),
   RATE_LIMIT_PER_MIN: z.coerce.number().int().positive().default(120),
 });

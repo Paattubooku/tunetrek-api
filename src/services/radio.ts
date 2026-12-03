@@ -5,6 +5,7 @@ import { normalizeRadioSongs } from "../saavn/normalize/radio.js";
 import type { TSong } from "../schemas/index.js";
 import { getSongs } from "./catalog.js";
 import { HttpError } from "./errors.js";
+import { rememberStreams } from "./stream.js";
 
 type Raw = Record<string, any>;
 export type StationRequest =
@@ -36,6 +37,7 @@ export async function createStation(req: StationRequest): Promise<string> {
 
 export async function stationSongs(stationId: string, limit: number, next: 0 | 1 = 0): Promise<TSong[]> {
   const r = await saavnFetch<Raw>(CALLS.radioSongs, { stationid: stationId, k: limit, next }, { ctx: RADIO_CTX });
+  rememberStreams(r.data);
   return normalizeRadioSongs(r.data);
 }
 
