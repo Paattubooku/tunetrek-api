@@ -62,6 +62,7 @@ export const server = setupServer(
     }
     if (call === "reco.getreco") return HttpResponse.json([]);
     if (call === "content.getTrending" && u.searchParams.get("entity_type") === "album") return HttpResponse.json(fx("trending-album"));
+    if (call === "webradio.getFeaturedStations") return HttpResponse.json(fx("radio-directory"));
     if (call.startsWith("webradio.create")) return HttpResponse.json({ stationid: "st-1" });
     if (call === "webradio.getSong") {
       const [a, b, c] = fx("search-songs").results;

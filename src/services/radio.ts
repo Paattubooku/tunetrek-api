@@ -101,3 +101,13 @@ export async function queueRadio(songIds: string[], langs: string[], limit = 40)
   rememberStreams(s.data);
   return normalizeRadioSongs(s.data);
 }
+
+/** A JioSaavn queue station seeded with several songs; returns a tagged station id for later batches. */
+export async function createQueueStation(songIds: string[], langs: string[]): Promise<string | null> {
+  const ids = [...new Set(songIds)].slice(0, 15);
+  if (!ids.length) return null;
+  const l = parseLangs(langs.join(","));
+  const r = await saavnFetch<Raw>(CALLS.radioCreateEntity, { entity_id: JSON.stringify(ids), entity_type: "queue" }, radioOpts(l));
+  const id = r.data?.stationid;
+  return id ? tagStation(String(id), l) : null;
+}

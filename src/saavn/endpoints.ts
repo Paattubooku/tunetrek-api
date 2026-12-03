@@ -20,6 +20,7 @@ export const CALLS = {
   radioCreateArtist: "webradio.createArtistStation",
   radioCreateFeatured: "webradio.createFeaturedStation",
   radioSongs: "webradio.getSong",
+  radioDirectory: "webradio.getFeaturedStations",
   reco: "reco.getreco",
   recoAlbum: "reco.getAlbumReco",
   recoPlaylist: "reco.getPlaylistReco",
