@@ -30,7 +30,7 @@ homeRoutes.openapi(
     path: "/v1/home/city",
     tags: ["Home"],
     summary: "Only the 'What's Hot In <city>' section",
-    request: { query: q },
+    request: { query: q.extend({ limit: z.coerce.number().int().min(1).max(50).optional() }) },
     schema: z.object({ location: Home.shape.location, city: Section.nullable() }),
   }),
   async (c) => {
