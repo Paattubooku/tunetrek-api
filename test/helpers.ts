@@ -51,6 +51,11 @@ export const server = setupServer(
       return HttpResponse.json(fx(t === "album" ? "album-webapi" : t === "artist" ? "artist-webapi" : "song-webapi"));
     }
     if (call === "reco.getreco") return HttpResponse.json([]);
+    if (call.startsWith("webradio.create")) return HttpResponse.json({ stationid: "st-1" });
+    if (call === "webradio.getSong") {
+      const [a, b, c] = fx("search-songs").results;
+      return HttpResponse.json({ stationid: "st-1", 0: { song: a }, 1: { song: b }, 2: { song: c } });
+    }
     const f = FIXTURE_BY_CALL[call];
     return f ? HttpResponse.json(fx(f)) : HttpResponse.json({ error: "unmocked" }, { status: 500 });
   }),

@@ -15,7 +15,7 @@ export type StationRequest =
 
 const RADIO_CTX = "android";
 
-async function createStation(req: StationRequest): Promise<string> {
+export async function createStation(req: StationRequest): Promise<string> {
   const run = async (call: string, params: Record<string, string | number | undefined>) => {
     const r = await saavnFetch<Raw>(call, params, { ctx: RADIO_CTX });
     const id = r.data?.stationid;

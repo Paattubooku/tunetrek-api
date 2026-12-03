@@ -2,7 +2,7 @@ import { z } from "@hono/zod-openapi";
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
 import { createApp } from "../../src/app.js";
 import { Album, Artist, Card, Home, Playlist, Section, Song } from "../../src/schemas/index.js";
-import { EGRESS, seen, server, trustIp } from "../helpers.js";
+import { EGRESS, fx, seen, server, trustIp } from "../helpers.js";
 
 const app = createApp();
 const get = (path: string, headers: Record<string, string> = {}) => app.request(path, { headers });
@@ -134,6 +134,49 @@ describe("catalog contracts", () => {
     expect(calls).toHaveLength(1);
     expect(calls[0]?.params.get("p")).toBe("2");
     expect(calls[0]?.params.get("n")).toBe("10");
+  });
+});
+
+describe("radio + suggestions", () => {
+  it("suggestions fall back to a station and drop the seed song", async () => {
+    const seed = fx("search-songs").results[0].id;
+    const { body, text } = await json(`/v1/songs/${seed}/suggestions?limit=5`);
+    expect(z.array(Song).safeParse(body).success).toBe(true);
+    expect(body.length).toBe(2);
+    expect(body.map((s: { id: string }) => s.id)).not.toContain(seed);
+    expect(text).not.toMatch(FORBIDDEN);
+  });
+
+  it("POST /v1/radio/stations returns stationId + songs with the seed first", async () => {
+    const seed = "qbQ0IFxj";
+    const res = await app.request("/v1/radio/stations", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ type: "song", songId: seed }),
+    });
+    const body = await res.json();
+    expect(res.status).toBe(200);
+    expect(body.stationId).toBe("st-1");
+    expect(body.songs[0].id).toBe(seed);
+    expect(JSON.stringify(body)).not.toMatch(FORBIDDEN);
+    const create = seen.find((s) => s.call === "webradio.createEntityStation");
+    expect(create?.params.get("entity_id")).toBe(JSON.stringify([seed]));
+  });
+
+  it("rejects an unknown station type and bad bodies", async () => {
+    const res = await app.request("/v1/radio/stations", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ type: "evil" }),
+    });
+    expect(res.status).toBe(400);
+  });
+
+  it("GET /v1/radio/:id/songs normalises the keyed shape and is not cached", async () => {
+    const res = await get("/v1/radio/st-1/songs?limit=3&next=1");
+    const body = await res.json();
+    expect(body.songs).toHaveLength(3);
+    expect(res.headers.get("cache-control")).toBe("no-store");
   });
 });
 

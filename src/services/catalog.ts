@@ -17,6 +17,7 @@ import {
 import { normalizeSong } from "../saavn/normalize/song.js";
 import type { TAlbum, TArtist, TCard, TPlaylist, TSection, TSong } from "../schemas/index.js";
 import { notFound } from "./errors.js";
+import { createStation, stationSongs } from "./radio.js";
 
 type Raw = Record<string, any>;
 const MIN = 60;
@@ -65,10 +66,15 @@ export const getSuggestions = (id: string, limit: number): Promise<Cached<TSong[
   cached(k("suggest", id, limit), HOUR, async () => {
     const reco = await call<Raw[] | Raw>(CALLS.reco, { pid: id, language: "hindi,english" }).catch(() => []);
     const list: Raw[] = Array.isArray(reco) ? reco : [];
-    return list
-      .filter((s) => s?.id)
-      .slice(0, limit)
-      .map(normalizeSong);
+    if (list.length)
+      return list
+        .filter((s) => s?.id)
+        .slice(0, limit)
+        .map(normalizeSong);
+    // reco is empty for many songs: fall back to a song radio station (station id cached per song, 6 h).
+    const station = await cached(k("station", id), 6 * HOUR, () => createStation({ type: "song", songId: id }));
+    const songs = await stationSongs(station.value, limit + 1).catch(() => [] as TSong[]);
+    return songs.filter((s) => s.id !== id).slice(0, limit);
   });
 
 // ---- albums / playlists / artists ----
