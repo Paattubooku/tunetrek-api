@@ -1,0 +1,334 @@
+{
+ "albums": {
+  "data": [
+   {
+    "id": "58371014",
+    "title": "Devara Part 1 - Telugu",
+    "subtitle": "",
+    "type": "album",
+    "image": "https://c.saavncdn.com/313/Devara-Part-1-Telugu-Telugu-2024-20240926171010-150x150.jpg",
+    "perma_url": "https://www.jiosaavn.com/album/devara-part-1-telugu/kArqawD7cKk_",
+    "more_info": {
+     "music": "Anirudh Ravichander",
+     "ctr": 2104,
+     "year": "2024",
+     "is_movie": "",
+     "language": "telugu",
+     "song_pids": "LZPFlH4E, m0Yt29rq, O94kBTtw, OkRQWOUv"
+    },
+    "explicit_content": "0",
+    "mini_obj": true,
+    "description": "2024 · Telugu Album · Anirudh Ravichander"
+   },
+   {
+    "id": "41106332",
+    "title": "Varisu",
+    "subtitle": "",
+    "type": "album",
+    "image": "https://c.saavncdn.com/145/Varisu-Tamil-2022-20221226190213-150x150.jpg",
+    "perma_url": "https://www.jiosaavn.com/album/varisu/zcelM-8PeB4_",
+    "more_info": {
+     "music": "Thaman S",
+     "ctr": 1114,
+     "year": "2022",
+     "is_movie": "1",
+     "language": "tamil",
+     "song_pids": "dI35QrYI, PRVqLP3U, gB3Ddodb, S7tLvvrU, V0YAB4sP"
+    },
+    "explicit_content": "0",
+    "mini_obj": true,
+    "description": "2022 · Tamil Film · Thaman S"
+   },
+   {
+    "id": "1251943",
+    "title": "Maari",
+    "subtitle": "",
+    "type": "album",
+    "image": "https://c.saavncdn.com/098/Maari-Tamil-2015-20200806144615-150x150.jpg",
+    "perma_url": "https://www.jiosaavn.com/album/maari/sdjpUZo9-HI_",
+    "more_info": {
+     "music": "Anirudh Ravichander",
+     "ctr": 1844,
+     "year": "2015",
+     "is_movie": "1",
+     "language": "tamil",
+     "song_pids": "PbnQjMPD, 82wNlbaj, eUgNtCfF, 4LbiRjd9, H0KGHf7f, Zbpww9dA"
+    },
+    "explicit_content": "0",
+    "mini_obj": true,
+    "description": "2015 · Tamil Film · Anirudh Ravichander"
+   }
+  ],
+  "position": 3
+ },
+ "songs": {
+  "data": [
+   {
+    "id": "qbQ0IFxj",
+    "title": "Yeshanagula (From &quot;The Paradise&quot;) (Telugu)",
+    "subtitle": "Yeshanagula (From &quot;The Paradise&quot;) (Telugu)",
+    "type": "song",
+    "image": "https://c.saavncdn.com/218/Yeshanagula-From-The-Paradise-Telugu-Telugu-2026-20260829173806-150x150.jpg",
+    "perma_url": "https://www.jiosaavn.com/song/yeshanagula-from-the-paradise-telugu/AQo6AT12T1k",
+    "more_info": {
+     "album": "Yeshanagula (From &quot;The Paradise&quot;) (Telugu)",
+     "album_id": "79812242",
+     "ctr": 165,
+     "score": "7867.607",
+     "vcode": "010910083817085",
+     "vlink": "REDACTED",
+     "primary_artists": "Anirudh Ravichander, Singer Prabha, Jangi Reddy, Kasarla Shyam",
+     "singers": "",
+     "video_available": null,
+     "triller_available": false,
+     "language": "telugu"
+    },
+    "explicit_content": "0",
+    "mini_obj": true,
+    "description": "Yeshanagula (From &quot;The Paradise&quot;) (Telugu) · Anirudh Ravichander, Singer Prabha, Jangi Reddy, Kasarla Shyam"
+   },
+   {
+    "id": "gQsrqA4C",
+    "title": "Yeshanagula",
+    "subtitle": "The Paradise (Telugu)",
+    "type": "song",
+    "image": "https://c.saavncdn.com/377/The-Paradise-Telugu-Telugu-2026-20261009114029-150x150.jpg",
+    "perma_url": "https://www.jiosaavn.com/song/yeshanagula/FzkYQwVxA3A",
+    "more_info": {
+     "album": "The Paradise (Telugu)",
+     "album_id": "80989012",
+     "ctr": 4681,
+     "score": "7244.176",
+     "vcode": "010910083817085",
+     "vlink": "REDACTED",
+     "primary_artists": "Anirudh Ravichander, Singer Prabha, Jangi Reddy, Kasarla Shyam",
+     "singers": "",
+     "video_available": null,
+     "triller_available": false,
+     "language": "telugu"
+    },
+    "explicit_content": "0",
+    "mini_obj": true,
+    "description": "The Paradise (Telugu) · Anirudh Ravichander, Singer Prabha, Jangi Reddy, Kasarla Shyam"
+   },
+   {
+    "id": "i-4OQoee",
+    "title": "Aaya Sher (From &quot;The Paradise&quot;) (Telugu)",
+    "subtitle": "Aaya Sher (From &quot;The Paradise&quot;) (Telugu)",
+    "type": "song",
+    "image": "https://c.saavncdn.com/227/Aaya-Sher-From-The-Paradise-Telugu-Telugu-2026-20260224113206-150x150.jpg",
+    "perma_url": "https://www.jiosaavn.com/song/aaya-sher-from-the-paradise-telugu/GUVffiVfUlY",
+    "more_info": {
+     "album": "Aaya Sher (From &quot;The Paradise&quot;) (Telugu)",
+     "album_id": "72749104",
+     "ctr": 47,
+     "score": "6838.6606",
+     "vcode": "010912023557995",
+     "vlink": "REDACTED",
+     "primary_artists": "Kasarla Shyam, Anirudh Ravichander, Jangi Reddy, Arjun Chandy",
+     "singers": "",
+     "video_available": null,
+     "triller_available": false,
+     "language": "telugu"
+    },
+    "explicit_content": "0",
+    "mini_obj": true,
+    "description": "Aaya Sher (From &quot;The Paradise&quot;) (Telugu) · Kasarla Shyam, Anirudh Ravichander, Jangi Reddy, Arjun Chandy"
+   }
+  ],
+  "position": 2
+ },
+ "playlists": {
+  "data": [
+   {
+    "id": "1266560012",
+    "title": "Let's Play - Anirudh Ravichander - Hindi",
+    "subtitle": "Saavn",
+    "type": "playlist",
+    "image": "https://c.saavncdn.com/editorial/Let_sPlayAnirudhRavichanderHindi_20250901053835_150x150.jpg",
+    "perma_url": "https://www.jiosaavn.com/featured/lets-play-anirudh-ravichander-hindi/JlH8CvDTC1RTHgJw1pi47A__",
+    "more_info": {
+     "firstname": "Saavn",
+     "artist_name": [
+      "Anirudh Ravichander"
+     ],
+     "entity_type": "playlist",
+     "entity_sub_type": "",
+     "video_available": false,
+     "is_dolby_content": false,
+     "sub_types": null,
+     "images": null,
+     "lastname": "Editor",
+     "language": "hindi"
+    },
+    "explicit_content": "0",
+    "mini_obj": true,
+    "description": "Saavn Editor"
+   },
+   {
+    "id": "76293059",
+    "title": "Anirudh Ravichander - Party Songs - Tamil",
+    "subtitle": "Saavn",
+    "type": "playlist",
+    "image": "https://c.saavncdn.com/editorial/AnirudhDanceSongsTamil_20240213054952_150x150.jpg",
+    "perma_url": "https://www.jiosaavn.com/featured/anirudh-ravichander-party-songs-tamil/TUXyju4uMac_",
+    "more_info": {
+     "firstname": "Saavn",
+     "artist_name": [
+      "Anirudh Ravichander"
+     ],
+     "entity_type": "playlist",
+     "entity_sub_type": "",
+     "video_available": false,
+     "is_dolby_content": false,
+     "sub_types": null,
+     "images": null,
+     "lastname": "Editor",
+     "language": "tamil"
+    },
+    "explicit_content": "0",
+    "mini_obj": true,
+    "description": "Saavn Editor"
+   },
+   {
+    "id": "906228761",
+    "title": "Anirudh Ravichander - Love Songs - Tamil",
+    "subtitle": "Saavn",
+    "type": "playlist",
+    "image": "https://c.saavncdn.com/editorial/AnirudhLoveSongsTamil_20240213054850_150x150.jpg",
+    "perma_url": "https://www.jiosaavn.com/featured/anirudh-ravichander-love-songs-tamil/0gsGye,Jm,cGSw2I1RxdhQ__",
+    "more_info": {
+     "firstname": "Saavn",
+     "artist_name": [
+      "Anirudh Ravichander"
+     ],
+     "entity_type": "playlist",
+     "entity_sub_type": "",
+     "video_available": false,
+     "is_dolby_content": false,
+     "sub_types": null,
+     "images": null,
+     "lastname": "Editor",
+     "language": "tamil"
+    },
+    "explicit_content": "0",
+    "mini_obj": true,
+    "description": "Saavn Editor"
+   }
+  ],
+  "position": 1
+ },
+ "artists": {
+  "data": [
+   {
+    "id": "4134144",
+    "title": "Anirudh",
+    "image": "https://www.jiosaavn.com/_i/3.0/artist-default-film.png",
+    "extra": "",
+    "type": "artist",
+    "mini_obj": true,
+    "isRadioPresent": false,
+    "ctr": 0,
+    "entity": 0,
+    "description": "Artist",
+    "position": 2
+   },
+   {
+    "id": "455126",
+    "title": "Anuradha Paudwal",
+    "image": "https://c.saavncdn.com/artists/Anuradha_Paudwal_004_20240923125158_50x50.jpg",
+    "extra": "singer",
+    "type": "artist",
+    "mini_obj": true,
+    "isRadioPresent": true,
+    "ctr": 958,
+    "entity": 1,
+    "description": "Singer",
+    "position": 3
+   },
+   {
+    "id": "455221",
+    "title": "Anuradha Sriram",
+    "image": "https://c.saavncdn.com/artists/Anuradha_Sriram_50x50.jpg",
+    "extra": "singer",
+    "type": "artist",
+    "mini_obj": true,
+    "isRadioPresent": true,
+    "ctr": 84,
+    "entity": 1,
+    "description": "Singer",
+    "position": 4
+   }
+  ],
+  "position": 4
+ },
+ "topquery": {
+  "data": [
+   {
+    "id": "455663",
+    "title": "Anirudh Ravichander",
+    "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_50x50.jpg",
+    "extra": "music director",
+    "type": "artist",
+    "mini_obj": true,
+    "isRadioPresent": true,
+    "ctr": 10211,
+    "entity": 1,
+    "description": "Artist",
+    "position": 1
+   }
+  ],
+  "position": 0
+ },
+ "shows": {
+  "data": [
+   {
+    "id": "24",
+    "title": "Aarushi Files",
+    "subtitle": "",
+    "type": "show",
+    "image": "https://c.sop.saavncdn.com/Aarushi-Files-20210709111208-500x500.jpg",
+    "perma_url": "https://www.jiosaavn.com/shows/aarushi-files/1/e,trZkDXUQU_",
+    "more_info": {
+     "season_number": 1
+    },
+    "explicit_content": "0",
+    "mini_obj": true,
+    "description": "Season 1"
+   },
+   {
+    "id": "150965",
+    "title": "Doctors without Borders with Richa Anirudh",
+    "subtitle": "",
+    "type": "show",
+    "image": "https://c.sop.saavncdn.com/Doctors-without-Borders-with-Richa-Anirudh-20210924063159-500x500.jpg",
+    "perma_url": "https://www.jiosaavn.com/shows/doctors-without-borders-with-richa-anirudh/1/q43an6LQgiE_",
+    "more_info": {
+     "season_number": 1
+    },
+    "explicit_content": "0",
+    "mini_obj": true,
+    "description": "Season 1"
+   },
+   {
+    "id": "459658",
+    "title": "AI Revolution podcast by Tech With Anirudh",
+    "subtitle": "",
+    "type": "show",
+    "image": "https://c.sop.saavncdn.com/AI-Revolution-podcast-by-Tech-With-Anirudh-20230723050539-500x500.jpg",
+    "perma_url": "https://www.jiosaavn.com/shows/ai-revolution-podcast-by-tech-with-anirudh/1/v0KQKxDFDyw_",
+    "more_info": {
+     "season_number": 1
+    },
+    "explicit_content": "0",
+    "mini_obj": true,
+    "description": "Season 1"
+   }
+  ],
+  "position": 5
+ },
+ "episodes": {
+  "data": [],
+  "position": 6
+ }
+}

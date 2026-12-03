@@ -1,0 +1,69 @@
+import type { MiddlewareHandler } from "hono";
+import { env } from "../env.js";
+import { problem } from "./errors.js";
+
+export type AppVars = { requestId: string; timing: { saavnMs: number; cache: string } };
+
+export const requestId: MiddlewareHandler = async (c, next) => {
+  const id = c.req.header("x-request-id") ?? crypto.randomUUID();
+  c.set("requestId", id);
+  c.set("timing", { saavnMs: 0, cache: "miss" });
+  const t0 = Date.now();
+  await next();
+  const t = c.get("timing") as AppVars["timing"];
+  c.res.headers.set("x-request-id", id);
+  c.res.headers.set("server-timing", `total;dur=${Date.now() - t0}, saavn;dur=${t.saavnMs}, cache;desc=${t.cache}`);
+  console.log(JSON.stringify({ requestId: id, route: c.req.routePath, status: c.res.status, durMs: Date.now() - t0, cache: t.cache }));
+};
+
+function allowed(origin: string): boolean {
+  const list = (env().CORS_ORIGINS ?? "http://localhost:5173")
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean);
+  return list.some(
+    (o) =>
+      o === origin ||
+      (o.includes("*") && new RegExp(`^${o.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[a-z0-9-]+")}$`).test(origin)),
+  );
+}
+
+export const cors: MiddlewareHandler = async (c, next) => {
+  const origin = c.req.header("origin");
+  const ok = origin && allowed(origin);
+  if (c.req.method === "OPTIONS") {
+    return new Response(null, {
+      status: 204,
+      headers: ok
+        ? {
+            "access-control-allow-origin": origin,
+            "access-control-allow-methods": "GET,POST,PATCH,DELETE,OPTIONS",
+            "access-control-allow-headers": "authorization,content-type",
+            "access-control-max-age": "86400",
+            vary: "Origin",
+          }
+        : { vary: "Origin" },
+    });
+  }
+  await next();
+  c.res.headers.append("vary", "Origin");
+  if (ok) c.res.headers.set("access-control-allow-origin", origin);
+};
+
+// In-memory sliding window per instance (free: no Redis commands). PRD §3.1 allows this.
+const hits = new Map<string, number[]>();
+export const rateLimit: MiddlewareHandler = async (c, next) => {
+  const max = env().RATE_LIMIT_PER_MIN;
+  const ip = c.req.header("x-real-ip") ?? c.req.header("x-forwarded-for")?.split(",")[0]?.trim() ?? "local";
+  const now = Date.now();
+  const recent = (hits.get(ip) ?? []).filter((t) => now - t < 60_000);
+  if (recent.length >= max) {
+    c.header("retry-after", "30");
+    return problem(c, 429, "Too Many Requests", "Rate limit exceeded");
+  }
+  recent.push(now);
+  hits.set(ip, recent);
+  if (hits.size > 5000) for (const [k, v] of hits) if (v.every((t) => now - t > 60_000)) hits.delete(k);
+  await next();
+};
+export const _resetRateLimitForTests = () => hits.clear();

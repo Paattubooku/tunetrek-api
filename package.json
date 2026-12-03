@@ -10,7 +10,7 @@
     "dev": "tsx watch src/dev.ts",
     "build": "echo 'no build step'",
     "test": "vitest run",
-    "test:smoke": "vitest run --dir test/smoke",
+    "test:smoke": "vitest run -c vitest.smoke.config.ts",
     "fixtures:record": "tsx scripts/record-fixtures.ts",
     "lint": "biome check .",
     "format": "biome format --write .",

@@ -1,0 +1,212 @@
+{
+ "songs": [
+  {
+   "id": "qbQ0IFxj",
+   "title": "Yeshanagula (From &quot;The Paradise&quot;) (Telugu)",
+   "subtitle": "Anirudh Ravichander, Singer Prabha, Jangi Reddy, Kasarla Shyam - Yeshanagula (From &quot;The Paradise&quot;) (Telugu)",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/yeshanagula-from-the-paradise-telugu/AQo6AT12T1k",
+   "image": "https://c.saavncdn.com/218/Yeshanagula-From-The-Paradise-Telugu-Telugu-2026-20260829173806-150x150.jpg",
+   "language": "telugu",
+   "year": "2026",
+   "play_count": "9443589",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Anirudh Ravichander",
+    "album_id": "79812242",
+    "album": "Yeshanagula (From &quot;The Paradise&quot;) (Telugu)",
+    "label": "SaReGaMA India Ltd",
+    "label_id": "3268129",
+    "origin": "none",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/yeshanagula-from-the-paradise-telugu/6gRIbixG22E_",
+    "duration": "188",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "false",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "℗ 2026 Saregama India Ltd",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "13682200",
+       "name": "Singer Prabha",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Singer_Prabha_001_20260226134731_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/singer-prabha-songs/dQvwqqLgps0_"
+      },
+      {
+       "id": "461383",
+       "name": "Jangi Reddy",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Jangi_Reddy_000_20260909062552_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/jangi-reddy-songs/bv5b23QpYGk_"
+      },
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Kasarla_Shyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Kasarla_Shyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      }
+     ]
+    },
+    "release_date": "2026-08-29",
+    "label_url": "/label/saregama-india-ltd-albums/P2d2-JMc90E_",
+    "vcode": "010910083817085",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  }
+ ],
+ "modules": {
+  "reco": {
+   "source": "reco.getreco",
+   "position": 1,
+   "score": "",
+   "bucket": "",
+   "scroll_type": "SS_Basic",
+   "title": "You Might Like",
+   "subtitle": "",
+   "highlight": "",
+   "simpleHeader": false,
+   "noHeader": false,
+   "source_api": true,
+   "source_params": {
+    "pid": "qbQ0IFxj",
+    "language": "telugu"
+   },
+   "view_more": [],
+   "is_JT_module": false,
+   "button_tooltip_info": ""
+  },
+  "currentlyTrending": {
+   "source": "content.getTrending",
+   "position": 2,
+   "score": "",
+   "bucket": "",
+   "scroll_type": "SS_Basic",
+   "title": "Currently Trending Songs",
+   "subtitle": "",
+   "highlight": "",
+   "simpleHeader": false,
+   "noHeader": false,
+   "source_api": true,
+   "source_params": {
+    "entity_type": "song",
+    "entity_language": "telugu"
+   },
+   "view_more": [],
+   "is_JT_module": false,
+   "button_tooltip_info": ""
+  },
+  "songsBysameArtists": {
+   "source": "search.artistOtherTopSongs",
+   "position": 3,
+   "score": "",
+   "bucket": "",
+   "scroll_type": "SS_Basic",
+   "title": "Top Songs By Same Artists",
+   "subtitle": "",
+   "highlight": "",
+   "simpleHeader": false,
+   "noHeader": false,
+   "source_api": true,
+   "source_params": {
+    "artist_ids": "455663,13682200",
+    "song_id": "qbQ0IFxj",
+    "language": "telugu"
+   },
+   "view_more": [],
+   "is_JT_module": false,
+   "button_tooltip_info": ""
+  },
+  "songsBysameActors": {
+   "source": "search.actorOtherTopSongs",
+   "position": 4,
+   "score": "",
+   "bucket": "",
+   "scroll_type": "SS_Basic",
+   "title": "Top Songs By Same Actors",
+   "subtitle": "",
+   "highlight": "",
+   "simpleHeader": false,
+   "noHeader": false,
+   "source_api": true,
+   "source_params": {
+    "actor_ids": "",
+    "song_id": "qbQ0IFxj",
+    "language": "telugu"
+   },
+   "view_more": [],
+   "is_JT_module": false,
+   "button_tooltip_info": ""
+  },
+  "artists": {
+   "source": "artists",
+   "position": 5,
+   "score": "",
+   "bucket": "",
+   "scroll_type": "SS_Basic",
+   "title": "Artists",
+   "subtitle": "",
+   "highlight": "",
+   "simpleHeader": false,
+   "noHeader": false,
+   "view_more": [],
+   "is_JT_module": false,
+   "button_tooltip_info": ""
+  }
+ }
+}
