@@ -1,0 +1,5191 @@
+{
+ "artistId": "455663",
+ "name": "Anirudh Ravichander",
+ "subtitle": "Artist • 3981733 Listeners",
+ "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+ "follower_count": "9716370",
+ "type": "artist",
+ "isVerified": true,
+ "dominantLanguage": "tamil",
+ "dominantType": "music director",
+ "topSongs": [
+  {
+   "id": "qbQ0IFxj",
+   "title": "Yeshanagula (From &quot;The Paradise&quot;) (Telugu)",
+   "subtitle": "Anirudh Ravichander, Singer Prabha, Jangi Reddy, Kasarla Shyam - Yeshanagula (From &quot;The Paradise&quot;) (Telugu)",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/yeshanagula-from-the-paradise-telugu/AQo6AT12T1k",
+   "image": "https://c.saavncdn.com/218/Yeshanagula-From-The-Paradise-Telugu-Telugu-2026-20260829173806-150x150.jpg",
+   "language": "telugu",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Anirudh Ravichander",
+    "album_id": "79812242",
+    "album": "Yeshanagula (From &quot;The Paradise&quot;) (Telugu)",
+    "label": "SaReGaMA India Ltd",
+    "label_id": null,
+    "origin": "song",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/yeshanagula-from-the-paradise-telugu/6gRIbixG22E_",
+    "duration": "188",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "false",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "℗ 2026 Saregama India Ltd",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "13682200",
+       "name": "Singer Prabha",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Singer_Prabha_001_20260226134731_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/singer-prabha-songs/dQvwqqLgps0_"
+      },
+      {
+       "id": "461383",
+       "name": "Jangi Reddy",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Jangi_Reddy_000_20260909062552_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/jangi-reddy-songs/bv5b23QpYGk_"
+      },
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Kasarla_Shyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Kasarla_Shyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      }
+     ]
+    },
+    "release_date": null,
+    "label_url": "/label/saregama-india-ltd-albums/",
+    "vcode": "010910083817085",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "i-4OQoee",
+   "title": "Aaya Sher (From &quot;The Paradise&quot;) (Telugu)",
+   "subtitle": "Kasarla Shyam, Anirudh Ravichander, Jangi Reddy, Arjun Chandy - Aaya Sher (From &quot;The Paradise&quot;) (Telugu)",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/aaya-sher-from-the-paradise-telugu/GUVffiVfUlY",
+   "image": "https://c.saavncdn.com/227/Aaya-Sher-From-The-Paradise-Telugu-Telugu-2026-20260224113206-150x150.jpg",
+   "language": "telugu",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Anirudh Ravichander, Jangi Reddy, Arjun Chandy, Kasarla Shyam",
+    "album_id": "72749104",
+    "album": "Aaya Sher (From &quot;The Paradise&quot;) (Telugu)",
+    "label": "SaReGaMA India Ltd",
+    "label_id": null,
+    "origin": "song",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/aaya-sher-from-the-paradise-telugu/AswTceNwZNc_",
+    "duration": "286",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "false",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "℗ 2026 Saregama India Ltd",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Kasarla_Shyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "461383",
+       "name": "Jangi Reddy",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Jangi_Reddy_000_20260909062552_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/jangi-reddy-songs/bv5b23QpYGk_"
+      },
+      {
+       "id": "1198258",
+       "name": "Arjun Chandy",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Arjun_Chandy_20190124093119_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arjun-chandy-songs/vXi753wmols_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "461383",
+       "name": "Jangi Reddy",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Jangi_Reddy_000_20260909062552_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/jangi-reddy-songs/bv5b23QpYGk_"
+      },
+      {
+       "id": "1198258",
+       "name": "Arjun Chandy",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Arjun_Chandy_20190124093119_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arjun-chandy-songs/vXi753wmols_"
+      },
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Kasarla_Shyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      },
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Kasarla_Shyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      },
+      {
+       "id": "712829",
+       "name": "Sonali Kulkarni",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Sonali_Kulkarni_000_20230809120338_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sonali-kulkarni-songs/dYpalic7x5g_"
+      },
+      {
+       "id": "4063993",
+       "name": "Raghav Juyal",
+       "role": "starring",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/raghav-juyal-songs/fEvm,-UUEOo_"
+      },
+      {
+       "id": "469498",
+       "name": "Nani",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Nani_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/nani-songs/,lgVuTAMD7w_"
+      }
+     ]
+    },
+    "release_date": null,
+    "label_url": "/label/saregama-india-ltd-albums/",
+    "vcode": "010912023557995",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "false"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "_C23SgA9",
+   "title": "Putaapu Gang",
+   "subtitle": "Anirudh Ravichander, Thamizh Aadhavan - Jailer 2",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/putaapu-gang/LytZAidXdgo",
+   "image": "https://c.saavncdn.com/823/Jailer-2-Tamil-2026-20261114125806-150x150.jpg",
+   "language": "tamil",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Anirudh Ravichander",
+    "album_id": "81308476",
+    "album": "Jailer 2",
+    "label": "Sun Pictures",
+    "label_id": null,
+    "origin": "song",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/jailer-2/zg-RfbPQuWM_",
+    "duration": "160",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "false",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "(P) 2026 Sun Pictures",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "22335452",
+       "name": "Thamizh Aadhavan",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/thamizh-aadhavan-songs/vMrYUp-v91E_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": []
+    },
+    "release_date": null,
+    "label_url": "/label/sun-pictures-albums/",
+    "vcode": "010912583839297",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "3h6F8ui8",
+   "title": "Ala Bolelo (From &quot;Jailer 2&quot;)",
+   "subtitle": "Anirudh Ravichander, Arunraja Kamaraj - Ala Bolelo (From &quot;Jailer 2&quot;)",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/ala-bolelo-from-jailer-2/QwBdd0xFXgs",
+   "image": "https://c.saavncdn.com/557/Ala-Bolelo-From-Jailer-2-Tamil-2026-20260821084843-150x150.jpg",
+   "language": "tamil",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Anirudh Ravichander, Arunraja Kamaraj",
+    "album_id": "79515366",
+    "album": "Ala Bolelo (From &quot;Jailer 2&quot;)",
+    "label": "Sun Pictures",
+    "label_id": null,
+    "origin": "song",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/ala-bolelo-from-jailer-2/rbDBjfgtzik_",
+    "duration": "240",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "false",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "(P) 2026 Sun Pictures",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "718052",
+       "name": "Arunraja Kamaraj",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Arunraja_Kamaraj_003_20240319071402_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arunraja-kamaraj-songs/c4n74R6BXfA_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "718052",
+       "name": "Arunraja Kamaraj",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Arunraja_Kamaraj_003_20240319071402_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arunraja-kamaraj-songs/c4n74R6BXfA_"
+      },
+      {
+       "id": "718052",
+       "name": "Arunraja Kamaraj",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Arunraja_Kamaraj_003_20240319071402_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arunraja-kamaraj-songs/c4n74R6BXfA_"
+      }
+     ]
+    },
+    "release_date": null,
+    "label_url": "/label/sun-pictures-albums/",
+    "vcode": "010910623814862",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "false"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "-D0EECa0",
+   "title": "Ala Bolelo (From &quot;Jailer 2&quot;)",
+   "subtitle": "Anirudh Ravichander, Srinivasa Mouli - Ala Bolelo (From &quot;Jailer 2&quot;)",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/ala-bolelo-from-jailer-2/XSxbdDFzVgM",
+   "image": "https://c.saavncdn.com/039/Ala-Bolelo-From-Jailer-2-Telugu-2026-20260822185700-150x150.jpg",
+   "language": "telugu",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Anirudh Ravichander, Srinivasa Mouli",
+    "album_id": "79515330",
+    "album": "Ala Bolelo (From &quot;Jailer 2&quot;)",
+    "label": "Sun Pictures",
+    "label_id": null,
+    "origin": "song",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/ala-bolelo-from-jailer-2/J5URRN-2vZE_",
+    "duration": "240",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "false",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "(P) 2026 Sun Pictures",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "758696",
+       "name": "Srinivasa Mouli",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Srinivasa_Mouli_000_20240514102847_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/srinivasa-mouli-songs/OAMYzSrNmq8_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "758696",
+       "name": "Srinivasa Mouli",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Srinivasa_Mouli_000_20240514102847_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/srinivasa-mouli-songs/OAMYzSrNmq8_"
+      },
+      {
+       "id": "456091",
+       "name": "Yuvan Shankar Raja",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Yuvan_Shankar_Raja_002_20180802174245_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/yuvan-shankar-raja-songs/33rudDAZmSk_"
+      },
+      {
+       "id": "455179",
+       "name": "Haricharan",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Haricharan_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/haricharan-songs/t14mNe3MR30_"
+      },
+      {
+       "id": "464291",
+       "name": "Sagar Desai",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/155/Gujjubhai-Most-Wanted-Gujarati-2018-20180103-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sagar-desai-songs/4-Vs0vIppkc_"
+      },
+      {
+       "id": "455173",
+       "name": "Chandra Bose",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Chandra_Bose_002_20230718070421_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/chandra-bose-songs/tErXfcMxFIY_"
+      },
+      {
+       "id": "758696",
+       "name": "Srinivasa Mouli",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Srinivasa_Mouli_000_20240514102847_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/srinivasa-mouli-songs/OAMYzSrNmq8_"
+      },
+      {
+       "id": "482106",
+       "name": "Karthi",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Karthi_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/karthi-songs/SV3ulLiJPzE_"
+      },
+      {
+       "id": "486697",
+       "name": "Tamannaah Bhatia",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Tamannaah_Bhatia_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/tamannaah-bhatia-songs/y7hd-ikE10I_"
+      }
+     ]
+    },
+    "release_date": null,
+    "label_url": "/label/sun-pictures-albums/",
+    "vcode": "010910623814867",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "GGqUD2RU",
+   "title": "One Sun One Moon (From &quot;Jailer 2&quot;)",
+   "subtitle": "Anirudh Ravichander, Super Subu, M.S Krsna, Heisenberg - One Sun One Moon (From &quot;Jailer 2&quot;)",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/one-sun-one-moon-from-jailer-2/Ny8aZDACZWY",
+   "image": "https://c.saavncdn.com/784/One-Sun-One-Moon-From-Jailer-2-Tamil-2026-20260925094903-150x150.jpg",
+   "language": "tamil",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Anirudh Ravichander, Super Subu, Heisenberg",
+    "album_id": "81091824",
+    "album": "One Sun One Moon (From &quot;Jailer 2&quot;)",
+    "label": "Sun Pictures",
+    "label_id": null,
+    "origin": "song",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/one-sun-one-moon-from-jailer-2/pLCyN-IGEpc_",
+    "duration": "217",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "false",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "(P) 2026 Sun Pictures",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "7679177",
+       "name": "Super Subu",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Super_Subu_000_20230809105700_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/super-subu-songs/f,kmRVyw604_"
+      },
+      {
+       "id": "10710539",
+       "name": "M.S Krsna",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/M_S_Krsna_000_20220124115359_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/m.s-krsna-songs/ErUWyPS5XD0_"
+      },
+      {
+       "id": "1003357",
+       "name": "Heisenberg",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/341/Breaking-Bad-EP-English-2011-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/heisenberg-songs/HcYaOKPQylY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "7679177",
+       "name": "Super Subu",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Super_Subu_000_20230809105700_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/super-subu-songs/f,kmRVyw604_"
+      },
+      {
+       "id": "1003357",
+       "name": "Heisenberg",
+       "role": "music",
+       "image": "https://c.saavncdn.com/341/Breaking-Bad-EP-English-2011-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/heisenberg-songs/HcYaOKPQylY_"
+      },
+      {
+       "id": "862482",
+       "name": "Adnan Sami",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Adnan_Sami_003_20251016114103_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/adnan-sami-songs/7PWyg9L1IjA_"
+      },
+      {
+       "id": "702653",
+       "name": "Nithya Menen",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Nithya_Menen_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/nithya-menen-songs/7zyGohNFKcw_"
+      },
+      {
+       "id": "7679177",
+       "name": "Super Subu",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Super_Subu_000_20230809105700_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/super-subu-songs/f,kmRVyw604_"
+      },
+      {
+       "id": "1003357",
+       "name": "Heisenberg",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/341/Breaking-Bad-EP-English-2011-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/heisenberg-songs/HcYaOKPQylY_"
+      },
+      {
+       "id": "455662",
+       "name": "Dhanush",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Dhanush_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/dhanush-songs/RFaelly2oNI_"
+      },
+      {
+       "id": "457553",
+       "name": "Mammootty",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Mammootty_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/mammootty-songs/wn80G1edToU_"
+      },
+      {
+       "id": "846657",
+       "name": "Sai Pallavi",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Sai_Pallavi_20180509061550_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sai-pallavi-songs/0c43Cuwd180_"
+      },
+      {
+       "id": "11731368",
+       "name": "Sreeleela",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Sreeleela_002_20250701125659_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sreeleela-songs/bia9,ngjEOc_"
+      }
+     ]
+    },
+    "release_date": null,
+    "label_url": "/label/sun-pictures-albums/",
+    "vcode": "010910623836955",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "faloMmjX",
+   "title": "Chaleya",
+   "subtitle": "Anirudh Ravichander, Arijit Singh, Shilpa Rao - Jawan",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/chaleya/FgkHXjldXWs",
+   "image": "https://c.saavncdn.com/047/Jawan-Hindi-2023-20230921190854-150x150.jpg",
+   "language": "hindi",
+   "year": "2023",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Anirudh Ravichander",
+    "album_id": "48037104",
+    "album": "Jawan",
+    "label": "T-Series",
+    "label_id": null,
+    "origin": "song",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/jawan/RvGqKSIL2ZY_",
+    "duration": "200",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "false",
+    "has_lyrics": "true",
+    "lyrics_snippet": "Maine Tujhko Chuna Hai Ho Ho.....",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "℗ 2023 Super Cassettes Industries Private Limited",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "459320",
+       "name": "Arijit Singh",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Arijit_Singh_004_20241118063717_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arijit-singh-songs/LlRWpHzy3Hk_"
+      },
+      {
+       "id": "455148",
+       "name": "Shilpa Rao",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Shilpa_Rao_002_20230321111415_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shilpa-rao-songs/IVd,BmJX7sA_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "459320",
+       "name": "Arijit Singh",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Arijit_Singh_004_20241118063717_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arijit-singh-songs/LlRWpHzy3Hk_"
+      },
+      {
+       "id": "455148",
+       "name": "Shilpa Rao",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Shilpa_Rao_002_20230321111415_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shilpa-rao-songs/IVd,BmJX7sA_"
+      },
+      {
+       "id": "455665",
+       "name": "Kumaar",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Kumaar_001_20240516094915_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kumaar-songs/jXhf,IMIGGs_"
+      },
+      {
+       "id": "461361",
+       "name": "Shah Rukh Khan",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Shah_Rukh_Khan_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shah-rukh-khan-songs/tkXMVGTn-A0_"
+      },
+      {
+       "id": "476035",
+       "name": "Nayanthara",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Nayanthara_006_20230810102416_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/nayanthara-songs/,rzAXUnbeeM_"
+      }
+     ]
+    },
+    "release_date": null,
+    "label_url": "/label/t-series-albums/",
+    "vcode": "010910092044788",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true",
+    "lyrics_id": ""
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "JPJ6pL-U",
+   "title": "Bindaas",
+   "subtitle": "Deepthi Suresh, Anirudh Ravichander, Super Subu - Jailer 2",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/bindaas/OjghBwR8GmY",
+   "image": "https://c.saavncdn.com/823/Jailer-2-Tamil-2026-20261114125806-150x150.jpg",
+   "language": "tamil",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Anirudh Ravichander",
+    "album_id": "81308476",
+    "album": "Jailer 2",
+    "label": "Sun Pictures",
+    "label_id": null,
+    "origin": "song",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/jailer-2/zg-RfbPQuWM_",
+    "duration": "254",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "false",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "(P) 2026 Sun Pictures",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "782015",
+       "name": "Deepthi Suresh",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Deepthi_Suresh_001_20251113063551_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/deepthi-suresh-songs/HJHl4Ns2Lw8_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "7679177",
+       "name": "Super Subu",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Super_Subu_000_20230809105700_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/super-subu-songs/f,kmRVyw604_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": []
+    },
+    "release_date": null,
+    "label_url": "/label/sun-pictures-albums/",
+    "vcode": "010912583839291",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "MR9vBb1t",
+   "title": "One Name (From &quot;Jailer 2&quot;)",
+   "subtitle": "Anirudh Ravichander, Super Subu - One Name (From &quot;Jailer 2&quot;)",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/one-name-from-jailer-2/PTpSRzZSBkc",
+   "image": "https://c.saavncdn.com/564/One-Name-From-Jailer-2-Tamil-2026-20260929100523-150x150.jpg",
+   "language": "tamil",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Anirudh Ravichander, Super Subu",
+    "album_id": "81244765",
+    "album": "One Name (From &quot;Jailer 2&quot;)",
+    "label": "Sun Pictures",
+    "label_id": null,
+    "origin": "song",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/one-name-from-jailer-2/1Lh78jCMRNU_",
+    "duration": "204",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "false",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "(P) 2026 Sun Pictures",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "7679177",
+       "name": "Super Subu",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Super_Subu_000_20230809105700_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/super-subu-songs/f,kmRVyw604_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "7679177",
+       "name": "Super Subu",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Super_Subu_000_20230809105700_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/super-subu-songs/f,kmRVyw604_"
+      },
+      {
+       "id": "7679177",
+       "name": "Super Subu",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Super_Subu_000_20230809105700_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/super-subu-songs/f,kmRVyw604_"
+      }
+     ]
+    },
+    "release_date": null,
+    "label_url": "/label/sun-pictures-albums/",
+    "vcode": "010912583839135",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "Ck1V-H4b",
+   "title": "Raga of Revenge (From &quot;DC&quot;)",
+   "subtitle": "Anirudh Ravichander - Raga of Revenge (From &quot;DC&quot;)",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/raga-of-revenge-from-dc/MwNaZ1l4A1E",
+   "image": "https://c.saavncdn.com/484/Raga-of-Revenge-From-DC-Tamil-2026-20260515180436-150x150.jpg",
+   "language": "tamil",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Anirudh Ravichander",
+    "album_id": "75742902",
+    "album": "Raga of Revenge (From &quot;DC&quot;)",
+    "label": "Sun Pictures",
+    "label_id": null,
+    "origin": "song",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/raga-of-revenge-from-dc/6GnV-F6jiHg_",
+    "duration": "131",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "false",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "(P) 2026 Sun Pictures",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ]
+    },
+    "release_date": null,
+    "label_url": "/label/sun-pictures-albums/",
+    "vcode": "010912583658125",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  }
+ ],
+ "topAlbums": [
+  {
+   "id": "58371014",
+   "title": "Devara Part 1 - Telugu",
+   "subtitle": "Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/devara-part-1-telugu/kArqawD7cKk_",
+   "image": "https://c.saavncdn.com/313/Devara-Part-1-Telugu-Telugu-2024-20240926171010-150x150.jpg",
+   "language": "telugu",
+   "year": "2024",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Devara Part 1 - Telugu",
+    "text": "Devara Part 1 - Telugu",
+    "music": "Anirudh Ravichander",
+    "song_count": "4",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "1941508",
+       "name": "Kaala Bhairava",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kaala-bhairava-songs/IkKOZu9763k_"
+      },
+      {
+       "id": "455178",
+       "name": "Ramajogayya Sastry",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ramajogayya-sastry-songs/TDgyy8jb,eQ_"
+      },
+      {
+       "id": "455148",
+       "name": "Shilpa Rao",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shilpa-rao-songs/IVd,BmJX7sA_"
+      },
+      {
+       "id": "459585",
+       "name": "Nakash Aziz",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/nakash-aziz-songs/,wWkOOUle4o_"
+      },
+      {
+       "id": "679829",
+       "name": "AKASA",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/akasa-songs/QKZJx4HI9cM_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "1251943",
+   "title": "Maari",
+   "subtitle": "Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/maari/sdjpUZo9-HI_",
+   "image": "https://c.saavncdn.com/098/Maari-Tamil-2015-20200806144615-150x150.jpg",
+   "language": "tamil",
+   "year": "2015",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Maari",
+    "text": "Maari",
+    "music": "Anirudh Ravichander",
+    "song_count": "6",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "1941508",
+       "name": "Kaala Bhairava",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kaala-bhairava-songs/IkKOZu9763k_"
+      },
+      {
+       "id": "455178",
+       "name": "Ramajogayya Sastry",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ramajogayya-sastry-songs/TDgyy8jb,eQ_"
+      },
+      {
+       "id": "455148",
+       "name": "Shilpa Rao",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shilpa-rao-songs/IVd,BmJX7sA_"
+      },
+      {
+       "id": "459585",
+       "name": "Nakash Aziz",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/nakash-aziz-songs/,wWkOOUle4o_"
+      },
+      {
+       "id": "679829",
+       "name": "AKASA",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/akasa-songs/QKZJx4HI9cM_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "41106332",
+   "title": "Varisu",
+   "subtitle": "Thaman S",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/varisu/zcelM-8PeB4_",
+   "image": "https://c.saavncdn.com/145/Varisu-Tamil-2022-20221226190213-150x150.jpg",
+   "language": "tamil",
+   "year": "2022",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Varisu",
+    "text": "Varisu",
+    "music": "Thaman S",
+    "song_count": "5",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "544471",
+       "name": "Thaman S",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/thaman-s-songs/WEGez,XokRM_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "544471",
+       "name": "Thaman S",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/thaman-s-songs/WEGez,XokRM_"
+      },
+      {
+       "id": "456196",
+       "name": "Vijay",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vijay-songs/Poyjz0rbAbA_"
+      },
+      {
+       "id": "1235412",
+       "name": "M.M. Manasi",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/m.m.-manasi-songs/8rOmFJ-zyIg_"
+      },
+      {
+       "id": "476818",
+       "name": "Silambarasan Tr",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/silambarasan-tr-songs/S9u,sO-cVPY_"
+      },
+      {
+       "id": "483224",
+       "name": "K. S. Chithra",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/k.-s.-chithra-songs/doElLvdHCyk_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "672010",
+       "name": "Jonita Gandhi",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/jonita-gandhi-songs/2deuXsoZiWA_"
+      },
+      {
+       "id": "455275",
+       "name": "Shankar Mahadevan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shankar-mahadevan-songs/,QE2Oks7qzI_"
+      },
+      {
+       "id": "455240",
+       "name": "Karthik",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/karthik-songs/KTA5BIxJOFM_"
+      },
+      {
+       "id": "544471",
+       "name": "Thaman S",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/thaman-s-songs/WEGez,XokRM_"
+      },
+      {
+       "id": "6738086",
+       "name": "Deepak Blue",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/deepak-blue-songs/vfUUjCDEWJ4_"
+      },
+      {
+       "id": "14941036",
+       "name": "Arvindh Srinivasan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arvindh-srinivasan-songs/kG8CpMDtAao_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "48037104",
+   "title": "Jawan",
+   "subtitle": "Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/jawan/RvGqKSIL2ZY_",
+   "image": "https://c.saavncdn.com/047/Jawan-Hindi-2023-20230921190854-150x150.jpg",
+   "language": "hindi",
+   "year": "2023",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Jawan",
+    "text": "Jawan",
+    "music": "Anirudh Ravichander",
+    "song_count": "7",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "456259",
+       "name": "Irshad Kamil",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/irshad-kamil-songs/vgKnepfCTXw_"
+      },
+      {
+       "id": "459320",
+       "name": "Arijit Singh",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arijit-singh-songs/LlRWpHzy3Hk_"
+      },
+      {
+       "id": "455148",
+       "name": "Shilpa Rao",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shilpa-rao-songs/IVd,BmJX7sA_"
+      },
+      {
+       "id": "455669",
+       "name": "Vishal Dadlani",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vishal-dadlani-songs/6o-AMde03I8_"
+      },
+      {
+       "id": "782015",
+       "name": "Deepthi Suresh",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/deepthi-suresh-songs/HJHl4Ns2Lw8_"
+      },
+      {
+       "id": "702496",
+       "name": "Raja Kumari",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/raja-kumari-songs/Z3fYMA8,J4s_"
+      },
+      {
+       "id": "672010",
+       "name": "Jonita Gandhi",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/jonita-gandhi-songs/2deuXsoZiWA_"
+      },
+      {
+       "id": "456863",
+       "name": "Badshah",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/badshah-songs/d4OwAaEcnD0_"
+      },
+      {
+       "id": "455665",
+       "name": "Kumaar",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kumaar-songs/jXhf,IMIGGs_"
+      },
+      {
+       "id": "1696416",
+       "name": "Grini",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/grini-songs/wxo7Uh92VW0_"
+      },
+      {
+       "id": "15103166",
+       "name": "Jamila El Badaoui",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/jamila-el-badaoui-songs/cZDdt,LVCwA_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "48037317",
+   "title": "Jawan (TAMIL)",
+   "subtitle": "Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/jawan-tamil/9yHn68l8EoE_",
+   "image": "https://c.saavncdn.com/437/Jawan-TAMIL-Tamil-2023-20230921213838-150x150.jpg",
+   "language": "tamil",
+   "year": "2023",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Jawan (TAMIL)",
+    "text": "Jawan (TAMIL)",
+    "music": "Anirudh Ravichander",
+    "song_count": "6",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "489907",
+       "name": "Vivek",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vivek-songs/2jAsGY5wW4s_"
+      },
+      {
+       "id": "4811947",
+       "name": "Priya Mali",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/priya-mali-songs/ENRzzlcYBPo_"
+      },
+      {
+       "id": "1477338",
+       "name": "Sreerama Chandra",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sreerama-chandra-songs/O01IAo2orP4_"
+      },
+      {
+       "id": "6430121",
+       "name": "Rakshita Suresh",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/rakshita-suresh-songs/tzS92sLgZ,c_"
+      },
+      {
+       "id": "782015",
+       "name": "Deepthi Suresh",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/deepthi-suresh-songs/HJHl4Ns2Lw8_"
+      },
+      {
+       "id": "702496",
+       "name": "Raja Kumari",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/raja-kumari-songs/Z3fYMA8,J4s_"
+      },
+      {
+       "id": "459585",
+       "name": "Nakash Aziz",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/nakash-aziz-songs/,wWkOOUle4o_"
+      },
+      {
+       "id": "672010",
+       "name": "Jonita Gandhi",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/jonita-gandhi-songs/2deuXsoZiWA_"
+      },
+      {
+       "id": "2379688",
+       "name": "Arivu",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arivu-songs/-QA8TUUThdI_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "1656877",
+   "title": "Thangamagan",
+   "subtitle": "Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/thangamagan/DlGaOgE3JYs_",
+   "image": "https://c.saavncdn.com/430/Thangamagan-Tamil-2015-150x150.jpg",
+   "language": "tamil",
+   "year": "2015",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Thangamagan",
+    "text": "Thangamagan",
+    "music": "Anirudh Ravichander",
+    "song_count": "4",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455662",
+       "name": "Dhanush",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/dhanush-songs/RFaelly2oNI_"
+      },
+      {
+       "id": "505320",
+       "name": "Shweta Mohan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shweta-mohan-songs/X6g,E4O9qX4_"
+      },
+      {
+       "id": "745460",
+       "name": "Nikhita Gandhi",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/nikhita-gandhi-songs/PP1RAOLWPAM_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "11971385",
+   "title": "Agnyaathavaasi",
+   "subtitle": "Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/agnyaathavaasi/6W2fsKdDMaM_",
+   "image": "https://c.saavncdn.com/385/Agnyaathavaasi-Telugu-2017-20180102061403-150x150.jpg",
+   "language": "telugu",
+   "year": "2017",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Agnyaathavaasi",
+    "text": "Agnyaathavaasi",
+    "music": "Anirudh Ravichander",
+    "song_count": "6",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "1614708",
+       "name": "Niranjana Ramanan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/niranjana-ramanan-songs/31APCXRqLXU_"
+      },
+      {
+       "id": "459585",
+       "name": "Nakash Aziz",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/nakash-aziz-songs/,wWkOOUle4o_"
+      },
+      {
+       "id": "1198258",
+       "name": "Arjun Chandy",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arjun-chandy-songs/vXi753wmols_"
+      },
+      {
+       "id": "461297",
+       "name": "Pawan Kalyan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/pawan-kalyan-songs/zZumK6OZBDU_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "1017243",
+   "title": "3",
+   "subtitle": "Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/3/ZSs2sZZJVAo_",
+   "image": "https://c.saavncdn.com/195/3-Tamil-2011-20210522203119-150x150.jpg",
+   "language": "tamil",
+   "year": "2011",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "3",
+    "text": "3",
+    "music": "Anirudh Ravichander",
+    "song_count": "10",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455662",
+       "name": "Dhanush",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/dhanush-songs/RFaelly2oNI_"
+      },
+      {
+       "id": "455666",
+       "name": "Shruti Haasan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shruti-haasan-songs/uBCVnIaORTs_"
+      },
+      {
+       "id": "455670",
+       "name": "Mandolin Seenu",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/mandolin-seenu-songs/,xk7B3BOcIs_"
+      },
+      {
+       "id": "455673",
+       "name": "Nadisha Thomas",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/nadisha-thomas-songs/gbYXYd7M6aY_"
+      },
+      {
+       "id": "896850",
+       "name": "Mali",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/mali-songs/xLXgp1-vA8I_"
+      },
+      {
+       "id": "455667",
+       "name": "Navin Iyer",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/navin-iyer-songs/,WScpknyoho_"
+      },
+      {
+       "id": "455508",
+       "name": "Vijay Yesudas",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vijay-yesudas-songs/IxGKfaixU5E_"
+      },
+      {
+       "id": "505320",
+       "name": "Shweta Mohan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shweta-mohan-songs/X6g,E4O9qX4_"
+      },
+      {
+       "id": "455124",
+       "name": "Mohit Chauhan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/mohit-chauhan-songs/YNIh2poJKsY_"
+      },
+      {
+       "id": "455672",
+       "name": "The Chennai Strings Orchestra",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/the-chennai-strings-orchestra-songs/bq6rSxh-tVQ_"
+      },
+      {
+       "id": "888316",
+       "name": "Ajesh",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ajesh-songs/wgd6BcBdEQE_"
+      },
+      {
+       "id": "689586",
+       "name": "Aishwarya R Dhanush",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/aishwarya-r-dhanush-songs/i3BdMY87qog_"
+      },
+      {
+       "id": "1409416",
+       "name": "Sathyaprakash D",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sathyaprakash-d-songs/yUerpZmhgUA_"
+      },
+      {
+       "id": "455677",
+       "name": "Harish Swaminathan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/harish-swaminathan-songs/Scd09bQOZeE_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "1017244",
+   "title": "3 (Telugu)",
+   "subtitle": "Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/3-telugu/JRlONAP5SsQ_",
+   "image": "https://c.saavncdn.com/244/3-Telugu-2012-150x150.jpg",
+   "language": "telugu",
+   "year": "2012",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "3 (Telugu)",
+    "text": "3 (Telugu)",
+    "music": "Anirudh Ravichander",
+    "song_count": "10",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455124",
+       "name": "Mohit Chauhan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/mohit-chauhan-songs/YNIh2poJKsY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455667",
+       "name": "Navin Iyer",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/navin-iyer-songs/,WScpknyoho_"
+      },
+      {
+       "id": "455662",
+       "name": "Dhanush",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/dhanush-songs/RFaelly2oNI_"
+      },
+      {
+       "id": "455666",
+       "name": "Shruti Haasan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shruti-haasan-songs/uBCVnIaORTs_"
+      },
+      {
+       "id": "888316",
+       "name": "Ajesh",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ajesh-songs/wgd6BcBdEQE_"
+      },
+      {
+       "id": "455671",
+       "name": "Ananth",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ananth-songs/bvg0oTxFbL0_"
+      },
+      {
+       "id": "455130",
+       "name": "Shreya Ghoshal",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shreya-ghoshal-songs/lIHlwHaxTZ0_"
+      },
+      {
+       "id": "455459",
+       "name": "Roopkumar Rathod",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/roopkumar-rathod-songs/P90cXzg83OY_"
+      },
+      {
+       "id": "1409416",
+       "name": "Sathyaprakash D",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sathyaprakash-d-songs/yUerpZmhgUA_"
+      },
+      {
+       "id": "455677",
+       "name": "Harish Swaminathan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/harish-swaminathan-songs/Scd09bQOZeE_"
+      },
+      {
+       "id": "455670",
+       "name": "Mandolin Seenu",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/mandolin-seenu-songs/,xk7B3BOcIs_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "1106479",
+   "title": "Ethir Neechal",
+   "subtitle": "Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/ethir-neechal/g1vWAQIpC4I_",
+   "image": "https://c.saavncdn.com/259/Ethir-Neechal-2012-150x150.jpg",
+   "language": "tamil",
+   "year": "2012",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Ethir Neechal",
+    "text": "Ethir Neechal",
+    "music": "Anirudh Ravichander",
+    "song_count": "6",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "596989",
+       "name": "Anirudh Ravichander Feat. Dhanush & Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-feat.-dhanush-anirudh-ravichander-songs/rpbyHSPJytM_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "485956",
+       "name": "Yo Yo Honey Singh",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/yo-yo-honey-singh-songs/06QxyAvVpB4_"
+      },
+      {
+       "id": "773021",
+       "name": "Hiphop Tamizha",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/hiphop-tamizha-songs/I9oAEdb3SkQ_"
+      },
+      {
+       "id": "455124",
+       "name": "Mohit Chauhan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/mohit-chauhan-songs/YNIh2poJKsY_"
+      },
+      {
+       "id": "455130",
+       "name": "Shreya Ghoshal",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shreya-ghoshal-songs/lIHlwHaxTZ0_"
+      },
+      {
+       "id": "596992",
+       "name": "Anirudh Ravichander Feat. Anirudh Ravichander & Vivek Siva",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-feat.-anirudh-ravichander-vivek-siva-songs/2tn-OoJiZ5Q_"
+      },
+      {
+       "id": "596994",
+       "name": "Anirudh Ravichander Feat. Dhanush & Velmurugan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-feat.-dhanush-velmurugan-songs/jRkx-14-NBs_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "17088629",
+   "title": "Saaho",
+   "subtitle": "Badshah, Shankar-Ehsaan-Loy, Guru Randhawa, Tanishk Bagchi",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/saaho/-ty6UByF780_",
+   "image": "https://c.saavncdn.com/186/Saaho-Telugu-2019-20190828024553-150x150.jpg",
+   "language": "telugu",
+   "year": "2019",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Saaho",
+    "text": "Saaho",
+    "music": "Guru Randhawa, Badshah, Shankar-Ehsaan-Loy, Tanishk Bagchi",
+    "song_count": "4",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "456863",
+       "name": "Badshah",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/badshah-songs/d4OwAaEcnD0_"
+      },
+      {
+       "id": "455280",
+       "name": "Shankar-Ehsaan-Loy",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shankar-ehsaan-loy-songs/gaOQwwdJkNo_"
+      },
+      {
+       "id": "712878",
+       "name": "Guru Randhawa",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/guru-randhawa-songs/zMPBu01k9ZI_"
+      },
+      {
+       "id": "1595701",
+       "name": "Tanishk Bagchi",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/tanishk-bagchi-songs/Y-5m-phldpg_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "712878",
+       "name": "Guru Randhawa",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/guru-randhawa-songs/zMPBu01k9ZI_"
+      },
+      {
+       "id": "456863",
+       "name": "Badshah",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/badshah-songs/d4OwAaEcnD0_"
+      },
+      {
+       "id": "455280",
+       "name": "Shankar-Ehsaan-Loy",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shankar-ehsaan-loy-songs/gaOQwwdJkNo_"
+      },
+      {
+       "id": "1595701",
+       "name": "Tanishk Bagchi",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/tanishk-bagchi-songs/Y-5m-phldpg_"
+      },
+      {
+       "id": "712878",
+       "name": "Guru Randhawa",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/guru-randhawa-songs/zMPBu01k9ZI_"
+      },
+      {
+       "id": "456863",
+       "name": "Badshah",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/badshah-songs/d4OwAaEcnD0_"
+      },
+      {
+       "id": "531639",
+       "name": "Neeti Mohan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/neeti-mohan-songs/3rVrdWgQlqs_"
+      },
+      {
+       "id": "455275",
+       "name": "Shankar Mahadevan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shankar-mahadevan-songs/,QE2Oks7qzI_"
+      },
+      {
+       "id": "505320",
+       "name": "Shweta Mohan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shweta-mohan-songs/X6g,E4O9qX4_"
+      },
+      {
+       "id": "465404",
+       "name": "Siddharth Mahadevan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/siddharth-mahadevan-songs/DHsgJYK1ixM_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "3623109",
+       "name": "Dhvani Bhanushali",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/dhvani-bhanushali-songs/,HZMDaWbOBY_"
+      },
+      {
+       "id": "1595701",
+       "name": "Tanishk Bagchi",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/tanishk-bagchi-songs/Y-5m-phldpg_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "81308476",
+   "title": "Jailer 2",
+   "subtitle": "Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/jailer-2/zg-RfbPQuWM_",
+   "image": "https://c.saavncdn.com/823/Jailer-2-Tamil-2026-20261114125806-150x150.jpg",
+   "language": "tamil",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Jailer 2",
+    "text": "Jailer 2",
+    "music": "Guru Randhawa, Badshah, Shankar-Ehsaan-Loy, Tanishk Bagchi",
+    "song_count": "12",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "712878",
+       "name": "Guru Randhawa",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/guru-randhawa-songs/zMPBu01k9ZI_"
+      },
+      {
+       "id": "456863",
+       "name": "Badshah",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/badshah-songs/d4OwAaEcnD0_"
+      },
+      {
+       "id": "455280",
+       "name": "Shankar-Ehsaan-Loy",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shankar-ehsaan-loy-songs/gaOQwwdJkNo_"
+      },
+      {
+       "id": "1595701",
+       "name": "Tanishk Bagchi",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/tanishk-bagchi-songs/Y-5m-phldpg_"
+      },
+      {
+       "id": "712878",
+       "name": "Guru Randhawa",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/guru-randhawa-songs/zMPBu01k9ZI_"
+      },
+      {
+       "id": "456863",
+       "name": "Badshah",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/badshah-songs/d4OwAaEcnD0_"
+      },
+      {
+       "id": "531639",
+       "name": "Neeti Mohan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/neeti-mohan-songs/3rVrdWgQlqs_"
+      },
+      {
+       "id": "455275",
+       "name": "Shankar Mahadevan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shankar-mahadevan-songs/,QE2Oks7qzI_"
+      },
+      {
+       "id": "505320",
+       "name": "Shweta Mohan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shweta-mohan-songs/X6g,E4O9qX4_"
+      },
+      {
+       "id": "465404",
+       "name": "Siddharth Mahadevan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/siddharth-mahadevan-songs/DHsgJYK1ixM_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "3623109",
+       "name": "Dhvani Bhanushali",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/dhvani-bhanushali-songs/,HZMDaWbOBY_"
+      },
+      {
+       "id": "1595701",
+       "name": "Tanishk Bagchi",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/tanishk-bagchi-songs/Y-5m-phldpg_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  }
+ ],
+ "dedicated_artist_playlist": [
+  {
+   "id": "88613493",
+   "title": "Let's Play - Anirudh Ravichander - Telugu",
+   "subtitle": "50 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/Let_sPlayAnirudhRavichanderTelugu_20250210045518_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/lets-play-anirudh-ravichander-telugu/LZtDTjF3OME_",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Anirudh Ravichander"
+    ],
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "50",
+    "language": "telugu"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "76182059",
+   "title": "Let's Play - Anirudh Ravichander - Tamil",
+   "subtitle": "60 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/Let_sPlayAnirudhRavichanderTamil_20250217095503_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/lets-play-anirudh-ravichander-tamil/ePUVUJs1h,E_",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Anirudh Ravichander"
+    ],
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "60",
+    "language": "tamil"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "83409225",
+   "title": "Therific Theme",
+   "subtitle": "36 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/TherificTheme_20261001092401_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/therific-theme/,JL,xvmQHE0_",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Anirudh Ravichander"
+    ],
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "36",
+    "language": "tamil"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "76293059",
+   "title": "Anirudh Ravichander - Party Songs - Tamil",
+   "subtitle": "45 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/AnirudhDanceSongsTamil_20240213054952_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/anirudh-ravichander-party-songs-tamil/TUXyju4uMac_",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Anirudh Ravichander"
+    ],
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "45",
+    "language": "tamil"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "906228761",
+   "title": "Anirudh Ravichander - Love Songs - Tamil",
+   "subtitle": "30 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/AnirudhLoveSongsTamil_20240213054850_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/anirudh-ravichander-love-songs-tamil/0gsGye,Jm,cGSw2I1RxdhQ__",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Anirudh Ravichander"
+    ],
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "30",
+    "language": "tamil"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "1215384389",
+   "title": "Anirudh Ravichander - Love Songs - Telugu",
+   "subtitle": "24 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/AnirudhRavichanderLoveSongsTelugu_20240326071500_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/anirudh-ravichander-love-songs-telugu/CeBuL4b2D0d71f3QFG7QOA__",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Anirudh Ravichander"
+    ],
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "24",
+    "language": "telugu"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "696005328",
+   "title": "House Party - Tamil",
+   "subtitle": "40 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/HousePartyTamil_20261113162158_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/house-party-tamil/,9s3E3l5o0lFo9wdEAzFBA__",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Anirudh Ravichander"
+    ],
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "40",
+    "language": "tamil"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "1215384533",
+   "title": "Anirudh Ravichander - Party Songs - Telugu",
+   "subtitle": "30 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/AnirudhRavichanderPartySongsTelugu_20240326071807_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/anirudh-ravichander-party-songs-telugu/Y95lCS6M7BirMzkbRQZU5w__",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Anirudh Ravichander"
+    ],
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "30",
+    "language": "telugu"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "1265167757",
+   "title": "Movie Theme 2025 - Tamil",
+   "subtitle": "20 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/MovieTheme2025Tamil_20260112062509_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/movie-theme-2025-tamil/NfbiziC6j139wIHXZ0JrGQ__",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Anirudh Ravichander"
+    ],
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "20",
+    "language": "tamil"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "1266560012",
+   "title": "Let's Play - Anirudh Ravichander - Hindi",
+   "subtitle": "26 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/Let_sPlayAnirudhRavichanderHindi_20250901053835_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/lets-play-anirudh-ravichander-hindi/JlH8CvDTC1RTHgJw1pi47A__",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Anirudh Ravichander"
+    ],
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "26",
+    "language": "hindi"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  }
+ ],
+ "featured_artist_playlist": [
+  {
+   "id": "1139074020",
+   "title": "Most Streamed Love Songs: Hindi",
+   "subtitle": "30 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/MostStreamedLoveSongs-Hindi_20261123111222_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/most-streamed-love-songs-hindi/RQKZhDpGh8uAIonqf0gmcg__",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": null,
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "30",
+    "language": "hindi"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "903166403",
+   "title": "Best Of Romance - Hindi",
+   "subtitle": "50 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/BestOfRomanceHindi_20261113051952_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/best-of-romance-hindi/SBKnUgjNeMIwkg5tVhI3fw__",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": null,
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "50",
+    "language": "hindi"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "1134643225",
+   "title": "Telugu: India Superhits Top 50",
+   "subtitle": "50 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/Telugu-IndiaSuperhitsTop50_20261030051815_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/telugu-india-superhits-top-50/4O6DwO-qteN613W6L-cCSw__",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": null,
+    "entity_type": "chart",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "50",
+    "language": "telugu"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "10301457",
+   "title": "Arijit Singh - Love Songs - Hindi ",
+   "subtitle": "30 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/ArijitSinghLoveSongsHindi_20240226083414_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/arijit-singh-love-songs-hindi-/vAGc-2PQBuk_",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Arijit Singh"
+    ],
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "30",
+    "language": "hindi"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "1134543272",
+   "title": "Hindi: India Superhits Top 50",
+   "subtitle": "50 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/Hindi-IndiaSuperhitsTop50_20261127060604_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/hindi-india-superhits-top-50/zlJfJYVuyjpxWb5,FqsjKg__",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Arijit Singh"
+    ],
+    "entity_type": "chart",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "50",
+    "language": "hindi"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "951897805",
+   "title": "Most Searched Songs - Telugu",
+   "subtitle": "30 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/MostSearchedSongsTelugu_20261202054604_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/most-searched-songs-telugu/OEvOb-ZbGV-uCJW60TJk1Q__",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Arijit Singh"
+    ],
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "30",
+    "language": "telugu"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "58057412",
+   "title": "Let's Play - Arijit Singh - Hindi",
+   "subtitle": "50 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/Let_sPlayArijitSinghHindi_20240812070403_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/lets-play-arijit-singh-hindi/Iz0pi7nkjUE_",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Arijit Singh"
+    ],
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "50",
+    "language": "hindi"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "6689255",
+   "title": "Taaza Tunes",
+   "subtitle": "50 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/TaazaTunes_20261127140257_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/taaza-tunes/Me5RridRfDk_",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Arijit Singh"
+    ],
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "50",
+    "language": "hindi"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "1134651042",
+   "title": "Tamil: India Superhits Top 50",
+   "subtitle": "50 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/Tamil-IndiaSuperhitsTop50_20261127052026_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/tamil-india-superhits-top-50/Dq3pWn1coqesud-ETNX4vg__",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Arijit Singh"
+    ],
+    "entity_type": "chart",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "50",
+    "language": "tamil"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  },
+  {
+   "id": "814453257",
+   "title": "Telugu Viral Hits",
+   "subtitle": "30 Songs",
+   "type": "playlist",
+   "image": "https://c.saavncdn.com/editorial/TeluguViralHits_20261203065449_150x150.jpg",
+   "perma_url": "https://www.jiosaavn.com/featured/telugu-viral-hits/vid44GJ,K8FieSJqt9HmOQ__",
+   "more_info": {
+    "uid": "phulki_user",
+    "firstname": "JioSaavn",
+    "artist_name": [
+     "Arijit Singh"
+    ],
+    "entity_type": "playlist",
+    "entity_sub_type": "",
+    "video_available": false,
+    "is_dolby_content": null,
+    "sub_types": null,
+    "images": null,
+    "lastname": "Editor",
+    "song_count": "30",
+    "language": "telugu"
+   },
+   "explicit_content": "0",
+   "mini_obj": true,
+   "numsongs": null
+  }
+ ],
+ "singles": [
+  {
+   "id": "66532010",
+   "title": "Powerhouse (From \"Coolie\") (Tamil)",
+   "subtitle": "Arivu, Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/powerhouse-from-coolie-tamil/F6lnVTbFxpE_",
+   "image": "https://c.saavncdn.com/670/Powerhouse-From-Coolie-Tamil-Tamil-2025-20250722095533-150x150.jpg",
+   "language": "tamil",
+   "year": "2025",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Powerhouse (From \"Coolie\") (Tamil)",
+    "text": "Powerhouse (From \"Coolie\") (Tamil)",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "2379688",
+       "name": "Arivu",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arivu-songs/-QA8TUUThdI_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "2379688",
+       "name": "Arivu",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arivu-songs/-QA8TUUThdI_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "66229070",
+   "title": "Monica (From \"Coolie\") (Tamil)",
+   "subtitle": "Anirudh Ravichander, Sublahshini, Asal Kolaar, Vishnu Edavan",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/monica-from-coolie-tamil/Bn0zyLqY6zo_",
+   "image": "https://c.saavncdn.com/020/Monica-From-Coolie-Tamil-Tamil-2025-20250711092837-150x150.jpg",
+   "language": "tamil",
+   "year": "2025",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Monica (From \"Coolie\") (Tamil)",
+    "text": "Monica (From \"Coolie\") (Tamil)",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "10402768",
+       "name": "Sublahshini",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sublahshini-songs/q1Xyn1xeJnQ_"
+      },
+      {
+       "id": "9406234",
+       "name": "Asal Kolaar",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/asal-kolaar-songs/ivc4iMWRVvI_"
+      },
+      {
+       "id": "3320061",
+       "name": "Vishnu Edavan",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vishnu-edavan-songs/9RJ0pdYGGK0_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "10402768",
+       "name": "Sublahshini",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sublahshini-songs/q1Xyn1xeJnQ_"
+      },
+      {
+       "id": "9406234",
+       "name": "Asal Kolaar",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/asal-kolaar-songs/ivc4iMWRVvI_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "49222302",
+   "title": "Ordinary Person (From \"Leo\")",
+   "subtitle": "Anirudh Ravichander, Nikhita Gandhi",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/ordinary-person-from-leo/8,PqrCI5Gis_",
+   "image": "https://c.saavncdn.com/916/Ordinary-Person-From-Leo-Tamil-2023-20231023221744-150x150.jpg",
+   "language": "tamil",
+   "year": "2023",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Ordinary Person (From \"Leo\")",
+    "text": "Ordinary Person (From \"Leo\")",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "745460",
+       "name": "Nikhita Gandhi",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/nikhita-gandhi-songs/PP1RAOLWPAM_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "10402768",
+       "name": "Sublahshini",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sublahshini-songs/q1Xyn1xeJnQ_"
+      },
+      {
+       "id": "9406234",
+       "name": "Asal Kolaar",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/asal-kolaar-songs/ivc4iMWRVvI_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "79812242",
+   "title": "Yeshanagula (From \"The Paradise\") (Telugu)",
+   "subtitle": "Anirudh Ravichander, Singer Prabha, Jangi Reddy",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/yeshanagula-from-the-paradise-telugu/6gRIbixG22E_",
+   "image": "https://c.saavncdn.com/218/Yeshanagula-From-The-Paradise-Telugu-Telugu-2026-20260829173806-150x150.jpg",
+   "language": "telugu",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Yeshanagula (From \"The Paradise\") (Telugu)",
+    "text": "Yeshanagula (From \"The Paradise\") (Telugu)",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "13682200",
+       "name": "Singer Prabha",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/singer-prabha-songs/dQvwqqLgps0_"
+      },
+      {
+       "id": "461383",
+       "name": "Jangi Reddy",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/jangi-reddy-songs/bv5b23QpYGk_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "10402768",
+       "name": "Sublahshini",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sublahshini-songs/q1Xyn1xeJnQ_"
+      },
+      {
+       "id": "9406234",
+       "name": "Asal Kolaar",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/asal-kolaar-songs/ivc4iMWRVvI_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "66229128",
+   "title": "Monica (From \"Coolie\") (Telugu)",
+   "subtitle": "Krishna Kanth, Anirudh Ravichander, Sublahshini",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/monica-from-coolie-telugu/DoTsbhXx5UI_",
+   "image": "https://c.saavncdn.com/490/Monica-From-Coolie-Telugu-Telugu-2025-20250711092828-150x150.jpg",
+   "language": "telugu",
+   "year": "2025",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Monica (From \"Coolie\") (Telugu)",
+    "text": "Monica (From \"Coolie\") (Telugu)",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "824408",
+       "name": "Krishna Kanth",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/krishna-kanth-songs/WF5TqWhiG,M_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "10402768",
+       "name": "Sublahshini",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sublahshini-songs/q1Xyn1xeJnQ_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "10402768",
+       "name": "Sublahshini",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sublahshini-songs/q1Xyn1xeJnQ_"
+      },
+      {
+       "id": "9406234",
+       "name": "Asal Kolaar",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/asal-kolaar-songs/ivc4iMWRVvI_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "72749104",
+   "title": "Aaya Sher (From \"The Paradise\") (Telugu)",
+   "subtitle": "Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/aaya-sher-from-the-paradise-telugu/AswTceNwZNc_",
+   "image": "https://c.saavncdn.com/227/Aaya-Sher-From-The-Paradise-Telugu-Telugu-2026-20260224113206-150x150.jpg",
+   "language": "telugu",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Aaya Sher (From \"The Paradise\") (Telugu)",
+    "text": "Aaya Sher (From \"The Paradise\") (Telugu)",
+    "music": "Anirudh Ravichander, Jangi Reddy, Arjun Chandy, Kasarla Shyam",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "461383",
+       "name": "Jangi Reddy",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/jangi-reddy-songs/bv5b23QpYGk_"
+      },
+      {
+       "id": "1198258",
+       "name": "Arjun Chandy",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arjun-chandy-songs/vXi753wmols_"
+      },
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "10402768",
+       "name": "Sublahshini",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sublahshini-songs/q1Xyn1xeJnQ_"
+      },
+      {
+       "id": "9406234",
+       "name": "Asal Kolaar",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/asal-kolaar-songs/ivc4iMWRVvI_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "79515366",
+   "title": "Ala Bolelo (From \"Jailer 2\")",
+   "subtitle": "Anirudh Ravichander, Arunraja Kamaraj",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/ala-bolelo-from-jailer-2/rbDBjfgtzik_",
+   "image": "https://c.saavncdn.com/557/Ala-Bolelo-From-Jailer-2-Tamil-2026-20260821084843-150x150.jpg",
+   "language": "tamil",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Ala Bolelo (From \"Jailer 2\")",
+    "text": "Ala Bolelo (From \"Jailer 2\")",
+    "music": "Anirudh Ravichander, Arunraja Kamaraj",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "718052",
+       "name": "Arunraja Kamaraj",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arunraja-kamaraj-songs/c4n74R6BXfA_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "718052",
+       "name": "Arunraja Kamaraj",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arunraja-kamaraj-songs/c4n74R6BXfA_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "10402768",
+       "name": "Sublahshini",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sublahshini-songs/q1Xyn1xeJnQ_"
+      },
+      {
+       "id": "9406234",
+       "name": "Asal Kolaar",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/asal-kolaar-songs/ivc4iMWRVvI_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "53752959",
+   "title": "Coolie Disco (From \"Coolie\")",
+   "subtitle": "Anirudh Ravichander, Rajinikanth",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/coolie-disco-from-coolie/Vleie6DKXDg_",
+   "image": "https://c.saavncdn.com/981/Coolie-Disco-From-Coolie-Tamil-2024-20240509170935-150x150.jpg",
+   "language": "tamil",
+   "year": "2024",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Coolie Disco (From \"Coolie\")",
+    "text": "Coolie Disco (From \"Coolie\")",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "457969",
+       "name": "Rajinikanth",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/rajinikanth-songs/E-hZmoCP5VU_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "10402768",
+       "name": "Sublahshini",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sublahshini-songs/q1Xyn1xeJnQ_"
+      },
+      {
+       "id": "9406234",
+       "name": "Asal Kolaar",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/asal-kolaar-songs/ivc4iMWRVvI_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "79515330",
+   "title": "Ala Bolelo (From \"Jailer 2\")",
+   "subtitle": "Anirudh Ravichander, Srinivasa Mouli",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/ala-bolelo-from-jailer-2/J5URRN-2vZE_",
+   "image": "https://c.saavncdn.com/039/Ala-Bolelo-From-Jailer-2-Telugu-2026-20260822185700-150x150.jpg",
+   "language": "telugu",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Ala Bolelo (From \"Jailer 2\")",
+    "text": "Ala Bolelo (From \"Jailer 2\")",
+    "music": "Anirudh Ravichander, Srinivasa Mouli",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "758696",
+       "name": "Srinivasa Mouli",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/srinivasa-mouli-songs/OAMYzSrNmq8_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "758696",
+       "name": "Srinivasa Mouli",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/srinivasa-mouli-songs/OAMYzSrNmq8_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "10402768",
+       "name": "Sublahshini",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sublahshini-songs/q1Xyn1xeJnQ_"
+      },
+      {
+       "id": "9406234",
+       "name": "Asal Kolaar",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/asal-kolaar-songs/ivc4iMWRVvI_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "47529313",
+   "title": "Chaleya (From \"Jawan\")",
+   "subtitle": "Anirudh Ravichander, Arijit Singh, Shilpa Rao",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/chaleya-from-jawan/Tpzwp4cpcJU_",
+   "image": "https://c.saavncdn.com/026/Chaleya-From-Jawan-Hindi-2023-20230814014337-150x150.jpg",
+   "language": "hindi",
+   "year": "2023",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Chaleya (From \"Jawan\")",
+    "text": "Chaleya (From \"Jawan\")",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "459320",
+       "name": "Arijit Singh",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arijit-singh-songs/LlRWpHzy3Hk_"
+      },
+      {
+       "id": "455148",
+       "name": "Shilpa Rao",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shilpa-rao-songs/IVd,BmJX7sA_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "459320",
+       "name": "Arijit Singh",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arijit-singh-songs/LlRWpHzy3Hk_"
+      },
+      {
+       "id": "455148",
+       "name": "Shilpa Rao",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shilpa-rao-songs/IVd,BmJX7sA_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "81091824",
+   "title": "One Sun One Moon (From \"Jailer 2\")",
+   "subtitle": "Anirudh Ravichander, Super Subu, M.S Krsna, Heisenberg",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/one-sun-one-moon-from-jailer-2/pLCyN-IGEpc_",
+   "image": "https://c.saavncdn.com/784/One-Sun-One-Moon-From-Jailer-2-Tamil-2026-20260925094903-150x150.jpg",
+   "language": "tamil",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "One Sun One Moon (From \"Jailer 2\")",
+    "text": "One Sun One Moon (From \"Jailer 2\")",
+    "music": "Anirudh Ravichander, Super Subu, Heisenberg",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "7679177",
+       "name": "Super Subu",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/super-subu-songs/f,kmRVyw604_"
+      },
+      {
+       "id": "10710539",
+       "name": "M.S Krsna",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/m.s-krsna-songs/ErUWyPS5XD0_"
+      },
+      {
+       "id": "1003357",
+       "name": "Heisenberg",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/heisenberg-songs/HcYaOKPQylY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "7679177",
+       "name": "Super Subu",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/super-subu-songs/f,kmRVyw604_"
+      },
+      {
+       "id": "1003357",
+       "name": "Heisenberg",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/heisenberg-songs/HcYaOKPQylY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "459320",
+       "name": "Arijit Singh",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arijit-singh-songs/LlRWpHzy3Hk_"
+      },
+      {
+       "id": "455148",
+       "name": "Shilpa Rao",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shilpa-rao-songs/IVd,BmJX7sA_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "81244765",
+   "title": "One Name (From \"Jailer 2\")",
+   "subtitle": "Anirudh Ravichander, Super Subu",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/one-name-from-jailer-2/1Lh78jCMRNU_",
+   "image": "https://c.saavncdn.com/564/One-Name-From-Jailer-2-Tamil-2026-20260929100523-150x150.jpg",
+   "language": "tamil",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "One Name (From \"Jailer 2\")",
+    "text": "One Name (From \"Jailer 2\")",
+    "music": "Anirudh Ravichander, Super Subu",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "7679177",
+       "name": "Super Subu",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/super-subu-songs/f,kmRVyw604_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "7679177",
+       "name": "Super Subu",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/super-subu-songs/f,kmRVyw604_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "459320",
+       "name": "Arijit Singh",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arijit-singh-songs/LlRWpHzy3Hk_"
+      },
+      {
+       "id": "455148",
+       "name": "Shilpa Rao",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/shilpa-rao-songs/IVd,BmJX7sA_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "71227719",
+   "title": "Raavana Mavandaa (From \"Jana Nayagan\")",
+   "subtitle": "Anirudh Ravichander, Vivek",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/raavana-mavandaa-from-jana-nayagan/v65LxaKm0mo_",
+   "image": "https://c.saavncdn.com/504/Raavana-Mavandaa-From-Jana-Nayagan-Tamil-2026-20260102181036-150x150.jpg",
+   "language": "tamil",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Raavana Mavandaa (From \"Jana Nayagan\")",
+    "text": "Raavana Mavandaa (From \"Jana Nayagan\")",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "489907",
+       "name": "Vivek",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vivek-songs/2jAsGY5wW4s_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "46791579",
+   "title": "Hukum - Thalaivar Alappara - Tamil (From \"Jailer\")",
+   "subtitle": "Anirudh Ravichander, Super Subu",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/hukum-thalaivar-alappara-tamil-from-jailer/YBeVsXMq,-M_",
+   "image": "https://c.saavncdn.com/959/Hukum-Thalaivar-Alappara-From-Jailer-Tamil-2023-20230717071502-150x150.jpg",
+   "language": "tamil",
+   "year": "2023",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Hukum - Thalaivar Alappara - Tamil (From \"Jailer\")",
+    "text": "Hukum - Thalaivar Alappara - Tamil (From \"Jailer\")",
+    "music": "Anirudh Ravichander, Super Subu",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "7679177",
+       "name": "Super Subu",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/super-subu-songs/f,kmRVyw604_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "7679177",
+       "name": "Super Subu",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/super-subu-songs/f,kmRVyw604_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "77691152",
+   "title": "Hangova (From \"DC\")",
+   "subtitle": "Anirudh Ravichander, Heisenberg",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/hangova-from-dc/UPwRoO7baYY_",
+   "image": "https://c.saavncdn.com/853/Hangova-From-DC-Tamil-2026-20260706123745-150x150.jpg",
+   "language": "tamil",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Hangova (From \"DC\")",
+    "text": "Hangova (From \"DC\")",
+    "music": "Anirudh Ravichander, Heisenberg",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "1003357",
+       "name": "Heisenberg",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/heisenberg-songs/HcYaOKPQylY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "1003357",
+       "name": "Heisenberg",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/heisenberg-songs/HcYaOKPQylY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "54450075",
+   "title": "Fear Song (From \"Devara Part 1\") - Telugu",
+   "subtitle": "Anirudh Ravichander, Ramajogayya Sastry",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/fear-song-from-devara-part-1-telugu/aMF,xXbxx4I_",
+   "image": "https://c.saavncdn.com/368/Fear-Song-From-Devara-Part-1-Telugu-Telugu-2024-20240519131003-150x150.jpg",
+   "language": "telugu",
+   "year": "2024",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Fear Song (From \"Devara Part 1\") - Telugu",
+    "text": "Fear Song (From \"Devara Part 1\") - Telugu",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455178",
+       "name": "Ramajogayya Sastry",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ramajogayya-sastry-songs/TDgyy8jb,eQ_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455178",
+       "name": "Ramajogayya Sastry",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ramajogayya-sastry-songs/TDgyy8jb,eQ_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "80881554",
+   "title": "Anjaana Anjaani (From \"The Paradise\") (Telugu)",
+   "subtitle": "Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/anjaana-anjaani-from-the-paradise-telugu/1pXYgW9gq9I_",
+   "image": "https://c.saavncdn.com/358/Anjaana-Anjaani-From-The-Paradise-Telugu-Telugu-2026-20260921083905-150x150.jpg",
+   "language": "telugu",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Anjaana Anjaani (From \"The Paradise\") (Telugu)",
+    "text": "Anjaana Anjaani (From \"The Paradise\") (Telugu)",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455178",
+       "name": "Ramajogayya Sastry",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ramajogayya-sastry-songs/TDgyy8jb,eQ_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "75742902",
+   "title": "Raga of Revenge (From \"DC\")",
+   "subtitle": "Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/raga-of-revenge-from-dc/6GnV-F6jiHg_",
+   "image": "https://c.saavncdn.com/484/Raga-of-Revenge-From-DC-Tamil-2026-20260515180436-150x150.jpg",
+   "language": "tamil",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Raga of Revenge (From \"DC\")",
+    "text": "Raga of Revenge (From \"DC\")",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455178",
+       "name": "Ramajogayya Sastry",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ramajogayya-sastry-songs/TDgyy8jb,eQ_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "58839526",
+   "title": "Dheema (From \"Love Insurance Kompany\")",
+   "subtitle": "Anirudh Ravichander, Vignesh Shivan",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/dheema-from-love-insurance-kompany/bLssxNb,4fQ_",
+   "image": "https://c.saavncdn.com/651/Dheema-From-Love-Insurance-Kompany-Tamil-2024-20241015191442-150x150.jpg",
+   "language": "tamil",
+   "year": "2024",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Dheema (From \"Love Insurance Kompany\")",
+    "text": "Dheema (From \"Love Insurance Kompany\")",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "585781",
+       "name": "Vignesh Shivan",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vignesh-shivan-songs/wuUBZNsgPw0_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "585781",
+       "name": "Vignesh Shivan",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vignesh-shivan-songs/wuUBZNsgPw0_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "16953997",
+   "title": "Hoyna Hoyna (From \"Gang Leader\")",
+   "subtitle": "Anirudh Ravichander, Inno Genga",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/hoyna-hoyna-from-gang-leader/jYeA-uNoNa8_",
+   "image": "https://c.saavncdn.com/318/Hoyna-Hoyna-From-Gang-Leader--Telugu-2019-20190816063857-150x150.jpg",
+   "language": "telugu",
+   "year": "2019",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Hoyna Hoyna (From \"Gang Leader\")",
+    "text": "Hoyna Hoyna (From \"Gang Leader\")",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "1238256",
+       "name": "Inno Genga",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/inno-genga-songs/zHtq,QvcacA_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "1238256",
+       "name": "Inno Genga",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/inno-genga-songs/zHtq,QvcacA_"
+      },
+      {
+       "id": "456746",
+       "name": "Anantha Sriram",
+       "role": "singers",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anantha-sriram-songs/PcZ7QTA-ErU_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  }
+ ],
+ "latest_release": [
+  {
+   "id": "83808963",
+   "title": "Adhento Gaani Vunnapaatuga LoFi Flip",
+   "subtitle": "VIBIE, Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/adhento-gaani-vunnapaatuga-lofi-flip/uggSRZrLiow_",
+   "image": "https://c.saavncdn.com/814/Adhento-Gaani-Vunnapaatuga-LoFi-Flip-Telugu-2026-20261118160109-150x150.jpg",
+   "language": "telugu",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Adhento Gaani Vunnapaatuga LoFi Flip",
+    "text": "Adhento Gaani Vunnapaatuga LoFi Flip",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "5696297",
+       "name": "VIBIE",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vibie-songs/295bGANLOm8_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": [],
+   "description": "Released 23 Nov 2026"
+  },
+  {
+   "id": "83931883",
+   "title": "Unfinished Business (From \"Jailer 2\")",
+   "subtitle": "Anirudh Ravichander, Romy, Ananthakrrishnan, Anand Kashinath",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/unfinished-business-from-jailer-2/G1MqT4WdiSg_",
+   "image": "https://c.saavncdn.com/058/Unfinished-Business-From-Jailer-2-Tamil-2026-20261120202421-150x150.jpg",
+   "language": "tamil",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Unfinished Business (From \"Jailer 2\")",
+    "text": "Unfinished Business (From \"Jailer 2\")",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "14339182",
+       "name": "Romy",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/romy-songs/qLuOaJ7lKRY_"
+      },
+      {
+       "id": "9913539",
+       "name": "Ananthakrrishnan",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ananthakrrishnan-songs/7ZiVFyHFSJY_"
+      },
+      {
+       "id": "8076750",
+       "name": "Anand Kashinath",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anand-kashinath-songs/qGNQwZnzTMY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": [],
+   "description": "Released 21 Nov 2026"
+  },
+  {
+   "id": "83575288",
+   "title": "Bindaas x Hukum Theme (From \"Jailer 2\")",
+   "subtitle": "Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/bindaas-x-hukum-theme-from-jailer-2/PAa8uFJlSu8_",
+   "image": "https://c.saavncdn.com/131/Bindaas-x-Hukum-Theme-From-Jailer-2-Instrumental-2026-20261113151238-150x150.jpg",
+   "language": "instrumental",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Bindaas x Hukum Theme (From \"Jailer 2\")",
+    "text": "Bindaas x Hukum Theme (From \"Jailer 2\")",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": [],
+   "description": "Released 13 Nov 2026"
+  },
+  {
+   "id": "82664116",
+   "title": "Roddy Theme (From \"Jailer 2\")",
+   "subtitle": "Anirudh Ravichander",
+   "header_desc": "",
+   "type": "album",
+   "perma_url": "https://www.jiosaavn.com/album/roddy-theme-from-jailer-2/tnAigc4BhWw_",
+   "image": "https://c.saavncdn.com/814/Roddy-Theme-From-Jailer-2-English-2026-20261026153326-150x150.jpg",
+   "language": "tamil",
+   "year": "2026",
+   "play_count": "",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "query": "Roddy Theme (From \"Jailer 2\")",
+    "text": "Roddy Theme (From \"Jailer 2\")",
+    "music": "Anirudh Ravichander",
+    "song_count": "1",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      }
+     ]
+    }
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": [],
+   "description": "Released 26 Oct 2026"
+  }
+ ],
+ "similarArtists": [],
+ "isRadioPresent": true,
+ "bio": "[]",
+ "dob": "16-10-1990",
+ "fb": "",
+ "twitter": "",
+ "wiki": "http://en.wikipedia.org/wiki/Anirudh_Ravichander",
+ "urls": {
+  "albums": "https://www.jiosaavn.com/artist/anirudh-ravichander-albums/lBzQd8c-xCY_",
+  "bio": "/artist/anirudh-ravichander-bio/lBzQd8c-xCY_",
+  "comments": "https://www.jiosaavn.com/artist/anirudh-ravichander-comments/lBzQd8c-xCY_",
+  "songs": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_",
+  "overview": "https://www.jiosaavn.com/artist/anirudh-ravichander/lBzQd8c-xCY_"
+ },
+ "availableLanguages": [
+  "tamil",
+  "telugu",
+  "hindi",
+  "kannada",
+  "malayalam",
+  "unknown",
+  "english",
+  "instrumental",
+  "bengali",
+  "punjabi"
+ ],
+ "fan_count": "3981733",
+ "topEpisodes": [],
+ "modules": {
+  "topSongs": {
+   "source": "client",
+   "position": 0,
+   "score": "",
+   "bucket": "",
+   "scroll_type": "Cells_Standard",
+   "title": "Top Songs",
+   "subtitle": "",
+   "highlight": "",
+   "simpleHeader": false,
+   "noHeader": false,
+   "showMore": {
+    "type": "song",
+    "source": "artist"
+   },
+   "view_more": [],
+   "is_JT_module": false,
+   "button_tooltip_info": ""
+  },
+  "latest_release": {
+   "source": "latest_release",
+   "position": 6,
+   "score": "",
+   "bucket": "",
+   "scroll_type": "SS_Condensed",
+   "title": "Latest Releases",
+   "subtitle": "",
+   "highlight": "",
+   "simpleHeader": false,
+   "noHeader": false,
+   "view_more": [],
+   "is_JT_module": false,
+   "button_tooltip_info": ""
+  },
+  "topAlbums": {
+   "source": "client",
+   "position": 3,
+   "score": "",
+   "bucket": "",
+   "scroll_type": "SS_Condensed",
+   "title": "Top Albums",
+   "subtitle": "",
+   "highlight": "",
+   "simpleHeader": false,
+   "noHeader": false,
+   "showMore": {
+    "type": "album",
+    "source": "artist"
+   },
+   "view_more": [],
+   "is_JT_module": false,
+   "button_tooltip_info": ""
+  },
+  "dedicated_artist_playlist": {
+   "source": "dedicated_artist_playlist",
+   "position": 1,
+   "score": "",
+   "bucket": "",
+   "scroll_type": "SS_Condensed",
+   "title": "Just Anirudh Ravichander",
+   "subtitle": "",
+   "highlight": "",
+   "simpleHeader": false,
+   "noHeader": false,
+   "view_more": [],
+   "is_JT_module": false,
+   "button_tooltip_info": ""
+  },
+  "featured_artist_playlist": {
+   "source": "featured_artist_playlist",
+   "position": 2,
+   "score": "",
+   "bucket": "",
+   "scroll_type": "SS_Condensed",
+   "title": "Featured In",
+   "subtitle": "",
+   "highlight": "",
+   "simpleHeader": false,
+   "noHeader": false,
+   "view_more": [],
+   "is_JT_module": false,
+   "button_tooltip_info": ""
+  },
+  "singles": {
+   "source": "singles",
+   "position": 4,
+   "score": "",
+   "bucket": "",
+   "scroll_type": "SS_Condensed",
+   "title": "Singles",
+   "subtitle": "",
+   "highlight": "",
+   "simpleHeader": false,
+   "noHeader": false,
+   "view_more": [],
+   "is_JT_module": false,
+   "button_tooltip_info": ""
+  }
+ },
+ "is_followed": false
+}

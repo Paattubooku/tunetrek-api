@@ -1,0 +1,1735 @@
+{
+ "id": "1170578779",
+ "title": "Tamil 1990s",
+ "subtitle": "Just Updated",
+ "header_desc": "50 songs with music from artists like Pushpavanam Kuppusamy, Swarnalatha, Vidyasagar, and more.",
+ "type": "playlist",
+ "perma_url": "https://www.jiosaavn.com/featured/tamil-1990s/,H6xc4W4ZimpJ,OEBt5Zbg__",
+ "image": "https://c.saavncdn.com/editorial/charts_Tamil1990s_190250_20240408062124.jpg",
+ "language": "",
+ "year": "",
+ "play_count": "",
+ "explicit_content": "0",
+ "list_count": "50",
+ "list_type": "",
+ "list": [
+  {
+   "id": "bOgiP1I8",
+   "title": "Thottu Thottu",
+   "subtitle": "Pushpavanam Kuppusamy, Pushpavanam Kuppusamy, Swarnalatha, Swarnalatha - Ethirum Puthirum",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/thottu-thottu/EicMWCQBfgs",
+   "image": "https://c.saavncdn.com/962/Ethirum-Puthirum-Tamil-2017-20171229163146-150x150.jpg",
+   "language": "tamil",
+   "year": "2017",
+   "play_count": "6436618",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Vidyasagar",
+    "album_id": "12012346",
+    "album": "Ethirum Puthirum",
+    "label": "Music Master",
+    "label_id": "112527",
+    "origin": "playlist",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/ethirum-puthirum/G9TXnhnX4J0_",
+    "duration": "285",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "",
+    "has_lyrics": "true",
+    "lyrics_snippet": "Thottu thottu pesum sulthaana",
+    "has_trivia": true,
+    "trivia": {
+     "title": "",
+     "text": "Singer Pushpavanam Kuppusamy is credited for reviving the 'Naatupura Paatu', a Tamil folk art."
+    },
+    "starred": "false",
+    "copyright_text": "℗ 1998 Music Master",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "457525",
+       "name": "Pushpavanam Kuppusamy",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Pushpavanam_Kuppusamy_000_20240918091416_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/pushpavanam-kuppusamy-songs/vCC1TSFbcdI_"
+      },
+      {
+       "id": "4280343",
+       "name": "Pushpavanam Kuppusamy",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/pushpavanam-kuppusamy-songs/uLB6fQdYK8Y_"
+      },
+      {
+       "id": "455558",
+       "name": "Swarnalatha",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Swarnalatha_20200529105631_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/swarnalatha-songs/ensjdSpXKAQ_"
+      },
+      {
+       "id": "",
+       "name": "Swarnalatha",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/swarnalatha-songs/"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455496",
+       "name": "Vidyasagar",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Vidyasagar_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vidyasagar-songs/j,xkKnlFhBQ_"
+      },
+      {
+       "id": "457525",
+       "name": "Pushpavanam Kuppusamy",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Pushpavanam_Kuppusamy_000_20240918091416_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/pushpavanam-kuppusamy-songs/vCC1TSFbcdI_"
+      },
+      {
+       "id": "4280343",
+       "name": "Pushpavanam Kuppusamy",
+       "role": "singer",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/pushpavanam-kuppusamy-songs/uLB6fQdYK8Y_"
+      },
+      {
+       "id": "455558",
+       "name": "Swarnalatha",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Swarnalatha_20200529105631_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/swarnalatha-songs/ensjdSpXKAQ_"
+      },
+      {
+       "id": "",
+       "name": "Swarnalatha",
+       "role": "singer",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/swarnalatha-songs/"
+      },
+      {
+       "id": "455269",
+       "name": "Raju Sundaram",
+       "role": "starring",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/raju-sundaram-songs/siEDvkDrfys_"
+      },
+      {
+       "id": "792620",
+       "name": "Simran Bagga",
+       "role": "starring",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/simran-bagga-songs/qW4QOfGEC7Q_"
+      }
+     ]
+    },
+    "release_date": "2017-10-09",
+    "label_url": "/label/music-master-albums/OF6Ncge98yk_",
+    "vcode": "010911261621114",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true",
+    "lyrics_id": ""
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "1YccdnS2",
+   "title": "Thamarai Poovukum",
+   "subtitle": "Vidyasagar, Krishna Chandar, Sujatha Mohan, Vairamuthu - Pasumpon",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/thamarai-poovukum/QTEIUhBeZAE",
+   "image": "https://c.saavncdn.com/152/Pasumpon-Original-Motion-Picture-Soundtrack-Tamil-1995-20231026165012-150x150.jpg",
+   "language": "tamil",
+   "year": "2013",
+   "play_count": "15624021",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Vidyasagar",
+    "album_id": "1131524",
+    "album": "Pasumpon",
+    "label": "Magnasound",
+    "label_id": "1543830",
+    "origin": "playlist",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/pasumpon/w8vO9IqrDtY_",
+    "duration": "327",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "(P) 1995 Sony Music Entertainment India Pvt. Ltd.",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455496",
+       "name": "Vidyasagar",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Vidyasagar_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vidyasagar-songs/j,xkKnlFhBQ_"
+      },
+      {
+       "id": "672354",
+       "name": "Krishna Chandar",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/152/Pasumpon-2013-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/krishna-chandar-songs/arG6vENAOsI_"
+      },
+      {
+       "id": "460005",
+       "name": "Sujatha Mohan",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Sujatha_Mohan_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sujatha-mohan-songs/9p,0,lEagfQ_"
+      },
+      {
+       "id": "457542",
+       "name": "Vairamuthu",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Vairamuthu_002_20190802090613_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vairamuthu-songs/OWKiV9f3nig_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455496",
+       "name": "Vidyasagar",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Vidyasagar_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vidyasagar-songs/j,xkKnlFhBQ_"
+      },
+      {
+       "id": "455496",
+       "name": "Vidyasagar",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Vidyasagar_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vidyasagar-songs/j,xkKnlFhBQ_"
+      },
+      {
+       "id": "672354",
+       "name": "Krishna Chandar",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/152/Pasumpon-2013-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/krishna-chandar-songs/arG6vENAOsI_"
+      },
+      {
+       "id": "460005",
+       "name": "Sujatha Mohan",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Sujatha_Mohan_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sujatha-mohan-songs/9p,0,lEagfQ_"
+      },
+      {
+       "id": "457542",
+       "name": "Vairamuthu",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Vairamuthu_002_20190802090613_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vairamuthu-songs/OWKiV9f3nig_"
+      },
+      {
+       "id": "457542",
+       "name": "Vairamuthu",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Vairamuthu_002_20190802090613_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vairamuthu-songs/OWKiV9f3nig_"
+      },
+      {
+       "id": "732607",
+       "name": "Radikaa Sarathkumar",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Radikaa_Sarathkumar_002_20190906100555_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/radikaa-sarathkumar-songs/Fy-cbM-I794_"
+      },
+      {
+       "id": "456170",
+       "name": "Prabhu",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Prabhu_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/prabhu-songs/dWWZFe0oOIQ_"
+      },
+      {
+       "id": "457325",
+       "name": "Sivaji Ganesan",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Sivaji_Ganesan_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sivaji-ganesan-songs/3xE9Ov6L1Ts_"
+      },
+      {
+       "id": "458445",
+       "name": "Sivakumar",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Sivakumar_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sivakumar-songs/hq5lYstyp4A_"
+      },
+      {
+       "id": "775067",
+       "name": "Raadhika Sarathkumar",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Saranya_Ponvannan_002_20190802100547_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/raadhika-sarathkumar-songs/Df7FcpYNo6k_"
+      },
+      {
+       "id": "",
+       "name": "Saranya Ponvannan",
+       "role": "starring",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/saranya-ponvannan-songs/"
+      }
+     ]
+    },
+    "release_date": "1995-02-09",
+    "label_url": "/label/magnasound-albums/8LI-WIqulsA_",
+    "vcode": "010910140015883",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "5SiypbbH",
+   "title": "Inji Idupazhagi",
+   "subtitle": "Kamal Haasan, S. Janaki - Devar Magan",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/inji-idupazhagi/RTsCSARSVXs",
+   "image": "https://c.saavncdn.com/779/Devar-Magan-Tamil-2017-20201124144947-150x150.jpg",
+   "language": "tamil",
+   "year": "2017",
+   "play_count": "3107474",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Ilaiyaraaja",
+    "album_id": "11440186",
+    "album": "Devar Magan",
+    "label": "Music Master",
+    "label_id": "112527",
+    "origin": "playlist",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/devar-magan/Cd5f60yMM0s_",
+    "duration": "209",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "",
+    "has_lyrics": "true",
+    "lyrics_snippet": "Marakka manam kooduthilaiyae",
+    "has_trivia": true,
+    "trivia": {
+     "title": "",
+     "text": "The song 'Inji Iduppazhagi' is based on the Hindi song 'Yeh Dil Deewana', composed by SD Burman for 'Ishq Par Zor Nahin' (1970)."
+    },
+    "starred": "false",
+    "copyright_text": "℗ 1992 Music Master",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "457313",
+       "name": "Kamal Haasan",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Kamal_Haasan_002_20231106093704_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kamal-haasan-songs/Z4H59Bey0Ic_"
+      },
+      {
+       "id": "455844",
+       "name": "S. Janaki",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/S_Janaki_005_20191129094347_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/s.-janaki-songs/h54PSVBwE4M_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "457536",
+       "name": "Ilaiyaraaja",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Ilaiyaraaja_001_20251020081419_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ilaiyaraaja-songs/ciCHe-IFG1w_"
+      },
+      {
+       "id": "457313",
+       "name": "Kamal Haasan",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Kamal_Haasan_002_20231106093704_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kamal-haasan-songs/Z4H59Bey0Ic_"
+      },
+      {
+       "id": "455844",
+       "name": "S. Janaki",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/S_Janaki_005_20191129094347_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/s.-janaki-songs/h54PSVBwE4M_"
+      },
+      {
+       "id": "457313",
+       "name": "Kamal Haasan",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Kamal_Haasan_002_20231106093704_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kamal-haasan-songs/Z4H59Bey0Ic_"
+      },
+      {
+       "id": "460921",
+       "name": "Revathi",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Revathi_20190904065853_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/revathi-songs/P5OlG8KByRQ_"
+      }
+     ]
+    },
+    "release_date": "2017-09-01",
+    "label_url": "/label/music-master-albums/OF6Ncge98yk_",
+    "vcode": "010911261620320",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true",
+    "lyrics_id": ""
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "QfCdj7zC",
+   "title": "Ennai Thottu",
+   "subtitle": "S. P. Balasubramaniam, Swarnalatha - Unna Nenachen Pattu Padichen",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/ennai-thottu/IQ4oVR4HTXA",
+   "image": "https://c.saavncdn.com/579/Unna-Nenachen-Pattu-Padichen-Tamil-2017-20171229163255-150x150.jpg",
+   "language": "tamil",
+   "year": "2017",
+   "play_count": "1834499",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Ilaiyaraaja",
+    "album_id": "12012362",
+    "album": "Unna Nenachen Pattu Padichen",
+    "label": "Music Master",
+    "label_id": "112527",
+    "origin": "playlist",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/unna-nenachen-pattu-padichen/4LhFIYqqero_",
+    "duration": "301",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "",
+    "has_lyrics": "true",
+    "lyrics_snippet": "Lyrics",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "℗ 1992 Music Master",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "3865308",
+       "name": "S. P. Balasubramaniam",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/579/Unna-Nenachen-Pattu-Padichen-Tamil-2017-20171229163255-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/s.-p.-balasubramaniam-songs/HWMFLQ1ZhWU_"
+      },
+      {
+       "id": "",
+       "name": "Swarnalatha",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/swarnalatha-songs/"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "457536",
+       "name": "Ilaiyaraaja",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Ilaiyaraaja_001_20251020081419_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ilaiyaraaja-songs/ciCHe-IFG1w_"
+      },
+      {
+       "id": "3865308",
+       "name": "S. P. Balasubramaniam",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/579/Unna-Nenachen-Pattu-Padichen-Tamil-2017-20171229163255-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/s.-p.-balasubramaniam-songs/HWMFLQ1ZhWU_"
+      },
+      {
+       "id": "",
+       "name": "Swarnalatha",
+       "role": "singer",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/swarnalatha-songs/"
+      },
+      {
+       "id": "460065",
+       "name": "Monisha",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/490/Jage-Lahari-Bengali-2019-20190811131905-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/monisha-songs/HipvhX5LBHc_"
+      },
+      {
+       "id": "482106",
+       "name": "Karthi",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Karthi_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/karthi-songs/SV3ulLiJPzE_"
+      }
+     ]
+    },
+    "release_date": "2017-10-04",
+    "label_url": "/label/music-master-albums/OF6Ncge98yk_",
+    "vcode": "010911261628142",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true",
+    "lyrics_id": ""
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "v_mMtNrY",
+   "title": "Mannil Indha",
+   "subtitle": "S.P. Balasubrahmanyam, Ilaiyaraaja - Keladi Kanmani",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/mannil-indha/BjcGfAB,RWo",
+   "image": "https://c.saavncdn.com/886/Keladi-Kanmani-Original-Motion-Picture-Soundtrack-Tamil-1990-20240917194104-150x150.jpg",
+   "language": "tamil",
+   "year": "2022",
+   "play_count": "3330554",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Ilaiyaraaja",
+    "album_id": "32176623",
+    "album": "Keladi Kanmani",
+    "label": "Echo Recording Co. Pvt. Ltd.",
+    "label_id": "4226245",
+    "origin": "playlist",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/keladi-kanmani/JZgLoYDXNts_",
+    "duration": "258",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": true,
+    "trivia": {
+     "title": "",
+     "text": "Lyricist Pavalar Varadharajan's brothers are RD Bhaskar, Ilaiyaraaja, and Gangai Amaran."
+    },
+    "starred": "false",
+    "copyright_text": "(P) 1990 Sony Music Entertainment India Pvt. Ltd. / Echo Recording Co. Pvt. Ltd.",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "741999",
+       "name": "S.P. Balasubrahmanyam",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/S_P_Balasubrahmanyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/s.p.-balasubrahmanyam-songs/Ix5AC5h7LSg_"
+      },
+      {
+       "id": "457536",
+       "name": "Ilaiyaraaja",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Ilaiyaraaja_001_20251020081419_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ilaiyaraaja-songs/ciCHe-IFG1w_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "457536",
+       "name": "Ilaiyaraaja",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Ilaiyaraaja_001_20251020081419_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ilaiyaraaja-songs/ciCHe-IFG1w_"
+      },
+      {
+       "id": "457536",
+       "name": "Ilaiyaraaja",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Ilaiyaraaja_001_20251020081419_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ilaiyaraaja-songs/ciCHe-IFG1w_"
+      },
+      {
+       "id": "741999",
+       "name": "S.P. Balasubrahmanyam",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/S_P_Balasubrahmanyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/s.p.-balasubrahmanyam-songs/Ix5AC5h7LSg_"
+      },
+      {
+       "id": "457957",
+       "name": "Gangai Amaren",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Gangai_Amaran_20171212102216_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/gangai-amaren-songs/DVl1u0DXfiY_"
+      },
+      {
+       "id": "741999",
+       "name": "S. P. Balasubrahmanyam",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/S_P_Balasubrahmanyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/s.-p.-balasubrahmanyam-songs/Ix5AC5h7LSg_"
+      },
+      {
+       "id": "732607",
+       "name": "Radikaa Sarathkumar",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Radikaa_Sarathkumar_002_20190906100555_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/radikaa-sarathkumar-songs/Fy-cbM-I794_"
+      },
+      {
+       "id": "462040",
+       "name": "Raadhika",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Ramesh_Aravind_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/raadhika-songs/J7ndJhDzFEw_"
+      },
+      {
+       "id": "471100",
+       "name": "S.P. Balasubrahmanyam",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/523/Baba-Ker-Nachari-2003-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/s.p.-balasubrahmanyam-songs/byzXXJkFScQ_"
+      },
+      {
+       "id": "",
+       "name": "Ramesh Aravind",
+       "role": "starring",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ramesh-aravind-songs/"
+      },
+      {
+       "id": "",
+       "name": "Anju",
+       "role": "starring",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anju-songs/"
+      }
+     ]
+    },
+    "release_date": "1990-01-01",
+    "label_url": "/label/echo-recording-co.-pvt.-ltd.-albums/qtNkYGBQeHs_",
+    "vcode": "010910142031616",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "yUZ3NR9R",
+   "title": "Anbae Anbae",
+   "subtitle": "A.R. Rahman, Hariharan, Anuradha Sriram - Jeans",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/anbae-anbae/CT0xAjpiDmE",
+   "image": "https://c.saavncdn.com/070/Jeans-1998-150x150.jpg",
+   "language": "tamil",
+   "year": "1998",
+   "play_count": "15437083",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "A.R. Rahman",
+    "album_id": "1133744",
+    "album": "Jeans",
+    "label": "New Music",
+    "label_id": "35016",
+    "origin": "playlist",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/jeans/Mououn-ksSs_",
+    "duration": "333",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "",
+    "has_lyrics": "true",
+    "lyrics_snippet": "null",
+    "has_trivia": true,
+    "trivia": {
+     "title": "",
+     "text": "In 2004, Aishwarya became the first Indian actress to have her own statue at London's Madame Tussaud's museum"
+    },
+    "starred": "false",
+    "copyright_text": "©  1998 New Music",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "456269",
+       "name": "A.R. Rahman",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/AR_Rahman_002_20210120084455_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/a.r.-rahman-songs/HhFyPLvlKN0_"
+      },
+      {
+       "id": "455162",
+       "name": "Hariharan",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Hariharan_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/hariharan-songs/Z2qyrGA65Yo_"
+      },
+      {
+       "id": "455221",
+       "name": "Anuradha Sriram",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anuradha_Sriram_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anuradha-sriram-songs/6xkXYbhksdo_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "456269",
+       "name": "A.R. Rahman",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/AR_Rahman_002_20210120084455_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/a.r.-rahman-songs/HhFyPLvlKN0_"
+      },
+      {
+       "id": "455162",
+       "name": "Hariharan",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Hariharan_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/hariharan-songs/Z2qyrGA65Yo_"
+      },
+      {
+       "id": "455221",
+       "name": "Anuradha Sriram",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Anuradha_Sriram_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anuradha-sriram-songs/6xkXYbhksdo_"
+      },
+      {
+       "id": "457542",
+       "name": "Kavingar Vairamuthu",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Vairamuthu_002_20190802090613_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kavingar-vairamuthu-songs/OWKiV9f3nig_"
+      },
+      {
+       "id": "458209",
+       "name": "Prashanth",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/459/Great-Lover-2000-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/prashanth-songs/Zfq,iznTBwE_"
+      },
+      {
+       "id": "509709",
+       "name": "Prasanth Anand",
+       "role": "starring",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/prasanth-anand-songs/RESHGJwDtZE_"
+      },
+      {
+       "id": "458923",
+       "name": "Aishwarya Rai Bachchan",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Aishwarya_Rai_Bachchan_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/aishwarya-rai-bachchan-songs/487Vde71dZc_"
+      }
+     ]
+    },
+    "release_date": "1998-01-01",
+    "label_url": "/label/new-music-albums/VQeTT0Q2TdY_",
+    "vcode": "010912411276912",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "false",
+    "lyrics_id": ""
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "_bnXsPlp",
+   "title": "Thendral Vanthu",
+   "subtitle": "Ilaiyaraaja, Ilaiyaraaja, S. Janaki, S. Janaki - Avatharam",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/thendral-vanthu/LwoFaQdgW0M",
+   "image": "https://c.saavncdn.com/717/Avatharam-Tamil-2017-20190327061509-150x150.jpg",
+   "language": "tamil",
+   "year": "2017",
+   "play_count": "1129474",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Ilaiyaraaja",
+    "album_id": "11440211",
+    "album": "Avatharam",
+    "label": "Music Master",
+    "label_id": "112527",
+    "origin": "playlist",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/avatharam/2XfEjLhjrqs_",
+    "duration": "322",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "",
+    "has_lyrics": "true",
+    "lyrics_snippet": "Thendral Vandhu Theendumbothu",
+    "has_trivia": true,
+    "trivia": {
+     "title": "",
+     "text": "For a brief time during his pre-university, Nassar worked in the Indian Air Force."
+    },
+    "starred": "false",
+    "copyright_text": "℗ 1994 Music Master",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "457536",
+       "name": "Ilaiyaraaja",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Ilaiyaraaja_001_20251020081419_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ilaiyaraaja-songs/ciCHe-IFG1w_"
+      },
+      {
+       "id": "3821040",
+       "name": "Ilaiyaraaja",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ilaiyaraaja-songs/t8nwxJZihwY_"
+      },
+      {
+       "id": "455844",
+       "name": "S. Janaki",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/S_Janaki_005_20191129094347_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/s.-janaki-songs/h54PSVBwE4M_"
+      },
+      {
+       "id": "",
+       "name": "S. Janaki",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/s.-janaki-songs/"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "457536",
+       "name": "Ilaiyaraaja",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Ilaiyaraaja_001_20251020081419_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ilaiyaraaja-songs/ciCHe-IFG1w_"
+      },
+      {
+       "id": "457536",
+       "name": "Ilaiyaraaja",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Ilaiyaraaja_001_20251020081419_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ilaiyaraaja-songs/ciCHe-IFG1w_"
+      },
+      {
+       "id": "3821040",
+       "name": "Ilaiyaraaja",
+       "role": "singer",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ilaiyaraaja-songs/t8nwxJZihwY_"
+      },
+      {
+       "id": "455844",
+       "name": "S. Janaki",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/S_Janaki_005_20191129094347_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/s.-janaki-songs/h54PSVBwE4M_"
+      },
+      {
+       "id": "",
+       "name": "S. Janaki",
+       "role": "singer",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/s.-janaki-songs/"
+      },
+      {
+       "id": "489907",
+       "name": "Vivek",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/294/Swamy-Saranam-Ayyappa-Malayalam-Malayalam-2009-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vivek-songs/2jAsGY5wW4s_"
+      },
+      {
+       "id": "458473",
+       "name": "Nassar",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Nassar_20171205073535_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/nassar-songs/pB17xNBRwS8_"
+      },
+      {
+       "id": "460921",
+       "name": "Revathi",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Revathi_20190904065853_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/revathi-songs/P5OlG8KByRQ_"
+      }
+     ]
+    },
+    "release_date": "2017-09-01",
+    "label_url": "/label/music-master-albums/OF6Ncge98yk_",
+    "vcode": "010911262469223",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true",
+    "lyrics_id": ""
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "ICPthMKw",
+   "title": "Enakke Enakkaa",
+   "subtitle": "P. Unnikrishnan, Pallavi, A.R. Rahman - Jeans",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/enakke-enakkaa/OSs7RRx9fEQ",
+   "image": "https://c.saavncdn.com/070/Jeans-1998-150x150.jpg",
+   "language": "tamil",
+   "year": "1998",
+   "play_count": "8600757",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "A.R. Rahman",
+    "album_id": "1133744",
+    "album": "Jeans",
+    "label": "New Music",
+    "label_id": "35016",
+    "origin": "playlist",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/jeans/Mououn-ksSs_",
+    "duration": "430",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "",
+    "has_lyrics": "true",
+    "lyrics_snippet": "எனக்கே எனக்கா",
+    "has_trivia": true,
+    "trivia": {
+     "title": "",
+     "text": "Prashanth has completed his studies at the Trinity College of Music in London. He has also done a course on Computer Graphics and Multimedia."
+    },
+    "starred": "false",
+    "copyright_text": "©  1998 New Music",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "586086",
+       "name": "P. Unnikrishnan",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/P_Unnikrishnan_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/p.-unnikrishnan-songs/uxOVQWd0,QM_"
+      },
+      {
+       "id": "455314",
+       "name": "Pallavi",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Pallavi_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/pallavi-songs/hG4Ft9weL4A_"
+      },
+      {
+       "id": "456269",
+       "name": "A.R. Rahman",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/AR_Rahman_002_20210120084455_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/a.r.-rahman-songs/HhFyPLvlKN0_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "456269",
+       "name": "A.R. Rahman",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/AR_Rahman_002_20210120084455_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/a.r.-rahman-songs/HhFyPLvlKN0_"
+      },
+      {
+       "id": "586086",
+       "name": "P. Unnikrishnan",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/P_Unnikrishnan_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/p.-unnikrishnan-songs/uxOVQWd0,QM_"
+      },
+      {
+       "id": "455314",
+       "name": "Pallavi",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Pallavi_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/pallavi-songs/hG4Ft9weL4A_"
+      },
+      {
+       "id": "457542",
+       "name": "Kavingar Vairamuthu",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Vairamuthu_002_20190802090613_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kavingar-vairamuthu-songs/OWKiV9f3nig_"
+      },
+      {
+       "id": "458209",
+       "name": "Prashanth",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/459/Great-Lover-2000-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/prashanth-songs/Zfq,iznTBwE_"
+      },
+      {
+       "id": "509709",
+       "name": "Prasanth Anand",
+       "role": "starring",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/prasanth-anand-songs/RESHGJwDtZE_"
+      },
+      {
+       "id": "458923",
+       "name": "Aishwarya Rai Bachchan",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Aishwarya_Rai_Bachchan_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/aishwarya-rai-bachchan-songs/487Vde71dZc_"
+      }
+     ]
+    },
+    "release_date": "1998-01-01",
+    "label_url": "/label/new-music-albums/VQeTT0Q2TdY_",
+    "vcode": "010912411276914",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "false",
+    "lyrics_id": ""
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "aO6_71Hb",
+   "title": "Kaadhal Kaditham",
+   "subtitle": "Janaki, Unnimanon, A.R. Rahman - Jodi",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/kaadhal-kaditham/ESddbkMBf1E",
+   "image": "https://c.saavncdn.com/071/Jodi-1999-150x150.jpg",
+   "language": "tamil",
+   "year": "1999",
+   "play_count": "13024205",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "A.R. Rahman",
+    "album_id": "1133745",
+    "album": "Jodi",
+    "label": "New Music",
+    "label_id": "35016",
+    "origin": "playlist",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/jodi/AM8SzYbOmXo_",
+    "duration": "298",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "",
+    "has_lyrics": "true",
+    "lyrics_snippet": "Kaadhal kaditham theettavae megam ellaam kaagitham",
+    "has_trivia": true,
+    "trivia": {
+     "title": "",
+     "text": "Most parts of this song was shot at Niagara Falls. It is believed that Niagara is a derivative of the Iroquoian word, “Onguiaahra”, which was anglicized by missionaries."
+    },
+    "starred": "false",
+    "copyright_text": "© 2019 New Music",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455844",
+       "name": "Janaki",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/S_Janaki_005_20191129094347_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/janaki-songs/h54PSVBwE4M_"
+      },
+      {
+       "id": "662351",
+       "name": "Unnimanon",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/unnimanon-songs/6O5wnKiIyV0_"
+      },
+      {
+       "id": "456269",
+       "name": "A.R. Rahman",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/AR_Rahman_002_20210120084455_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/a.r.-rahman-songs/HhFyPLvlKN0_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "456269",
+       "name": "A.R. Rahman",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/AR_Rahman_002_20210120084455_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/a.r.-rahman-songs/HhFyPLvlKN0_"
+      },
+      {
+       "id": "455844",
+       "name": "Janaki",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/S_Janaki_005_20191129094347_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/janaki-songs/h54PSVBwE4M_"
+      },
+      {
+       "id": "662351",
+       "name": "Unnimanon",
+       "role": "singer",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/unnimanon-songs/6O5wnKiIyV0_"
+      },
+      {
+       "id": "457542",
+       "name": "Kavingar Vairamuthu",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Vairamuthu_002_20190802090613_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kavingar-vairamuthu-songs/OWKiV9f3nig_"
+      },
+      {
+       "id": "792620",
+       "name": "Simran Bagga",
+       "role": "starring",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/simran-bagga-songs/qW4QOfGEC7Q_"
+      },
+      {
+       "id": "509709",
+       "name": "Prasanth Anand",
+       "role": "starring",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/prasanth-anand-songs/RESHGJwDtZE_"
+      }
+     ]
+    },
+    "release_date": "1999-01-01",
+    "label_url": "/label/new-music-albums/VQeTT0Q2TdY_",
+    "vcode": "010912411276919",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "false",
+    "lyrics_id": ""
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "pNfan67c",
+   "title": "Malare",
+   "subtitle": "Vidyasagar, S.P. Balasubrahmanyam, S. Janaki, Vairamuthu - Karna",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/malare/ACYNUBoGAFA",
+   "image": "https://c.saavncdn.com/853/Karna-Original-Motion-Picture-Soundtrack-Tamil-1995-20230620182751-150x150.jpg",
+   "language": "tamil",
+   "year": "2013",
+   "play_count": "12103499",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Vidyasagar",
+    "album_id": "1244031",
+    "album": "Karna",
+    "label": "Magnasound",
+    "label_id": "1543830",
+    "origin": "playlist",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/karna/2O7DsJHUt3s_",
+    "duration": "305",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "(P) 1995 Sony Music Entertainment India Pvt. Ltd.",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455496",
+       "name": "Vidyasagar",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Vidyasagar_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vidyasagar-songs/j,xkKnlFhBQ_"
+      },
+      {
+       "id": "741999",
+       "name": "S.P. Balasubrahmanyam",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/S_P_Balasubrahmanyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/s.p.-balasubrahmanyam-songs/Ix5AC5h7LSg_"
+      },
+      {
+       "id": "455844",
+       "name": "S. Janaki",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/S_Janaki_005_20191129094347_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/s.-janaki-songs/h54PSVBwE4M_"
+      },
+      {
+       "id": "457542",
+       "name": "Vairamuthu",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Vairamuthu_002_20190802090613_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vairamuthu-songs/OWKiV9f3nig_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455496",
+       "name": "Vidyasagar",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Vidyasagar_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vidyasagar-songs/j,xkKnlFhBQ_"
+      },
+      {
+       "id": "455496",
+       "name": "Vidyasagar",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Vidyasagar_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vidyasagar-songs/j,xkKnlFhBQ_"
+      },
+      {
+       "id": "741999",
+       "name": "S.P. Balasubrahmanyam",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/S_P_Balasubrahmanyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/s.p.-balasubrahmanyam-songs/Ix5AC5h7LSg_"
+      },
+      {
+       "id": "455844",
+       "name": "S. Janaki",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/S_Janaki_005_20191129094347_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/s.-janaki-songs/h54PSVBwE4M_"
+      },
+      {
+       "id": "457542",
+       "name": "Vairamuthu",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Vairamuthu_002_20190802090613_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vairamuthu-songs/OWKiV9f3nig_"
+      },
+      {
+       "id": "457542",
+       "name": "Vairamuthu",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Vairamuthu_002_20190802090613_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vairamuthu-songs/OWKiV9f3nig_"
+      },
+      {
+       "id": "540989",
+       "name": "Arjun Sarja",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Arjun_Sarja_002_20240402094140_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arjun-sarja-songs/vJ3htCdQHyE_"
+      },
+      {
+       "id": "4328877",
+       "name": "Arjun",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/309/Tingo-English-2019-20190907032346-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arjun-songs/QPoHRfOnxYw_"
+      },
+      {
+       "id": "775027",
+       "name": "Ranjitha",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/988/Karma-Malayalam-2012-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/ranjitha-songs/OmtNZb4e7CY_"
+      },
+      {
+       "id": "480676",
+       "name": "Vineetha",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/827/Thaveethin-Sangeethangal-Vol-8-2013-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/vineetha-songs/O3rJJDtKtJU_"
+      }
+     ]
+    },
+    "release_date": "1995-02-20",
+    "label_url": "/label/magnasound-albums/8LI-WIqulsA_",
+    "vcode": "010910140015813",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  }
+ ],
+ "more_info": {
+  "uid": "phulki_user",
+  "contents": "bOgiP1I8,xpn-tfx1,1YccdnS2,5SiypbbH,QfCdj7zC,v_mMtNrY,yUZ3NR9R,_bnXsPlp,ICPthMKw,aO6_71Hb,pNfan67c,XhYXL_K-,o1j7z_3w,9QhxCpM5,yD2M78uW,_AofVzSy,Kbt1gSWO,_c0nTGd4,_gWTDee4,jUr6yI7F,Gj2KOsf3,UzUpzoOT,vKnElXWr,jn1TqLWm,3H-N-GnI,Aj0y7nkf,LJMWRyOG,F1HLduHT,p9Jbg9iy,3LbrtIWH,0Te70deH,WwGahPR-,i4MZ6GDy,R1WZRcuC,y1hoPaje,qdJEhETW,ZNW-oxfX,b-VL88RP,em2Sd635,RmZaXsYr,xfhIbwWa,q6DlL6UD,W_X8tkkT,jkBxAPVG,GQLtwQ1_,kjloyEJX,EYDiNeBZ,FH_atNmF,-HXZPppy,8lMqGRLy,UuVlE2Dm,3hK8EHfx,N3fvTcnY,XwVrEHnd,TD4ohdrR,-Q6uY8yz,t-si_N82,2ZqrGSVI,TYFCt1Md,TRGnxkvL,_uS-IA1S,mTVDabef,sgjVtGfo,VB5urBcn,5lN-h2kw,agHk3FEb,2ImUpHK9,vjeF2gT5,6slvRldM,cmCRvlt3,6olxM6Ou,tOG-Myhf,qzkSV2TY,pNi_25G5,9WIWiE6B,eYfYxURy,0jQ-tMh0,eeSgUVPZ,cinw9QSc,AxEgk9Tj,3I8tNedq,NDtSzAKq,G8XyM4BY,jnezQf7z,Sch-wJ3m,Vrg3VbdM,OsXFujal,koyIFpc8,2mZDBvlf,FMe45Eab,q9dlPeXM,U0ymd2a8,uqNk78c-,WkR3ASGy,V8W3Zh76,Pt4QayxJ,Idf0ij0k,_moNZQrr,Xno0_tw1,rST2cfXg",
+  "is_dolby_content": false,
+  "subtype": [],
+  "last_updated": "1796229002",
+  "username": "phulki_user",
+  "firstname": "JioSaavn",
+  "lastname": "",
+  "is_followed": "",
+  "isFY": false,
+  "follower_count": "15634",
+  "fan_count": "15,631",
+  "playlist_type": "chart",
+  "share": "1",
+  "sub_types": [],
+  "images": [],
+  "H2": null,
+  "subheading": null,
+  "user_image": "",
+  "initials": "SE",
+  "custom_username": "saavneditor_jn7r2ay",
+  "video_count": "0",
+  "artists": [
+   {
+    "id": "455496",
+    "name": "Vidyasagar",
+    "role": "music",
+    "image": "https://c.saavncdn.com/artists/Vidyasagar_150x150.jpg",
+    "type": "artist",
+    "perma_url": "https://www.jiosaavn.com/artist/vidyasagar-songs/j,xkKnlFhBQ_"
+   },
+   {
+    "id": "457525",
+    "name": "Pushpavanam Kuppusamy",
+    "role": "singer",
+    "image": "https://c.saavncdn.com/artists/Pushpavanam_Kuppusamy_000_20240918091416_150x150.jpg",
+    "type": "artist",
+    "perma_url": "https://www.jiosaavn.com/artist/pushpavanam-kuppusamy-songs/vCC1TSFbcdI_"
+   },
+   {
+    "id": "4280343",
+    "name": "Pushpavanam Kuppusamy",
+    "role": "singer",
+    "image": "",
+    "type": "artist",
+    "perma_url": "https://www.jiosaavn.com/artist/pushpavanam-kuppusamy-songs/uLB6fQdYK8Y_"
+   },
+   {
+    "id": "455558",
+    "name": "Swarnalatha",
+    "role": "singer",
+    "image": "https://c.saavncdn.com/artists/Swarnalatha_20200529105631_150x150.jpg",
+    "type": "artist",
+    "perma_url": "https://www.jiosaavn.com/artist/swarnalatha-songs/ensjdSpXKAQ_"
+   },
+   {
+    "id": "",
+    "name": "Swarnalatha",
+    "role": "singer",
+    "image": "",
+    "type": "artist",
+    "perma_url": "https://www.jiosaavn.com/artist/swarnalatha-songs/"
+   },
+   {
+    "id": "455269",
+    "name": "Raju Sundaram",
+    "role": "starring",
+    "image": "",
+    "type": "artist",
+    "perma_url": "https://www.jiosaavn.com/artist/raju-sundaram-songs/siEDvkDrfys_"
+   },
+   {
+    "id": "792620",
+    "name": "Simran Bagga",
+    "role": "starring",
+    "image": "",
+    "type": "artist",
+    "perma_url": "https://www.jiosaavn.com/artist/simran-bagga-songs/qW4QOfGEC7Q_"
+   },
+   {
+    "id": "455496",
+    "name": "Vidyasagar",
+    "role": "singer",
+    "image": "https://c.saavncdn.com/artists/Vidyasagar_150x150.jpg",
+    "type": "artist",
+    "perma_url": "https://www.jiosaavn.com/artist/vidyasagar-songs/j,xkKnlFhBQ_"
+   },
+   {
+    "id": "672354",
+    "name": "Krishna Chandar",
+    "role": "singer",
+    "image": "https://c.saavncdn.com/152/Pasumpon-2013-150x150.jpg",
+    "type": "artist",
+    "perma_url": "https://www.jiosaavn.com/artist/krishna-chandar-songs/arG6vENAOsI_"
+   },
+   {
+    "id": "460005",
+    "name": "Sujatha Mohan",
+    "role": "singer",
+    "image": "https://c.saavncdn.com/artists/Sujatha_Mohan_150x150.jpg",
+    "type": "artist",
+    "perma_url": "https://www.jiosaavn.com/artist/sujatha-mohan-songs/9p,0,lEagfQ_"
+   },
+   {
+    "id": "457542",
+    "name": "Vairamuthu",
+    "role": "singer",
+    "image": "https://c.saavncdn.com/artists/Vairamuthu_002_20190802090613_150x150.jpg",
+    "type": "artist",
+    "perma_url": "https://www.jiosaavn.com/artist/vairamuthu-songs/OWKiV9f3nig_"
+   },
+   {
+    "id": "457542",
+    "name": "Vairamuthu",
+    "role": "lyricist",
+    "image": "https://c.saavncdn.com/artists/Vairamuthu_002_20190802090613_150x150.jpg",
+    "type": "artist",
+    "perma_url": "https://www.jiosaavn.com/artist/vairamuthu-songs/OWKiV9f3nig_"
+   },
+   {
+    "id": "732607",
+    "name": "Radikaa Sarathkumar",
+    "role": "starring",
+    "image": "https://c.saavncdn.com/artists/Radikaa_Sarathkumar_002_20190906100555_150x150.jpg",
+    "type": "artist",
+    "perma_url": "https://www.jiosaavn.com/artist/radikaa-sarathkumar-songs/Fy-cbM-I794_"
+   },
+   {
+    "id": "456170",
+    "name": "Prabhu",
+    "role": "starring",
+    "image": "https://c.saavncdn.com/artists/Prabhu_150x150.jpg",
+    "type": "artist",
+    "perma_url": "https://www.jiosaavn.com/artist/prabhu-songs/dWWZFe0oOIQ_"
+   }
+  ],
+  "subtitle_desc": [
+   "4h 20m",
+   "50 Songs",
+   "15,631 Fans"
+  ]
+ },
+ "modules": {
+  "list": {
+   "source": "list",
+   "position": 1,
+   "score": "",
+   "bucket": "",
+   "scroll_type": "Cells_Standard",
+   "title": "",
+   "subtitle": "",
+   "highlight": "",
+   "simpleHeader": false,
+   "noHeader": true,
+   "view_more": [],
+   "is_JT_module": false,
+   "button_tooltip_info": ""
+  },
+  "relatedPlaylist": {
+   "source": "reco.getPlaylistReco",
+   "position": 2,
+   "score": "",
+   "bucket": "",
+   "scroll_type": "SS_Basic",
+   "title": "Related Playlist",
+   "subtitle": "",
+   "highlight": "",
+   "simpleHeader": false,
+   "noHeader": false,
+   "source_api": true,
+   "source_params": {
+    "listid": "1170578779"
+   },
+   "view_more": [],
+   "is_JT_module": false,
+   "button_tooltip_info": ""
+  },
+  "currentlyTrendingPlaylists": {
+   "source": "content.getTrending",
+   "position": 3,
+   "score": "",
+   "bucket": "",
+   "scroll_type": "SS_Basic",
+   "title": "Currently Trending Playlists",
+   "subtitle": "",
+   "highlight": "",
+   "simpleHeader": false,
+   "noHeader": false,
+   "source_api": true,
+   "source_params": {
+    "entity_type": "playlist",
+    "entity_language": "tamil"
+   },
+   "view_more": [],
+   "is_JT_module": false,
+   "button_tooltip_info": ""
+  },
+  "artists": {
+   "source": "artists",
+   "position": 4,
+   "score": "",
+   "bucket": "",
+   "scroll_type": "SS_Basic",
+   "title": "Artists",
+   "subtitle": "",
+   "highlight": "",
+   "simpleHeader": false,
+   "noHeader": false,
+   "view_more": [],
+   "is_JT_module": false,
+   "button_tooltip_info": ""
+  }
+ },
+ "button_tooltip_info": [],
+ "pro_hva_campaigns": []
+}

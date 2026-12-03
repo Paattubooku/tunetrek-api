@@ -1,0 +1,639 @@
+{
+ "total": 3066,
+ "start": 1,
+ "results": [
+  {
+   "id": "qbQ0IFxj",
+   "title": "Yeshanagula (From &quot;The Paradise&quot;) (Telugu)",
+   "subtitle": "Anirudh Ravichander, Singer Prabha, Jangi Reddy, Kasarla Shyam - Yeshanagula (From &quot;The Paradise&quot;) (Telugu)",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/yeshanagula-from-the-paradise-telugu/AQo6AT12T1k",
+   "image": "https://c.saavncdn.com/218/Yeshanagula-From-The-Paradise-Telugu-Telugu-2026-20260829173806-150x150.jpg",
+   "language": "telugu",
+   "year": "2026",
+   "play_count": "9443852",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Anirudh Ravichander",
+    "album_id": "79812242",
+    "album": "Yeshanagula (From &quot;The Paradise&quot;) (Telugu)",
+    "label": "SaReGaMA India Ltd",
+    "label_id": null,
+    "origin": "search",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/yeshanagula-from-the-paradise-telugu/6gRIbixG22E_",
+    "duration": "188",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "false",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "℗ 2026 Saregama India Ltd",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "13682200",
+       "name": "Singer Prabha",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Singer_Prabha_001_20260226134731_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/singer-prabha-songs/dQvwqqLgps0_"
+      },
+      {
+       "id": "461383",
+       "name": "Jangi Reddy",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Jangi_Reddy_000_20260909062552_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/jangi-reddy-songs/bv5b23QpYGk_"
+      },
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Kasarla_Shyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Kasarla_Shyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      }
+     ]
+    },
+    "release_date": null,
+    "label_url": "/label/saregama-india-ltd-albums/",
+    "vcode": "010910083817085",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "gQsrqA4C",
+   "title": "Yeshanagula",
+   "subtitle": "Anirudh Ravichander, Singer Prabha, Jangi Reddy, Kasarla Shyam ft. Priyanshi Srivastava - The Paradise (Telugu)",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/yeshanagula/FzkYQwVxA3A",
+   "image": "https://c.saavncdn.com/377/The-Paradise-Telugu-Telugu-2026-20261009114029-150x150.jpg",
+   "language": "telugu",
+   "year": "2026",
+   "play_count": "9443852",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Anirudh Ravichander",
+    "album_id": "80989012",
+    "album": "The Paradise (Telugu)",
+    "label": "SaReGaMA India Ltd",
+    "label_id": null,
+    "origin": "search",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/the-paradise-telugu/5PJ9brP1P2k_",
+    "duration": "188",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "false",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "℗ 2026 Saregama India Ltd",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "13682200",
+       "name": "Singer Prabha",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Singer_Prabha_001_20260226134731_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/singer-prabha-songs/dQvwqqLgps0_"
+      },
+      {
+       "id": "461383",
+       "name": "Jangi Reddy",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Jangi_Reddy_000_20260909062552_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/jangi-reddy-songs/bv5b23QpYGk_"
+      },
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Kasarla_Shyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      }
+     ],
+     "featured_artists": [
+      {
+       "id": "5806803",
+       "name": "Priyanshi Srivastava",
+       "role": "featured_artists",
+       "image": "https://c.saavncdn.com/001/No-Smoking-Papa-Marathi-2019-20181218202849-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/priyanshi-srivastava-songs/XvqP9HBUPcs_"
+      }
+     ],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "456323",
+       "name": "Pritam",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/artists/Pritam_Chakraborty-20170711073326_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/pritam-songs/OaFg9HPZgq8_"
+      },
+      {
+       "id": "748794",
+       "name": "Akhtar Chanal Zahri",
+       "role": "singer",
+       "image": "https://c.saavncdn.com/951/Phantom-Hindi-2015-150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/akhtar-chanal-zahri-songs/W7m7eT7F8x0_"
+      },
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Kasarla_Shyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      },
+      {
+       "id": "455079",
+       "name": "Saif Ali Khan",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Saif_Ali_Khan_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/saif-ali-khan-songs/2ZH0mIXzCnI_"
+      },
+      {
+       "id": "459631",
+       "name": "Katrina Kaif",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Katrina_Kaif_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/katrina-kaif-songs/GzitOgpaAM0_"
+      },
+      {
+       "id": "909891",
+       "name": "Mohammed Zeeshan Ayyub",
+       "role": "starring",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/mohammed-zeeshan-ayyub-songs/kEx1gFRfAfM_"
+      }
+     ]
+    },
+    "release_date": null,
+    "label_url": "/label/saregama-india-ltd-albums/",
+    "vcode": "010910083817085",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "i-4OQoee",
+   "title": "Aaya Sher (From &quot;The Paradise&quot;) (Telugu)",
+   "subtitle": "Kasarla Shyam, Anirudh Ravichander, Jangi Reddy, Arjun Chandy - Aaya Sher (From &quot;The Paradise&quot;) (Telugu)",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/aaya-sher-from-the-paradise-telugu/GUVffiVfUlY",
+   "image": "https://c.saavncdn.com/227/Aaya-Sher-From-The-Paradise-Telugu-Telugu-2026-20260224113206-150x150.jpg",
+   "language": "telugu",
+   "year": "2026",
+   "play_count": "26626342",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Anirudh Ravichander, Jangi Reddy, Arjun Chandy, Kasarla Shyam",
+    "album_id": "72749104",
+    "album": "Aaya Sher (From &quot;The Paradise&quot;) (Telugu)",
+    "label": "SaReGaMA India Ltd",
+    "label_id": null,
+    "origin": "search",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/aaya-sher-from-the-paradise-telugu/AswTceNwZNc_",
+    "duration": "286",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "false",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "℗ 2026 Saregama India Ltd",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Kasarla_Shyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      },
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "461383",
+       "name": "Jangi Reddy",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Jangi_Reddy_000_20260909062552_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/jangi-reddy-songs/bv5b23QpYGk_"
+      },
+      {
+       "id": "1198258",
+       "name": "Arjun Chandy",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Arjun_Chandy_20190124093119_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arjun-chandy-songs/vXi753wmols_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "461383",
+       "name": "Jangi Reddy",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Jangi_Reddy_000_20260909062552_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/jangi-reddy-songs/bv5b23QpYGk_"
+      },
+      {
+       "id": "1198258",
+       "name": "Arjun Chandy",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Arjun_Chandy_20190124093119_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arjun-chandy-songs/vXi753wmols_"
+      },
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Kasarla_Shyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      },
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Kasarla_Shyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      },
+      {
+       "id": "712829",
+       "name": "Sonali Kulkarni",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Sonali_Kulkarni_000_20230809120338_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sonali-kulkarni-songs/dYpalic7x5g_"
+      },
+      {
+       "id": "4063993",
+       "name": "Raghav Juyal",
+       "role": "starring",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/raghav-juyal-songs/fEvm,-UUEOo_"
+      },
+      {
+       "id": "469498",
+       "name": "Nani",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Nani_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/nani-songs/,lgVuTAMD7w_"
+      }
+     ]
+    },
+    "release_date": null,
+    "label_url": "/label/saregama-india-ltd-albums/",
+    "vcode": "010912023557995",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "false"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "5542zCtW",
+   "title": "Aaya Sher",
+   "subtitle": "Anirudh Ravichander, Jangi Reddy, Arjun Chandy, Kasarla Shyam - The Paradise (Telugu)",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/aaya-sher/RV1fAw5zQ2Q",
+   "image": "https://c.saavncdn.com/377/The-Paradise-Telugu-Telugu-2026-20261009114029-150x150.jpg",
+   "language": "telugu",
+   "year": "2026",
+   "play_count": "26625962",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Anirudh Ravichander",
+    "album_id": "80989012",
+    "album": "The Paradise (Telugu)",
+    "label": "SaReGaMA India Ltd",
+    "label_id": null,
+    "origin": "search",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/the-paradise-telugu/5PJ9brP1P2k_",
+    "duration": "286",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "false",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "℗ 2026 Saregama India Ltd",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "461383",
+       "name": "Jangi Reddy",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Jangi_Reddy_000_20260909062552_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/jangi-reddy-songs/bv5b23QpYGk_"
+      },
+      {
+       "id": "1198258",
+       "name": "Arjun Chandy",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Arjun_Chandy_20190124093119_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/arjun-chandy-songs/vXi753wmols_"
+      },
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Kasarla_Shyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "music",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "461384",
+       "name": "Kasarla Shyam",
+       "role": "lyricist",
+       "image": "https://c.saavncdn.com/artists/Kasarla_Shyam_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/kasarla-shyam-songs/dIxcOC8Nyek_"
+      },
+      {
+       "id": "712829",
+       "name": "Sonali Kulkarni",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Sonali_Kulkarni_000_20230809120338_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/sonali-kulkarni-songs/dYpalic7x5g_"
+      },
+      {
+       "id": "4063993",
+       "name": "Raghav Juyal",
+       "role": "starring",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/raghav-juyal-songs/fEvm,-UUEOo_"
+      },
+      {
+       "id": "469498",
+       "name": "Nani",
+       "role": "starring",
+       "image": "https://c.saavncdn.com/artists/Nani_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/nani-songs/,lgVuTAMD7w_"
+      }
+     ]
+    },
+    "release_date": null,
+    "label_url": "/label/saregama-india-ltd-albums/",
+    "vcode": "010912023557995",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  },
+  {
+   "id": "_C23SgA9",
+   "title": "Putaapu Gang",
+   "subtitle": "Anirudh Ravichander, Thamizh Aadhavan - Jailer 2",
+   "header_desc": "",
+   "type": "song",
+   "perma_url": "https://www.jiosaavn.com/song/putaapu-gang/LytZAidXdgo",
+   "image": "https://c.saavncdn.com/823/Jailer-2-Tamil-2026-20261114125806-150x150.jpg",
+   "language": "tamil",
+   "year": "2026",
+   "play_count": "2188392",
+   "explicit_content": "0",
+   "list_count": "0",
+   "list_type": "",
+   "list": "",
+   "more_info": {
+    "music": "Anirudh Ravichander",
+    "album_id": "81308476",
+    "album": "Jailer 2",
+    "label": "Sun Pictures",
+    "label_id": null,
+    "origin": "search",
+    "is_dolby_content": false,
+    "320kbps": "true",
+    "encrypted_media_url": "REDACTED",
+    "encrypted_cache_url": "",
+    "encrypted_drm_cache_url": "",
+    "encrypted_drm_media_url": "REDACTED",
+    "album_url": "https://www.jiosaavn.com/album/jailer-2/zg-RfbPQuWM_",
+    "duration": "160",
+    "rights": {
+     "code": "1",
+     "cacheable": "true",
+     "delete_cached_object": "false",
+     "reason": "Pro Only"
+    },
+    "cache_state": "false",
+    "has_lyrics": "false",
+    "lyrics_snippet": "",
+    "has_trivia": "false",
+    "trivia": [],
+    "starred": "false",
+    "copyright_text": "(P) 2026 Sun Pictures",
+    "artistMap": {
+     "primary_artists": [
+      {
+       "id": "455663",
+       "name": "Anirudh Ravichander",
+       "role": "primary_artists",
+       "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_150x150.jpg",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_"
+      },
+      {
+       "id": "22335452",
+       "name": "Thamizh Aadhavan",
+       "role": "primary_artists",
+       "image": "",
+       "type": "artist",
+       "perma_url": "https://www.jiosaavn.com/artist/thamizh-aadhavan-songs/vMrYUp-v91E_"
+      }
+     ],
+     "featured_artists": [],
+     "artists": []
+    },
+    "release_date": null,
+    "label_url": "/label/sun-pictures-albums/",
+    "vcode": "010912583839297",
+    "vlink": "REDACTED",
+    "triller_available": false,
+    "request_jiotune_flag": false,
+    "webp": "true"
+   },
+   "button_tooltip_info": [],
+   "pro_hva_campaigns": []
+  }
+ ]
+}

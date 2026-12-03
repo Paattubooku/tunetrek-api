@@ -1,0 +1,71 @@
+{
+ "total": 718,
+ "start": 1,
+ "results": [
+  {
+   "name": "Anirudh Ravichander",
+   "id": "455663",
+   "ctr": 10211,
+   "entity": 1,
+   "image": "https://c.saavncdn.com/artists/Anirudh_Ravichander_003_20260121134149_50x50.jpg",
+   "role": "Artist",
+   "perma_url": "https://www.jiosaavn.com/artist/anirudh-ravichander-songs/lBzQd8c-xCY_",
+   "type": "artist",
+   "mini_obj": true,
+   "isRadioPresent": true,
+   "is_followed": false
+  },
+  {
+   "name": "Anirudh",
+   "id": "4134144",
+   "ctr": 0,
+   "entity": 0,
+   "image": "https://www.jiosaavn.com/_i/3.0/artist-default-film.png",
+   "role": "Artist",
+   "perma_url": "https://www.jiosaavn.com/artist/anirudh-songs/m45auVHb8DY_",
+   "type": "artist",
+   "mini_obj": true,
+   "isRadioPresent": false,
+   "is_followed": false
+  },
+  {
+   "name": "Anuradha Paudwal",
+   "id": "455126",
+   "ctr": 958,
+   "entity": 1,
+   "image": "https://c.saavncdn.com/artists/Anuradha_Paudwal_004_20240923125158_50x50.jpg",
+   "role": "Artist",
+   "perma_url": "https://www.jiosaavn.com/artist/anuradha-paudwal-songs/YZ7gtV2fa,E_",
+   "type": "artist",
+   "mini_obj": true,
+   "isRadioPresent": true,
+   "is_followed": false
+  },
+  {
+   "name": "Anuradha Sriram",
+   "id": "455221",
+   "ctr": 84,
+   "entity": 1,
+   "image": "https://c.saavncdn.com/artists/Anuradha_Sriram_50x50.jpg",
+   "role": "Artist",
+   "perma_url": "https://www.jiosaavn.com/artist/anuradha-sriram-songs/6xkXYbhksdo_",
+   "type": "artist",
+   "mini_obj": true,
+   "isRadioPresent": true,
+   "is_followed": false
+  },
+  {
+   "name": "Anuradha Bhat",
+   "id": "487228",
+   "ctr": 31,
+   "entity": 1,
+   "image": "https://c.saavncdn.com/artists/Anuradha_Bhat_002_20190726074334_50x50.jpg",
+   "role": "Artist",
+   "perma_url": "https://www.jiosaavn.com/artist/anuradha-bhat-songs/,3sz0H96lNc_",
+   "type": "artist",
+   "mini_obj": true,
+   "isRadioPresent": true,
+   "is_followed": false
+  }
+ ]
+}

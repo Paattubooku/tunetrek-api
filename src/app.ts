@@ -1,0 +1,42 @@
+import { OpenAPIHono } from "@hono/zod-openapi";
+import { Scalar } from "@scalar/hono-api-reference";
+import { compress } from "hono/compress";
+import { etag } from "hono/etag";
+import { cors, rateLimit, requestId } from "./middleware/core.js";
+import { onError, onNotFound, problem } from "./middleware/errors.js";
+import { catalogRoutes } from "./routes/catalog.js";
+import { homeRoutes } from "./routes/home.js";
+import { radioRoutes } from "./routes/radio.js";
+import { searchRoutes } from "./routes/search.js";
+import type { AppEnv } from "./routes/util.js";
+
+export function createApp() {
+  const app = new OpenAPIHono<AppEnv>({
+    defaultHook: (result, c) => {
+      if (!result.success)
+        return problem(c, 400, "Bad Request", result.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`).join("; "));
+    },
+  });
+  app.use("*", requestId);
+  app.use("*", cors);
+  app.use("*", compress());
+  app.use("/v1/*", etag());
+  app.use("/v1/*", rateLimit);
+  app.get("/health", (c) => c.json({ ok: true, version: "2.0.0", region: process.env.VERCEL_REGION ?? "local" }));
+  app.route("/", homeRoutes);
+  app.route("/", searchRoutes);
+  app.route("/", catalogRoutes);
+  app.route("/", radioRoutes);
+  app.doc("/openapi.json", {
+    openapi: "3.0.3",
+    info: {
+      title: "TuneTrek API",
+      version: "2.0.0",
+      description: "Normalised JioSaavn catalog with city-personalised home. Metadata only: no audio, no lyrics.",
+    },
+  });
+  app.get("/docs", Scalar({ url: "/openapi.json" }));
+  app.onError(onError);
+  app.notFound(onNotFound);
+  return app;
+}
