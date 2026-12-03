@@ -125,6 +125,13 @@ async function directoryFor(lang: string): Promise<Station[]> {
 export async function stationDirectory(langs: string[]): Promise<StationShelf[]> {
   const list = parseLangs(langs.join(",")).slice(0, 5);
   const use = list.length ? list : ["hindi"];
-  const byLang = await Promise.all(use.map((l) => directoryFor(l).catch(() => [] as Station[])));
+  // Categories are worked out on every read, so a cached directory never keeps an outdated one.
+  const byLang = await Promise.all(
+    use.map((l) =>
+      directoryFor(l)
+        .then((list) => list.map((st) => ({ ...st, category: categorize(st.name, st.kind) })))
+        .catch(() => [] as Station[]),
+    ),
+  );
   return shelves(byLang);
 }
