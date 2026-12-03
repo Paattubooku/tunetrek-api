@@ -74,7 +74,13 @@ describe("station directory", () => {
     const st = normalizeStations(fx("radio-directory"), "tamil");
     expect(st.map((s) => s.name)).not.toContain("Chill Karo");
     const kaadhal = st.find((s) => s.name === "K for Kaadhal");
-    expect(kaadhal).toMatchObject({ kind: "featured", lang: "tamil", color: "#b91d28", category: "moods", id: "featured:tamil:K for Kaadhal" });
+    expect(kaadhal).toMatchObject({
+      kind: "featured",
+      lang: "tamil",
+      color: "#b91d28",
+      category: "moods",
+      id: "featured:tamil:K for Kaadhal",
+    });
     expect(kaadhal?.image.large).toContain("500x500");
     const sid = st.find((s) => s.kind === "artist");
     expect(sid).toMatchObject({ name: "Sid Sriram", category: "artists" });

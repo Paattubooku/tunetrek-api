@@ -168,7 +168,11 @@ describe("radio routes", () => {
     ["POST", "/v1/me/radio/next"],
   ] as const) {
     it(`${method} ${path} requires a bearer token`, async () => {
-      const res = await app.request(path, { method, headers: { "content-type": "application/json" }, body: method === "POST" ? "{}" : undefined });
+      const res = await app.request(path, {
+        method,
+        headers: { "content-type": "application/json" },
+        body: method === "POST" ? "{}" : undefined,
+      });
       expect(res.status).toBe(401);
     });
   }
