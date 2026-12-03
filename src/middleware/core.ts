@@ -1,5 +1,6 @@
 import type { MiddlewareHandler } from "hono";
 import { env } from "../env.js";
+import { saavnTiming } from "../timing.js";
 import { problem } from "./errors.js";
 
 export type AppVars = { requestId: string; timing: { saavnMs: number; cache: string } };
@@ -9,11 +10,23 @@ export const requestId: MiddlewareHandler = async (c, next) => {
   c.set("requestId", id);
   c.set("timing", { saavnMs: 0, cache: "miss" });
   const t0 = Date.now();
-  await next();
+  const store = { ms: 0, calls: 0 };
+  await saavnTiming.run(store, next);
   const t = c.get("timing") as AppVars["timing"];
+  t.saavnMs = store.ms;
   c.res.headers.set("x-request-id", id);
   c.res.headers.set("server-timing", `total;dur=${Date.now() - t0}, saavn;dur=${t.saavnMs}, cache;desc=${t.cache}`);
-  console.log(JSON.stringify({ requestId: id, route: c.req.routePath, status: c.res.status, durMs: Date.now() - t0, cache: t.cache }));
+  console.log(
+    JSON.stringify({
+      requestId: id,
+      route: c.req.routePath,
+      status: c.res.status,
+      durMs: Date.now() - t0,
+      cache: t.cache,
+      saavnCalls: store.calls,
+      saavnDurMs: store.ms,
+    }),
+  );
 };
 
 function allowed(origin: string): boolean {

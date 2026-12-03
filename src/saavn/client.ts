@@ -1,4 +1,5 @@
 import pLimit from "p-limit";
+import { addSaavnTime } from "../timing.js";
 import { ALLOWED_CALLS } from "./endpoints.js";
 
 const BASE = "https://www.jiosaavn.com/api.php";
@@ -125,6 +126,7 @@ export async function saavnFetch<T = unknown>(
       try {
         const r = await once(url, opts.cookie, opts.timeoutMs ?? 5000);
         failures = 0;
+        addSaavnTime(Date.now() - t0);
         return { data: r.data as T, setCookie: r.setCookie, ms: Date.now() - t0 };
       } catch (e) {
         if (attempt >= retries || !(e instanceof SaavnError && e.retryable)) {
