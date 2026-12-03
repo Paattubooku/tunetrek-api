@@ -16,8 +16,8 @@ with home feeds personalised by city. Full spec: docs/PRD.md. Read it before cha
 - __call values come only from src/saavn/endpoints.ts (allowlist). No generic proxy route.
 - Public catalog responses NEVER carry media/stream fields: strip encrypted_media_url,
   media_preview_url, vlink, rights and any *_media_* field in normalisers. No song.generateAuthToken.
-  No lyrics. The ONE exception is the signed-in `GET /v1/me/stream` (owner decision,
-  docs/decisions/0006-playback.md): keep it private, auth-only, saavncdn-only, no downloads/proxying.
+  No lyrics. The ONE exception is `GET /v1/stream` (owner decision,
+  docs/decisions/0006-playback.md): saavncdn URLs only, no audio proxying.
 - geo cookie IP = the server's egress IP as JioSaavn sees it (src/saavn/egress.ts). Never the
   client IP, never dots→colons.
 - Never return client or egress IPs in responses or logs at info level.

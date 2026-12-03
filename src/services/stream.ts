@@ -4,9 +4,9 @@ import { saavnFetch } from "../saavn/client.js";
 import { CALLS } from "../saavn/endpoints.js";
 
 /**
- * Personal-use playback (owner decision, docs/decisions/0006-playback.md): turns JioSaavn's
- * `encrypted_media_url` into CDN stream URLs. Only served on the signed-in `/v1/me/stream` route,
- * never in public catalog responses; the encrypted field itself never leaves the server.
+ * Playback (owner decision, docs/decisions/0006-playback.md): turns JioSaavn's
+ * `encrypted_media_url` into CDN stream URLs. Only served by `/v1/stream`; catalog responses never
+ * carry media fields, and the encrypted field itself never leaves the server.
  *
  * Speed: every catalog fetch that already has the raw song (song/album/playlist/radio/artist)
  * remembers its stream here, so pressing play is usually a pure memory hit; misses are batched

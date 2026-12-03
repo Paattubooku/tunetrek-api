@@ -61,3 +61,15 @@ describe("GET /v1/{albums,playlists,songs}/{id}/related", () => {
     expect((await get("/v1/albums/..%2F..%2Fetc/related")).status).toBe(400);
   });
 });
+
+describe("GET /v1/stream", () => {
+  it("is public, validates ids, and catalog routes still carry no media fields", async () => {
+    expect((await get("/v1/stream?ids=a/b")).status).toBe(400);
+    const res = await get("/v1/stream?ids=qbQ0IFxj");
+    expect(res.status).toBe(200);
+    const body = (await res.json()) as { streams: unknown[]; missing: string[] };
+    expect(Array.isArray(body.streams)).toBe(true);
+    const song = await (await get("/v1/songs/qbQ0IFxj")).text();
+    expect(song).not.toMatch(/encrypted_media_url|"urls"/);
+  });
+});

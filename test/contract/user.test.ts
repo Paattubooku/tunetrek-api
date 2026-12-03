@@ -16,7 +16,6 @@ describe("user routes (no live DB)", () => {
     ["POST", "/v1/me/playlists"],
     ["GET", "/v1/me/preferences"],
     ["GET", "/v1/me/profile"],
-    ["GET", "/v1/me/stream?ids=abc"],
   ];
   for (const [method, path] of protectedRoutes) {
     it(`${method} ${path} requires a bearer token`, async () => {

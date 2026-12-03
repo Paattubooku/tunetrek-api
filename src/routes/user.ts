@@ -2,7 +2,6 @@ import { OpenAPIHono, z } from "@hono/zod-openapi";
 import { env } from "../env.js";
 import { allowed as originAllowed } from "../middleware/core.js";
 import { HttpError } from "../services/errors.js";
-import { getStreams } from "../services/stream.js";
 import { requireUser, type UserVars } from "../user/auth.js";
 import { stripMedia, userClient } from "../user/supabase.js";
 import { type AppEnv, jsonRoute } from "./util.js";
@@ -651,32 +650,5 @@ userRoutes.openapi(
       "preferences",
     );
     return c.json({ ok: true as const }, 200);
-  },
-);
-
-// ---------- personal playback (signed-in only; owner decision, docs/decisions/0006-playback.md) ----------
-const StreamUrls = z.object({ "96": z.string().optional(), "160": z.string().optional(), "320": z.string().optional() });
-const StreamItem = z.object({ id: z.string(), urls: StreamUrls, durationSec: z.number().nullable() });
-
-userRoutes.openapi(
-  jsonRoute({
-    method: "get",
-    path: "/v1/me/stream",
-    tags: ["Me"],
-    summary: "Stream URLs for up to 20 songs (batch the queue so the next track starts instantly)",
-    request: { query: z.object({ ids: z.string().regex(/^[A-Za-z0-9_-]{1,64}(,[A-Za-z0-9_-]{1,64}){0,19}$/) }) },
-    schema: z.object({ streams: z.array(StreamItem), missing: z.array(z.string()) }),
-  }),
-  async (c) => {
-    const allow = env()
-      .STREAM_ALLOWED_USER_IDS?.split(",")
-      .map((s) => s.trim())
-      .filter(Boolean);
-    if (allow?.length && !allow.includes(c.get("userId")))
-      throw new HttpError(403, "Playback is not enabled for this account", "Forbidden");
-    const r = await getStreams(c.req.valid("query").ids.split(","));
-    // Private: the browser may reuse it for an hour; CDNs must not store it.
-    c.header("cache-control", "private, max-age=3600");
-    return c.json(r, 200);
   },
 );

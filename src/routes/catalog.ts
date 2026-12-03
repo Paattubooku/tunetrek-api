@@ -13,6 +13,7 @@ import {
 } from "../services/catalog.js";
 import { HttpError } from "../services/errors.js";
 import { albumRelated, playlistRelated, songRelated } from "../services/related.js";
+import { getStreams } from "../services/stream.js";
 import { type AppEnv, GeoQuery, geoFor, IdSchema, jsonRoute, PageQuery, send } from "./util.js";
 
 export const catalogRoutes = new OpenAPIHono<AppEnv>();
@@ -200,5 +201,29 @@ catalogRoutes.openapi(
   async (c) => {
     const r = await songRelated(c.req.valid("param").id);
     return send(c, { ...r, value: { sections: r.value } }, 6 * 3600);
+  },
+);
+
+// ---- playback: stream URLs (owner decision, docs/decisions/0006-playback.md) ----
+const StreamUrls = z.object({ "96": z.string().optional(), "160": z.string().optional(), "320": z.string().optional() });
+const StreamItem = z.object({ id: z.string(), urls: StreamUrls, durationSec: z.number().nullable() });
+
+catalogRoutes.openapi(
+  jsonRoute({
+    method: "get",
+    path: "/v1/stream",
+    tags: ["Songs"],
+    summary: "Stream URLs for up to 20 songs (batch the queue so the next track starts instantly)",
+    request: { query: z.object({ ids: z.string().regex(/^[A-Za-z0-9_-]{1,64}(,[A-Za-z0-9_-]{1,64}){0,19}$/) }) },
+    schema: z.object({ streams: z.array(StreamItem), missing: z.array(z.string()) }),
+  }),
+  async (c) => {
+    const r = await getStreams(c.req.valid("query").ids.split(","));
+    // Stream URLs are stable: let the CDN share them for an hour (only when every id resolved).
+    c.header(
+      "cache-control",
+      r.missing.length ? "public, max-age=60" : "public, s-maxage=3600, stale-while-revalidate=86400, stale-if-error=86400",
+    );
+    return c.json(r, 200);
   },
 );
