@@ -1,5 +1,6 @@
 import type { Cached } from "../cache/index.js";
 import { saavnFetch } from "../saavn/client.js";
+import { langCookie } from "../saavn/cookies.js";
 import { CALLS } from "../saavn/endpoints.js";
 import { normalizeRadioSongs } from "../saavn/normalize/radio.js";
 import type { TSong } from "../schemas/index.js";
@@ -16,12 +17,36 @@ export type StationRequest =
 
 const RADIO_CTX = "android";
 
+/**
+ * JioSaavn picks a station's songs by the `L` (language) cookie sent with webradio.getSong; the
+ * `language` param is ignored. So the languages travel inside the station id we hand out
+ * (`<raw>~L~tamil.english`) and every later batch sends them again.
+ */
+const LANG_TAG = "~L~";
+export function parseLangs(s: string | undefined): string[] {
+  const all = (s ?? "")
+    .toLowerCase()
+    .split(/[,.]/)
+    .map((x) => x.trim());
+  return [...new Set(all.filter((x) => /^[a-z]{2,20}$/.test(x)))].slice(0, 5);
+}
+export const tagStation = (raw: string, langs: string[]): string => (langs.length ? `${raw}${LANG_TAG}${langs.join(".")}` : raw);
+export function untagStation(id: string): { raw: string; langs: string[] } {
+  const i = id.lastIndexOf(LANG_TAG);
+  return i < 0 ? { raw: id, langs: [] } : { raw: id.slice(0, i), langs: parseLangs(id.slice(i + LANG_TAG.length)) };
+}
+const radioOpts = (langs: string[]) => ({ ctx: RADIO_CTX, ...(langs.length ? { cookie: langCookie(langs.join(",")) } : {}) });
+
+/** Languages a station plays in: the listener's for artist stations, the station's own for featured ones. */
+const stationLangs = (req: StationRequest): string[] => (req.type === "artist" || req.type === "featured" ? parseLangs(req.lang) : []);
+
 export async function createStation(req: StationRequest): Promise<string> {
+  const langs = stationLangs(req);
   const run = async (call: string, params: Record<string, string | number | undefined>) => {
-    const r = await saavnFetch<Raw>(call, params, { ctx: RADIO_CTX });
+    const r = await saavnFetch<Raw>(call, params, radioOpts(langs));
     const id = r.data?.stationid;
     if (!id) throw new HttpError(502, "Could not create station", "Bad Gateway");
-    return String(id);
+    return tagStation(String(id), langs);
   };
   switch (req.type) {
     case "song":
@@ -29,14 +54,15 @@ export async function createStation(req: StationRequest): Promise<string> {
     case "pid":
       return run(CALLS.radioCreate, { pid: req.pid, language: "hindi" });
     case "artist":
-      return run(CALLS.radioCreateArtist, { name: req.name, query: req.name, language: req.lang ?? "hindi" });
+      return run(CALLS.radioCreateArtist, { name: req.name, query: req.name, language: langs[0] ?? "hindi" });
     case "featured":
-      return run(CALLS.radioCreateFeatured, { name: req.name, language: req.lang ?? "hindi" });
+      return run(CALLS.radioCreateFeatured, { name: req.name, language: langs[0] ?? "hindi" });
   }
 }
 
 export async function stationSongs(stationId: string, limit: number, next: 0 | 1 = 0): Promise<TSong[]> {
-  const r = await saavnFetch<Raw>(CALLS.radioSongs, { stationid: stationId, k: limit, next }, { ctx: RADIO_CTX });
+  const { raw, langs } = untagStation(stationId);
+  const r = await saavnFetch<Raw>(CALLS.radioSongs, { stationid: raw, k: limit, next }, radioOpts(langs));
   rememberStreams(r.data);
   return normalizeRadioSongs(r.data);
 }
