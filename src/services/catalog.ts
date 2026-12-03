@@ -18,6 +18,7 @@ import { normalizeSong } from "../saavn/normalize/song.js";
 import type { TAlbum, TArtist, TCard, TPlaylist, TSection, TSong } from "../schemas/index.js";
 import { notFound } from "./errors.js";
 import { createStation, stationSongs } from "./radio.js";
+import { rememberStreams } from "./stream.js";
 
 type Raw = Record<string, any>;
 const MIN = 60;
@@ -57,6 +58,7 @@ export const searchPlaylists = searchKind(CALLS.searchPlaylists, "search:playlis
 export const getSongs = (ids: string[]): Promise<Cached<TSong[]>> =>
   cached(k("songs", ids.join(",")), 6 * HOUR, async () => {
     const r = await call(CALLS.songDetails, { pids: ids.join(",") });
+    rememberStreams(r);
     const songs: TSong[] = (r.songs ?? []).filter((s: Raw) => s?.id).map(normalizeSong);
     if (!songs.length) throw notFound("Song");
     return songs;
@@ -84,6 +86,7 @@ export const getAlbum = (idOrToken: string): Promise<Cached<TAlbum>> =>
       ? await call(CALLS.albumDetails, { albumid: idOrToken })
       : await call(CALLS.webapiGet, { token: idOrToken, type: "album" });
     if (!r?.id) throw notFound("Album");
+    rememberStreams(r);
     return normalizeAlbum(r, true);
   });
 
@@ -93,6 +96,7 @@ export const getPlaylist = (idOrToken: string, page: number, limit: number): Pro
       ? await call(CALLS.playlistDetails, { listid: idOrToken, p: page, n: limit })
       : await call(CALLS.webapiGet, { token: idOrToken, type: "playlist", p: page, n: limit });
     if (!r?.id) throw notFound("Playlist");
+    rememberStreams(r);
     const pl = normalizePlaylist(r, true);
     const total = pl.songCount ?? undefined;
     return {
@@ -109,6 +113,7 @@ export const getArtist = (idOrToken: string): Promise<Cached<TArtist>> =>
     const r = isNumeric(idOrToken)
       ? await call(CALLS.artistPage, { artistId: idOrToken })
       : await call(CALLS.webapiGet, { token: idOrToken, type: "artist", n_song: 10, n_album: 10 });
+    rememberStreams(r);
     if (!r?.artistId && !r?.id) throw notFound("Artist");
     return normalizeArtist(r, true);
   });
@@ -126,6 +131,7 @@ export const getArtistSongs = (
       category: sort === "popularity" ? "popularity" : sort === "latest" ? "latest" : "alphabetical",
       sort_order: sort === "alphabetical" ? "asc" : "desc",
     });
+    rememberStreams(r);
     const items: TSong[] = (r.topSongs?.songs ?? []).filter((s: Raw) => s?.id).map(normalizeSong);
     return { items, page, hasMore: r.topSongs?.last_page === false || r.topSongs?.last_page === "false" };
   });
