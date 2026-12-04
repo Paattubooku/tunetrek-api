@@ -2,6 +2,7 @@ import type { Context } from "hono";
 import { HTTPException } from "hono/http-exception";
 import { SaavnError } from "../saavn/client.js";
 import { HttpError } from "../services/errors.js";
+import { reportError } from "../services/report.js";
 
 const TITLES: Record<number, string> = {
   400: "Bad Request",
@@ -33,6 +34,7 @@ export function onError(err: Error, c: Context) {
     );
   }
   console.log(JSON.stringify({ level: "error", requestId: c.get("requestId"), message: err.message }));
+  reportError(err, { requestId: c.get("requestId"), method: c.req.method, route: c.req.routePath });
   return problem(c, 500, "Internal Server Error");
 }
 
