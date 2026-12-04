@@ -2,7 +2,7 @@ import { OpenAPIHono } from "@hono/zod-openapi";
 import { Scalar } from "@scalar/hono-api-reference";
 import { compress } from "hono/compress";
 import { etag } from "hono/etag";
-import { cors, rateLimit, requestId, securityHeaders } from "./middleware/core.js";
+import { authRateLimit, cors, rateLimit, requestId, securityHeaders } from "./middleware/core.js";
 import { onError, onNotFound, problem } from "./middleware/errors.js";
 import { catalogRoutes } from "./routes/catalog.js";
 import { homeRoutes } from "./routes/home.js";
@@ -25,6 +25,12 @@ export function createApp() {
   app.use("*", compress());
   app.use("/v1/*", etag());
   app.use("/v1/*", rateLimit);
+  // Stricter limits where guessing or spam is possible (on top of the general limit).
+  app.use("/v1/auth/login", authRateLimit("login", 5));
+  app.use("/v1/auth/register", authRateLimit("register", 3));
+  app.use("/v1/auth/forgot-password", authRateLimit("forgot", 3));
+  app.use("/v1/auth/username-available", authRateLimit("username", 30));
+  app.use("/v1/me/password", authRateLimit("password", 5));
   app.get("/health", (c) => c.json({ ok: true, version: "2.0.0", region: process.env.VERCEL_REGION ?? "local" }));
   app.route("/", homeRoutes);
   app.route("/", searchRoutes);

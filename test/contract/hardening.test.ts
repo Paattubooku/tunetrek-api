@@ -53,4 +53,37 @@ describe("security hardening", () => {
       console.log = orig;
     }
   });
+
+  it("login allows 5 attempts per minute per IP, then 429 with Retry-After", async () => {
+    const app = createApp();
+    const attempt = (ip: string) =>
+      app.request("/v1/auth/login", {
+        method: "POST",
+        headers: { "content-type": "application/json", "x-real-ip": ip },
+        body: JSON.stringify({ identifier: "someone", password: "secret123" }),
+      });
+    for (let i = 0; i < 5; i++) expect((await attempt("10.1.1.1")).status).not.toBe(429);
+    const blocked = await attempt("10.1.1.1");
+    expect(blocked.status).toBe(429);
+    expect(blocked.headers.get("retry-after")).toBe("60");
+    // another client is unaffected
+    expect((await attempt("10.1.1.2")).status).not.toBe(429);
+  });
+
+  it("register and forgot-password are limited to 3 per minute per IP", async () => {
+    const app = createApp();
+    for (const [path, body] of [
+      ["/v1/auth/register", { username: "abc", email: "a@b.co", password: "longenough1" }],
+      ["/v1/auth/forgot-password", { email: "a@b.co" }],
+    ] as const) {
+      const send = () =>
+        app.request(path, {
+          method: "POST",
+          headers: { "content-type": "application/json", "x-real-ip": "10.2.2.2" },
+          body: JSON.stringify(body),
+        });
+      for (let i = 0; i < 3; i++) expect((await send()).status).not.toBe(429);
+      expect((await send()).status).toBe(429);
+    }
+  });
 });

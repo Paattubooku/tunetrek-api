@@ -50,6 +50,10 @@ publicUserRoutes.openapi(
     });
     c.header("cache-control", "no-store");
     if (res.status === 401) throw new HttpError(401, "Invalid credentials", "Unauthorized");
+    if (res.status === 429) {
+      c.header("retry-after", "900");
+      throw new HttpError(429, "Too many failed sign-ins for this account. Try again in 15 minutes.", "Too Many Requests");
+    }
     if (!res.ok) throw new HttpError(502, "Login service failed", "Bad Gateway");
     return c.json((await res.json()) as { session: Record<string, unknown> }, 200);
   },
