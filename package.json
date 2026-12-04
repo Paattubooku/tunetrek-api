@@ -33,6 +33,7 @@
     "@hono/node-server": "^2.1.11",
     "@types/crypto-js": "^4.2.2",
     "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "5.1.2",
     "msw": "^3.0.8",
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",

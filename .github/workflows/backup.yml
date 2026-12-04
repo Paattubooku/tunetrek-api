@@ -1,0 +1,49 @@
+name: backup
+# Nightly logical backup (the free Supabase plan has no point-in-time recovery). The dump is
+# encrypted before upload because this repo is public. Needs two repo secrets:
+#   SUPABASE_DB_URL    – the session-pooler connection string (Project Settings → Database)
+#   BACKUP_PASSPHRASE  – any long random string; keep a copy somewhere safe, restores need it
+# Restore steps: docs/RUNBOOK.md.
+on:
+  schedule:
+    - cron: "41 20 * * *" # 02:11 IST
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check secrets
+        env:
+          DB: ${{ secrets.SUPABASE_DB_URL }}
+          PASS: ${{ secrets.BACKUP_PASSPHRASE }}
+        run: |
+          test -n "$DB" || { echo "Add the SUPABASE_DB_URL repo secret"; exit 1; }
+          test -n "$PASS" || { echo "Add the BACKUP_PASSPHRASE repo secret"; exit 1; }
+      - uses: supabase/setup-cli@v1
+        with: { version: latest }
+      - name: Dump roles, schema and data
+        env:
+          DB: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          mkdir dump
+          supabase db dump --db-url "$DB" -f dump/roles.sql --role-only
+          supabase db dump --db-url "$DB" -f dump/schema.sql
+          supabase db dump --db-url "$DB" -f dump/data.sql --use-copy --data-only
+          tar -czf backup.tgz dump
+          ls -l dump backup.tgz
+      - name: Encrypt
+        env:
+          PASS: ${{ secrets.BACKUP_PASSPHRASE }}
+        run: |
+          gpg --batch --yes --pinentry-mode loopback --passphrase-fd 0 --symmetric --cipher-algo AES256 \
+            -o "tunetrek-$(date -u +%F).tgz.gpg" backup.tgz <<< "$PASS"
+          rm -rf dump backup.tgz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: db-backup
+          path: tunetrek-*.tgz.gpg
+          retention-days: 30
+          if-no-files-found: error
