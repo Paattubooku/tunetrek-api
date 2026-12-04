@@ -30,10 +30,13 @@ export const requestId: MiddlewareHandler = async (c, next) => {
 };
 
 export function allowed(origin: string): boolean {
-  const list = (env().CORS_ORIGINS ?? "http://localhost:5173")
+  const e = env();
+  const list = (e.CORS_ORIGINS ?? "http://localhost:5173")
     .split(",")
     .map((s) => s.trim())
-    .filter(Boolean);
+    .filter(Boolean)
+    // A local dev server may call previews, never production.
+    .filter((o) => e.VERCEL_ENV !== "production" || !/^https?:\/\/(localhost|127\.0\.0\.1)(:|$)/.test(o));
   return list.some(
     (o) =>
       o === origin ||
@@ -80,3 +83,13 @@ export const rateLimit: MiddlewareHandler = async (c, next) => {
   await next();
 };
 export const _resetRateLimitForTests = () => hits.clear();
+
+/** Baseline headers for a JSON API. The /docs page loads its viewer from a CDN, so it skips the CSP. */
+export const securityHeaders: MiddlewareHandler = async (c, next) => {
+  await next();
+  const h = c.res.headers;
+  h.set("x-content-type-options", "nosniff");
+  h.set("referrer-policy", "no-referrer");
+  h.set("x-frame-options", "DENY");
+  if (c.req.path !== "/docs") h.set("content-security-policy", "default-src 'none'; frame-ancestors 'none'");
+};

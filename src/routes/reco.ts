@@ -2,7 +2,7 @@ import { OpenAPIHono, z } from "@hono/zod-openapi";
 import { continueFrom, forYou, loadTaste, summary } from "../reco/engine.js";
 import { myRadio, nextSongs, startPersonal } from "../reco/radio.js";
 import { Image, Section, Song } from "../schemas/index.js";
-import { HttpError } from "../services/errors.js";
+import { dbError, HttpError } from "../services/errors.js";
 import { requireUser, type UserVars } from "../user/auth.js";
 import { stripMedia } from "../user/supabase.js";
 import { type AppEnv, jsonRoute } from "./util.js";
@@ -30,7 +30,7 @@ const ForYou = z
   .openapi("ForYou");
 
 const fail = (error: { message: string } | null, what: string) => {
-  if (error) throw new HttpError(502, `${what}: ${error.message}`, "Bad Gateway");
+  if (error) throw dbError(error, what);
 };
 
 recoRoutes.openapi(

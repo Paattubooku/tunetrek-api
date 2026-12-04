@@ -2,7 +2,7 @@ import { OpenAPIHono } from "@hono/zod-openapi";
 import { Scalar } from "@scalar/hono-api-reference";
 import { compress } from "hono/compress";
 import { etag } from "hono/etag";
-import { cors, rateLimit, requestId } from "./middleware/core.js";
+import { cors, rateLimit, requestId, securityHeaders } from "./middleware/core.js";
 import { onError, onNotFound, problem } from "./middleware/errors.js";
 import { catalogRoutes } from "./routes/catalog.js";
 import { homeRoutes } from "./routes/home.js";
@@ -20,6 +20,7 @@ export function createApp() {
     },
   });
   app.use("*", requestId);
+  app.use("*", securityHeaders);
   app.use("*", cors);
   app.use("*", compress());
   app.use("/v1/*", etag());

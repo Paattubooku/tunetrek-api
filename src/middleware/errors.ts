@@ -17,7 +17,11 @@ export function problem(c: Context, status: number, title: string, detail?: stri
 }
 
 export function onError(err: Error, c: Context) {
-  if (err instanceof HttpError) return problem(c, err.status, err.title ?? TITLES[err.status] ?? "Error", err.message);
+  if (err instanceof HttpError) {
+    if (err.internal)
+      console.log(JSON.stringify({ level: "warn", requestId: c.get("requestId"), status: err.status, detail: err.internal }));
+    return problem(c, err.status, err.title ?? TITLES[err.status] ?? "Error", err.message);
+  }
   if (err instanceof HTTPException) return problem(c, err.status, TITLES[err.status] ?? "Error", err.message);
   if (err instanceof SaavnError) {
     console.log(JSON.stringify({ counter: "saavn_error", status: err.status, requestId: c.get("requestId") }));

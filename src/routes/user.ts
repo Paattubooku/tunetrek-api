@@ -1,7 +1,7 @@
 import { OpenAPIHono, z } from "@hono/zod-openapi";
 import { env } from "../env.js";
 import { allowed as originAllowed } from "../middleware/core.js";
-import { HttpError } from "../services/errors.js";
+import { dbError, HttpError } from "../services/errors.js";
 import { requireUser, type UserVars } from "../user/auth.js";
 import { stripMedia, userClient } from "../user/supabase.js";
 import { type AppEnv, jsonRoute } from "./util.js";
@@ -19,7 +19,7 @@ const Ok = z.object({ ok: z.literal(true) });
 const fail = (error: { message: string; code?: string } | null, what: string) => {
   if (!error) return;
   if (error.code === "23505") throw new HttpError(409, `${what} already exists`, "Conflict");
-  throw new HttpError(502, `${what}: ${error.message}`, "Bad Gateway");
+  throw dbError(error, what);
 };
 
 // ---------- public: login + db keep-alive ----------
@@ -127,7 +127,16 @@ publicUserRoutes.openapi(
     if (error) {
       // The profile trigger rejects a username taken in a race; Supabase reports it as a DB error.
       if (/database error/i.test(error.message)) throw new HttpError(409, "Username is taken", "Conflict");
-      throw new HttpError(error.status === 429 ? 429 : 400, error.message, error.status === 429 ? "Too Many Requests" : "Bad Request");
+      if (error.status === 429) throw new HttpError(429, "Too many sign-up attempts. Try again in a few minutes.", "Too Many Requests");
+      // Supabase's own wording (e.g. "Password should be…", "Unable to validate email") is user-facing and safe;
+      // anything else is logged and replaced with a generic message.
+      const safe = /password|email/i.test(error.message) && error.message.length < 160;
+      throw new HttpError(
+        400,
+        safe ? error.message : "Couldn't create the account. Check your details and try again.",
+        "Bad Request",
+        error.message,
+      );
     }
     return c.json(
       {
