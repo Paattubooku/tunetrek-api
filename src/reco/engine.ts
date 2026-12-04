@@ -2,7 +2,7 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import pLimit from "p-limit";
 import type { TArtist, TCard, TImage, TSection, TSong } from "../schemas/index.js";
 import { getArtist, getSuggestions } from "../services/catalog.js";
-import { dbError, HttpError } from "../services/errors.js";
+import { dbError } from "../services/errors.js";
 import { queueRadio } from "../services/radio.js";
 import { type Cluster, type ClusterArtist, clusterArtists } from "./clusters.js";
 import { Pool, rank } from "./rank.js";
