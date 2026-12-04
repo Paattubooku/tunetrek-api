@@ -2,6 +2,7 @@ import type { Context } from "hono";
 import { HTTPException } from "hono/http-exception";
 import { SaavnError } from "../saavn/client.js";
 import { HttpError } from "../services/errors.js";
+import { reportError } from "../services/report.js";
 
 const TITLES: Record<number, string> = {
   400: "Bad Request",
@@ -17,7 +18,11 @@ export function problem(c: Context, status: number, title: string, detail?: stri
 }
 
 export function onError(err: Error, c: Context) {
-  if (err instanceof HttpError) return problem(c, err.status, err.title ?? TITLES[err.status] ?? "Error", err.message);
+  if (err instanceof HttpError) {
+    if (err.internal)
+      console.log(JSON.stringify({ level: "warn", requestId: c.get("requestId"), status: err.status, detail: err.internal }));
+    return problem(c, err.status, err.title ?? TITLES[err.status] ?? "Error", err.message);
+  }
   if (err instanceof HTTPException) return problem(c, err.status, TITLES[err.status] ?? "Error", err.message);
   if (err instanceof SaavnError) {
     console.log(JSON.stringify({ counter: "saavn_error", status: err.status, requestId: c.get("requestId") }));
@@ -29,6 +34,7 @@ export function onError(err: Error, c: Context) {
     );
   }
   console.log(JSON.stringify({ level: "error", requestId: c.get("requestId"), message: err.message }));
+  reportError(err, { requestId: c.get("requestId"), method: c.req.method, route: c.req.routePath });
   return problem(c, 500, "Internal Server Error");
 }
 

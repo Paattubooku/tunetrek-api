@@ -1,0 +1,3 @@
+# Reviewed false positives (fingerprint = commit:file:rule:line).
+# Fake refresh token "0123456789abc" in a contract test.
+edf9d940c4da3b2304f1aa3f963e5084477b337f:test/contract/user.test.ts:generic-api-key:76

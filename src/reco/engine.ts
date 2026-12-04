@@ -2,7 +2,7 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import pLimit from "p-limit";
 import type { TArtist, TCard, TImage, TSection, TSong } from "../schemas/index.js";
 import { getArtist, getSuggestions } from "../services/catalog.js";
-import { HttpError } from "../services/errors.js";
+import { dbError } from "../services/errors.js";
 import { queueRadio } from "../services/radio.js";
 import { type Cluster, type ClusterArtist, clusterArtists } from "./clusters.js";
 import { Pool, rank } from "./rank.js";
@@ -42,7 +42,7 @@ export function periods(now: number) {
 }
 
 const fail = (error: { message: string } | null, what: string) => {
-  if (error) throw new HttpError(502, `${what}: ${error.message}`, "Bad Gateway");
+  if (error) throw dbError(error, what);
 };
 
 export async function loadTaste(sb: SupabaseClient, now = Date.now()): Promise<Taste> {

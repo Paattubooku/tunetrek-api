@@ -10,5 +10,5 @@ jobs:
     steps:
       - name: GET /v1/health/db
         run: |
-          test -n "${{ vars.SMOKE_BASE_URL }}" || { echo "SMOKE_BASE_URL repo variable is not set"; exit 1; }
-          curl -fsS --retry 3 --retry-delay 10 "${{ vars.SMOKE_BASE_URL }}/v1/health/db"
+          test -n "${{ vars.SMOKE_BASE_URL || 'https://tunetrek-api.vercel.app' }}" || { echo "SMOKE_BASE_URL repo variable is not set"; exit 1; }
+          curl -fsS --retry 3 --retry-delay 10 "${{ vars.SMOKE_BASE_URL || 'https://tunetrek-api.vercel.app' }}/v1/health/db"

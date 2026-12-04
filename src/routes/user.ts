@@ -1,8 +1,9 @@
 import { OpenAPIHono, z } from "@hono/zod-openapi";
 import { env } from "../env.js";
 import { allowed as originAllowed } from "../middleware/core.js";
-import { HttpError } from "../services/errors.js";
+import { dbError, HttpError } from "../services/errors.js";
 import { requireUser, type UserVars } from "../user/auth.js";
+import { isPwned, PWNED_MESSAGE } from "../user/pwned.js";
 import { stripMedia, userClient } from "../user/supabase.js";
 import { type AppEnv, jsonRoute } from "./util.js";
 
@@ -19,7 +20,7 @@ const Ok = z.object({ ok: z.literal(true) });
 const fail = (error: { message: string; code?: string } | null, what: string) => {
   if (!error) return;
   if (error.code === "23505") throw new HttpError(409, `${what} already exists`, "Conflict");
-  throw new HttpError(502, `${what}: ${error.message}`, "Bad Gateway");
+  throw dbError(error, what);
 };
 
 // ---------- public: login + db keep-alive ----------
@@ -50,6 +51,10 @@ publicUserRoutes.openapi(
     });
     c.header("cache-control", "no-store");
     if (res.status === 401) throw new HttpError(401, "Invalid credentials", "Unauthorized");
+    if (res.status === 429) {
+      c.header("retry-after", "900");
+      throw new HttpError(429, "Too many failed sign-ins for this account. Try again in 15 minutes.", "Too Many Requests");
+    }
     if (!res.ok) throw new HttpError(502, "Login service failed", "Bad Gateway");
     return c.json((await res.json()) as { session: Record<string, unknown> }, 200);
   },
@@ -116,8 +121,9 @@ publicUserRoutes.openapi(
     const b = c.req.valid("json");
     const sb = await userClient();
     c.header("cache-control", "no-store");
-    const avail = await sb.rpc("username_available", { p_username: b.username });
+    const [avail, pwned] = await Promise.all([sb.rpc("username_available", { p_username: b.username }), isPwned(b.password)]);
     if (avail.data === false) throw new HttpError(409, "Username is taken", "Conflict");
+    if (pwned) throw new HttpError(400, PWNED_MESSAGE, "Bad Request");
     const redirect = safeRedirect(b.redirectTo);
     const { data, error } = await sb.auth.signUp({
       email: b.email,
@@ -127,7 +133,16 @@ publicUserRoutes.openapi(
     if (error) {
       // The profile trigger rejects a username taken in a race; Supabase reports it as a DB error.
       if (/database error/i.test(error.message)) throw new HttpError(409, "Username is taken", "Conflict");
-      throw new HttpError(error.status === 429 ? 429 : 400, error.message, error.status === 429 ? "Too Many Requests" : "Bad Request");
+      if (error.status === 429) throw new HttpError(429, "Too many sign-up attempts. Try again in a few minutes.", "Too Many Requests");
+      // Supabase's own wording (e.g. "Password should be…", "Unable to validate email") is user-facing and safe;
+      // anything else is logged and replaced with a generic message.
+      const safe = /password|email/i.test(error.message) && error.message.length < 160;
+      throw new HttpError(
+        400,
+        safe ? error.message : "Couldn't create the account. Check your details and try again.",
+        "Bad Request",
+        error.message,
+      );
     }
     return c.json(
       {
@@ -279,6 +294,7 @@ userRoutes.openapi(
   async (c) => {
     const e = env();
     const token = c.req.header("authorization")?.replace(/^Bearer\s+/i, "") ?? "";
+    if (await isPwned(c.req.valid("json").password)) throw new HttpError(400, PWNED_MESSAGE, "Bad Request");
     const res = await fetch(`${e.SUPABASE_URL}/auth/v1/user`, {
       method: "PUT",
       headers: { apikey: e.SUPABASE_ANON_KEY ?? "", authorization: `Bearer ${token}`, "content-type": "application/json" },

@@ -1,0 +1,20 @@
+name: uptime
+# Free uptime check: every 15 minutes, fail (GitHub emails the repo owner) if the API or its
+# database stops answering. Override the URL with the SMOKE_BASE_URL repo variable.
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: /health and /v1/health/db
+        run: |
+          base="${{ vars.SMOKE_BASE_URL || 'https://tunetrek-api.vercel.app' }}"
+          test -n "$base" || { echo "SMOKE_BASE_URL repo variable is not set"; exit 1; }
+          for p in /health /v1/health/db; do
+            curl -fsS --retry 2 --retry-delay 20 --max-time 15 -o /dev/null -w "$p %{http_code} %{time_total}s\n" "$base$p"
+          done

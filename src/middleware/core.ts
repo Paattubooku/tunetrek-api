@@ -1,3 +1,4 @@
+import { Redis } from "@upstash/redis";
 import type { MiddlewareHandler } from "hono";
 import { env } from "../env.js";
 import { saavnTiming } from "../timing.js";
@@ -30,10 +31,13 @@ export const requestId: MiddlewareHandler = async (c, next) => {
 };
 
 export function allowed(origin: string): boolean {
-  const list = (env().CORS_ORIGINS ?? "http://localhost:5173")
+  const e = env();
+  const list = (e.CORS_ORIGINS ?? "http://localhost:5173")
     .split(",")
     .map((s) => s.trim())
-    .filter(Boolean);
+    .filter(Boolean)
+    // A local dev server may call previews, never production.
+    .filter((o) => e.VERCEL_ENV !== "production" || !/^https?:\/\/(localhost|127\.0\.0\.1)(:|$)/.test(o));
   return list.some(
     (o) =>
       o === origin ||
@@ -63,11 +67,14 @@ export const cors: MiddlewareHandler = async (c, next) => {
   if (ok) c.res.headers.set("access-control-allow-origin", origin);
 };
 
+/** Vercel sets x-real-ip; the first x-forwarded-for hop is the client. Never logged or returned. */
+const clientIp = (h: (n: string) => string | undefined) => h("x-real-ip") ?? h("x-forwarded-for")?.split(",")[0]?.trim() ?? "local";
+
 // In-memory sliding window per instance (free: no Redis commands). PRD §3.1 allows this.
 const hits = new Map<string, number[]>();
 export const rateLimit: MiddlewareHandler = async (c, next) => {
   const max = env().RATE_LIMIT_PER_MIN;
-  const ip = c.req.header("x-real-ip") ?? c.req.header("x-forwarded-for")?.split(",")[0]?.trim() ?? "local";
+  const ip = clientIp((k) => c.req.header(k));
   const now = Date.now();
   const recent = (hits.get(ip) ?? []).filter((t) => now - t < 60_000);
   if (recent.length >= max) {
@@ -80,3 +87,59 @@ export const rateLimit: MiddlewareHandler = async (c, next) => {
   await next();
 };
 export const _resetRateLimitForTests = () => hits.clear();
+
+/** Baseline headers for a JSON API. The /docs page loads its viewer from a CDN, so it skips the CSP. */
+export const securityHeaders: MiddlewareHandler = async (c, next) => {
+  await next();
+  const h = c.res.headers;
+  h.set("x-content-type-options", "nosniff");
+  h.set("referrer-policy", "no-referrer");
+  h.set("x-frame-options", "DENY");
+  if (c.req.path !== "/docs") h.set("content-security-policy", "default-src 'none'; frame-ancestors 'none'");
+};
+
+// Auth routes get a much stricter per-IP limit. With Upstash configured it is shared by every
+// instance (2 commands per attempt; auth traffic is tiny); otherwise each instance counts alone.
+let limiterRedis: Redis | null | undefined;
+const sharedStore = (): Redis | null => {
+  if (limiterRedis !== undefined) return limiterRedis;
+  const { UPSTASH_REDIS_REST_URL: url, UPSTASH_REDIS_REST_TOKEN: token } = env();
+  limiterRedis = url && token ? new Redis({ url, token }) : null;
+  return limiterRedis;
+};
+const authHits = new Map<string, number[]>();
+
+async function countHit(key: string, windowSec: number): Promise<number> {
+  const r = sharedStore();
+  if (r) {
+    try {
+      const bucket = `rl:${key}:${Math.floor(Date.now() / (windowSec * 1000))}`;
+      const [n] = await r.pipeline().incr(bucket).expire(bucket, windowSec).exec<[number, number]>();
+      return n;
+    } catch {
+      // Redis down: fall back to this instance's own count rather than blocking sign-ins.
+    }
+  }
+  const now = Date.now();
+  const recent = (authHits.get(key) ?? []).filter((t) => now - t < windowSec * 1000);
+  recent.push(now);
+  authHits.set(key, recent);
+  if (authHits.size > 5000) for (const [k, v] of authHits) if (v.every((t) => now - t > windowSec * 1000)) authHits.delete(k);
+  return recent.length;
+}
+
+/** `max` requests per `windowSec` per client IP for one auth action. */
+export const authRateLimit =
+  (action: string, max: number, windowSec = 60): MiddlewareHandler =>
+  async (c, next) => {
+    const n = await countHit(`${action}:${clientIp((k) => c.req.header(k))}`, windowSec);
+    if (n > max) {
+      c.header("retry-after", String(windowSec));
+      return problem(c, 429, "Too Many Requests", "Too many attempts. Wait a minute and try again.");
+    }
+    await next();
+  };
+export const _resetAuthLimitForTests = () => {
+  authHits.clear();
+  limiterRedis = undefined;
+};

@@ -16,4 +16,4 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm test:smoke
         env:
-          SMOKE_BASE_URL: ${{ vars.SMOKE_BASE_URL }}
+          SMOKE_BASE_URL: ${{ vars.SMOKE_BASE_URL || 'https://tunetrek-api.vercel.app' }}
