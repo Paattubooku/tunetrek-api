@@ -3,6 +3,7 @@ import { env } from "../env.js";
 import { allowed as originAllowed } from "../middleware/core.js";
 import { dbError, HttpError } from "../services/errors.js";
 import { requireUser, type UserVars } from "../user/auth.js";
+import { isPwned, PWNED_MESSAGE } from "../user/pwned.js";
 import { stripMedia, userClient } from "../user/supabase.js";
 import { type AppEnv, jsonRoute } from "./util.js";
 
@@ -120,8 +121,9 @@ publicUserRoutes.openapi(
     const b = c.req.valid("json");
     const sb = await userClient();
     c.header("cache-control", "no-store");
-    const avail = await sb.rpc("username_available", { p_username: b.username });
+    const [avail, pwned] = await Promise.all([sb.rpc("username_available", { p_username: b.username }), isPwned(b.password)]);
     if (avail.data === false) throw new HttpError(409, "Username is taken", "Conflict");
+    if (pwned) throw new HttpError(400, PWNED_MESSAGE, "Bad Request");
     const redirect = safeRedirect(b.redirectTo);
     const { data, error } = await sb.auth.signUp({
       email: b.email,
@@ -292,6 +294,7 @@ userRoutes.openapi(
   async (c) => {
     const e = env();
     const token = c.req.header("authorization")?.replace(/^Bearer\s+/i, "") ?? "";
+    if (await isPwned(c.req.valid("json").password)) throw new HttpError(400, PWNED_MESSAGE, "Bad Request");
     const res = await fetch(`${e.SUPABASE_URL}/auth/v1/user`, {
       method: "PUT",
       headers: { apikey: e.SUPABASE_ANON_KEY ?? "", authorization: `Bearer ${token}`, "content-type": "application/json" },
