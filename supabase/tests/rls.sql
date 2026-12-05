@@ -21,6 +21,8 @@ begin
     insert into public.song_stats (user_id, song_id, item) values (u, 'song1', '{}');
     insert into public.not_interested (user_id, item_type, item_id) values (u, 'song', 'song9');
     insert into public.reco_mixes (user_id, mix_id, period, payload) values (u, 'daily-1', '2026-12-05', '{}');
+    insert into public.import_codes (user_id, code_hash) values (u, 'hash-' || u::text);
+    perform public.import_upload('hash-' || u::text, 'favourites', 'Favourite Songs', '[{"title":"t","artist":"a","album":"","durationSec":null}]');
   end loop;
 end $$;
 
@@ -39,7 +41,7 @@ declare
   n int;
   b uuid := '00000000-0000-0000-0000-00000000000b';
 begin
-  foreach t in array array['profiles', 'favorites', 'recently_played', 'user_playlists', 'preferences', 'song_stats', 'not_interested', 'reco_mixes'] loop
+  foreach t in array array['profiles', 'favorites', 'recently_played', 'user_playlists', 'preferences', 'song_stats', 'not_interested', 'reco_mixes', 'import_codes', 'import_jobs'] loop
     execute format('select count(*) from public.%I', t) into n;
     if n <> 1 then raise exception 'A sees % rows in % (expected only their own 1)', n, t; end if;
     execute format('select count(*) from public.%I where user_id = $1', t) using b into n;
@@ -69,6 +71,19 @@ begin
   exception when insufficient_privilege then null;
   end;
 
+  -- Import jobs are only created through import_upload, never inserted directly...
+  begin
+    insert into public.import_jobs (user_id, kind, name, songs, total) values ((select auth.uid()), 'playlist', 'x', '[]', 0);
+    raise exception 'A inserted an import job directly';
+  exception when insufficient_privilege then null;
+  end;
+  -- ...and an unknown code is refused.
+  begin
+    perform public.import_upload('not-a-real-hash', 'playlist', 'x', '[]');
+    raise exception 'import_upload accepted an unknown code';
+  exception when sqlstate '28000' then null;
+  end;
+
   -- The failed-login guard is only for the service role.
   begin
     perform public.login_blocked('a@test.local');
@@ -84,7 +99,7 @@ select set_config('request.jwt.claims', '{"role":"anon"}', true);
 do $$
 declare t text; n int;
 begin
-  foreach t in array array['favorites', 'recently_played', 'user_playlists', 'user_playlist_items', 'preferences', 'song_stats', 'not_interested', 'reco_mixes'] loop
+  foreach t in array array['favorites', 'recently_played', 'user_playlists', 'user_playlist_items', 'preferences', 'song_stats', 'not_interested', 'reco_mixes', 'import_codes', 'import_jobs'] loop
     begin
       execute format('select count(*) from public.%I', t) into n;
       if n <> 0 then raise exception 'anon sees % rows in %', n, t; end if;
