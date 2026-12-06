@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { type ClusterArtist, clusterArtists } from "../../src/reco/clusters.js";
-import { buildOnRepeat, mixArtists, periods } from "../../src/reco/engine.js";
+import { buildOnRepeat, mixArtists, periods, shareRows } from "../../src/reco/engine.js";
 import { interleave, Pool, rank, spread } from "../../src/reco/rank.js";
 import { buildTaste, decay, SongIndex, type StatRow, songKey, type TasteInput, topSongs } from "../../src/reco/taste.js";
 import type { TSong } from "../../src/schemas/index.js";
@@ -335,6 +335,25 @@ describe("mix shaping", () => {
     const out = rank(new Pool().add(xs, "r").all(), taste, { mode: "continue", size: 6, perArtist: 2, exclude: used });
     expect(out.map((s) => s.id)).not.toContain(xs[0]?.id);
     expect(out).toHaveLength(4);
+  });
+
+  it("perAlbum keeps one song per album when asked", () => {
+    const taste = buildTaste(input({}));
+    const xs = Array.from({ length: 6 }, (_, i) => song({ artistId: `y${i}`, album: { id: i < 3 ? "coolie" : `al${i}`, name: "A" } }));
+    const capped = rank(new Pool().add(xs, "r").all(), taste, { mode: "because", size: 6, perArtist: 2, perAlbum: 1 });
+    expect(capped.filter((s) => s.album?.id === "coolie")).toHaveLength(1);
+    expect(capped).toHaveLength(4);
+    expect(rank(new Pool().add(xs, "r").all(), taste, { mode: "because", size: 6, perArtist: 2 })).toHaveLength(6);
+  });
+
+  it("shareRows shows each song in one row and splits shared songs fairly", () => {
+    const shared = Array.from({ length: 6 }, (_, i) => song({ artistId: `s${i}` }));
+    const own = Array.from({ length: 2 }, (_, i) => song({ artistId: `o${i}` }));
+    const [a = [], b = []] = shareRows([[...shared], [...shared, ...own]], 15);
+    expect(a).toHaveLength(3);
+    expect(b).toHaveLength(5);
+    const ids = [...a, ...b].map((s) => s.id);
+    expect(new Set(ids).size).toBe(ids.length);
   });
 
   it("mix subtitles name the artists the mix is really made of", () => {
