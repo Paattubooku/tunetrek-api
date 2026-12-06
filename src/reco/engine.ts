@@ -5,7 +5,7 @@ import { getArtist, getSuggestions } from "../services/catalog.js";
 import { dbError } from "../services/errors.js";
 import { queueRadio } from "../services/radio.js";
 import { type Cluster, type ClusterArtist, clusterArtists } from "./clusters.js";
-import { Pool, rank } from "./rank.js";
+import { Pool, rank, spread } from "./rank.js";
 import { buildTaste, primaryArtists, SongIndex, type Taste, topSongs } from "./taste.js";
 
 /**
@@ -258,21 +258,68 @@ async function buildBecause(taste: Taste, now: number): Promise<TSection[]> {
     picks.push(t.song);
     if (picks.length === 3) break;
   }
-  const rows = await Promise.all(
-    picks.map(async (seed) => {
-      const sugg = await io(() => getSuggestions(seed.id, 30).then((r) => r.value)).catch(() => [] as TSong[]);
-      const items = rank(new Pool().add(sugg, "song-radio").all(), taste, {
-        mode: "because",
-        size: 15,
-        perArtist: 3,
-        exclude: new SongIndex().add(seed),
-      });
-      return items.length >= 5
-        ? ({ key: `because-${seed.id}`, title: `Because you listened to ${seed.title}`, position: 0, items } as TSection)
-        : null;
-    }),
+  // Each seed's own candidates: its song radio, its artists' top songs and two similar artists'.
+  const pools = await Promise.all(picks.map((seed) => becausePool(seed, taste)));
+  // JioSaavn's song radio is often the same trending list for every seed in a language, so
+  // songs that show up for several seeds count for less, and each song is shown in one row only.
+  const seen = new Map<string, number>();
+  for (const pool of pools)
+    for (const c of pool.all()) if (c.sources.has("song-radio")) seen.set(c.song.id, (seen.get(c.song.id) ?? 0) + 1);
+  const seeds = new SongIndex();
+  for (const seed of picks) seeds.add(seed);
+  const ranked = picks.map((_, i) =>
+    rank(
+      (pools[i] as Pool).all().map((c) => ((seen.get(c.song.id) ?? 0) > 1 ? { ...c, hits: c.hits * 0.5 } : c)),
+      taste,
+      { mode: "because", size: 30, perArtist: 3, perAlbum: 1, exclude: seeds },
+    ),
   );
-  return rows.filter((r): r is TSection => !!r);
+  const lists = shareRows(ranked, 15);
+  const rows: TSection[] = [];
+  picks.forEach((seed, i) => {
+    const items = spread(lists[i] as TSong[]);
+    if (items.length >= 5)
+      rows.push({ key: `because-${seed.id}`, title: `Because you listened to ${seed.title}`, position: 0, items } as TSection);
+  });
+  return rows;
+}
+
+/** Rows take turns picking their best song not yet shown, so no row hoards the shared ones. */
+export function shareRows(ranked: TSong[][], size: number): TSong[][] {
+  const used = new SongIndex();
+  const lists: TSong[][] = ranked.map(() => []);
+  const at = ranked.map(() => 0);
+  for (let round = 0; round < size; round++)
+    ranked.forEach((list, i) => {
+      while ((at[i] as number) < list.length) {
+        const s = list[at[i] as number] as TSong;
+        at[i] = (at[i] as number) + 1;
+        if (used.has(s)) continue;
+        used.add(s);
+        (lists[i] as TSong[]).push(s);
+        break;
+      }
+    });
+  return lists;
+}
+
+async function becausePool(seed: TSong, taste: Taste): Promise<Pool> {
+  const lead = primaryArtists(seed).slice(0, 2);
+  const [sugg, infos] = await Promise.all([
+    io(() => getSuggestions(seed.id, 30).then((r) => r.value)).catch(() => [] as TSong[]),
+    Promise.all(lead.map((a) => artistInfo(a.id))),
+  ]);
+  const similarIds = (infos[0]?.similar ?? [])
+    .map((a) => a.id)
+    .filter((id) => !taste.blockedArtists.has(id))
+    .slice(0, 3);
+  const similar = await Promise.all(similarIds.map(artistInfo));
+  const pool = new Pool().add(sugg, "song-radio");
+  lead.forEach((a, i) => {
+    pool.add(infos[i]?.topSongs?.slice(0, 10) ?? [], `artist:${a.id}`, 0.6);
+  });
+  for (const s of similar) if (s) pool.add(s.topSongs?.slice(0, 6) ?? [], `similar:${s.id}`, 0.5);
+  return pool;
 }
 
 function topArtistsSection(taste: Taste): TSection | null {
@@ -316,7 +363,7 @@ export async function forYou(sb: SupabaseClient, userId: string, now = Date.now(
   const p = periods(now);
   const { data } = await sb.from("reco_mixes").select("mix_id,period,payload");
   const rows = new Map((data ?? []).map((r) => [r.mix_id as string, { period: r.period as string, payload: r.payload as unknown }]));
-  const becauseP = stored(sb, userId, rows, "because", p.slot, () => buildBecause(taste, now)).catch(() => [] as TSection[]);
+  const becauseP = stored(sb, userId, rows, "because", `${p.slot}:v2`, () => buildBecause(taste, now)).catch(() => [] as TSection[]);
   const discover = await stored(sb, userId, rows, "discover", p.week, () => buildDiscover(taste, now)).catch(() => null);
   const daily = await stored(sb, userId, rows, "daily", p.day, () => buildDaily(taste, now, discover?.songs)).catch(() => [] as Mix[]);
   const because = await becauseP;

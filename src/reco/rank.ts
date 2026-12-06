@@ -49,6 +49,8 @@ export type RankOpts = {
   size: number;
   /** Most songs any one artist may have in the result. */
   perArtist: number;
+  /** Most songs from any one album (unset: no limit). */
+  perAlbum?: number;
   /** Song ids never to return (e.g. what is already queued). */
   excludeIds?: Set<string>;
   /** Songs never to return, matched across uploads (e.g. songs used by earlier mixes). */
@@ -109,6 +111,8 @@ export function rank(cands: Candidate[], taste: Taste, opts: RankOpts): TSong[] 
 
   // Every listed main artist counts towards the cap, so "X & Anirudh" songs can't flood a list.
   const perArtist = new Map<string, number>();
+  const perAlbum = new Map<string, number>();
+  const albumOf = (s: TSong) => s.album?.id || "";
   const capFor = (id: string, cap: number) => (opts.focus?.has(id) ? cap * 2 : cap);
   const picked: TSong[] = [];
   const taken = new SongIndex();
@@ -119,11 +123,14 @@ export function rank(cands: Candidate[], taste: Taste, opts: RankOpts): TSong[] 
       if (taken.has(c.song)) continue;
       const ids = primaryArtists(c.song).map((a) => a.id);
       if (ids.some((id) => (perArtist.get(id) ?? 0) >= capFor(id, cap))) continue;
+      const album = albumOf(c.song);
+      if (opts.perAlbum && album && (perAlbum.get(album) ?? 0) >= opts.perAlbum) continue;
       const k = isKnown(c.song);
       if (k && knownCount >= maxKnown) continue;
       picked.push(c.song);
       taken.add(c.song);
       for (const id of ids) perArtist.set(id, (perArtist.get(id) ?? 0) + 1);
+      if (album) perAlbum.set(album, (perAlbum.get(album) ?? 0) + 1);
       if (k) knownCount++;
     }
   };
