@@ -274,7 +274,7 @@ async function buildBecause(taste: Taste, now: number): Promise<TSection[]> {
       { mode: "because", size: 30, perArtist: 3, perAlbum: 1, exclude: seeds },
     ),
   );
-  const lists = shareRows(ranked, 15);
+  const lists = shareViable(ranked, 15, 5);
   const rows: TSection[] = [];
   picks.forEach((seed, i) => {
     const items = spread(lists[i] as TSong[]);
@@ -301,6 +301,34 @@ export function shareRows(ranked: TSong[][], size: number): TSong[][] {
       }
     });
   return lists;
+}
+
+/**
+ * shareRows, but a row that would get fewer than `min` songs is dropped and its songs are
+ * shared again among the others, so no row is hidden only because the songs were split
+ * too thinly. Dropped rows come back empty, in the same positions.
+ */
+export function shareViable(ranked: TSong[][], size: number, min: number): TSong[][] {
+  const live = ranked.map((_, i) => i);
+  while (live.length) {
+    const lists = shareRows(
+      live.map((i) => ranked[i] as TSong[]),
+      size,
+    );
+    const short = lists.reduce(
+      (worst, l, k) => (l.length < min && (worst < 0 || l.length <= (lists[worst] as TSong[]).length) ? k : worst),
+      -1,
+    );
+    if (short < 0) {
+      const out: TSong[][] = ranked.map(() => []);
+      live.forEach((i, k) => {
+        out[i] = lists[k] as TSong[];
+      });
+      return out;
+    }
+    live.splice(short, 1);
+  }
+  return ranked.map(() => []);
 }
 
 async function becausePool(seed: TSong, taste: Taste): Promise<Pool> {
