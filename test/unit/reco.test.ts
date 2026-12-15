@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { type ClusterArtist, clusterArtists } from "../../src/reco/clusters.js";
-import { buildOnRepeat, mixArtists, periods, shareRows } from "../../src/reco/engine.js";
+import { buildOnRepeat, mixArtists, periods, shareRows, shareViable } from "../../src/reco/engine.js";
 import { interleave, Pool, rank, spread } from "../../src/reco/rank.js";
 import { buildTaste, decay, SongIndex, type StatRow, songKey, type TasteInput, topSongs } from "../../src/reco/taste.js";
 import type { TSong } from "../../src/schemas/index.js";
@@ -354,6 +354,16 @@ describe("mix shaping", () => {
     expect(b).toHaveLength(5);
     const ids = [...a, ...b].map((s) => s.id);
     expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  it("shareViable drops a too-short row and gives its songs to the others", () => {
+    const shared = Array.from({ length: 12 }, (_, i) => song({ artistId: `v${i}` }));
+    // Split three ways each row gets 4 (all hidden); the last (least-played seed) goes, the other two get 6.
+    const out = shareViable([[...shared], [...shared], [...shared]], 15, 5);
+    expect(out.map((l) => l.length)).toEqual([6, 6, 0]);
+    const ids = out.flat().map((s) => s.id);
+    expect(new Set(ids).size).toBe(12);
+    expect(shareViable([[...shared].slice(0, 3)], 15, 5)).toEqual([[]]);
   });
 
   it("mix subtitles name the artists the mix is really made of", () => {
